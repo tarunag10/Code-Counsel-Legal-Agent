@@ -1,0 +1,114 @@
+{
+  "AS1": {
+    "checked": "2026-12-08",
+    "panels": 12,
+    "pdf": {
+      "sha256": "d945eb7a4eeb1558067fe46fcaab756f0b5b9689b85648897225d124fca75e6b",
+      "url": "https://assets.publishing.service.gov.uk/media/6afc4f0efa21398459284421/AS1__2026-11-23_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/whole-of-registered-title-assent-as1",
+    "revision": "LR/HO 11/26",
+    "word": {
+      "sha256": "0a8e6238de265ce9f1fe0077f41b43ffa8dbc59ecacf93d5eb3c26d6a177eb0e",
+      "url": "https://assets.publishing.service.gov.uk/media/6afc4efe47f792f4fbe088be/AS1__2026-11-23_.doc"
+    }
+  },
+  "CH1": {
+    "checked": "2026-12-08",
+    "panels": 10,
+    "pdf": {
+      "sha256": "b2ed7c8bf95f99f70e74f4b67ebd9c0eb022cf26bb8a8c40755d750acfa3955f",
+      "url": "https://assets.publishing.service.gov.uk/media/6afc643b1ac98ad124e088e9/CH1__2026-11-23_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/legal-charges-registration-ch1",
+    "revision": "LR/HO 11/26",
+    "word": {
+      "sha256": "ff02b1645cfa631a20580a61c38aa666f5d0ec7730e7e4e34ec1500d108f8eaa",
+      "url": "https://assets.publishing.service.gov.uk/media/6afc641cc8c31a0a6a745be8/CH1__2026-11-23_.doc"
+    }
+  },
+  "DS1": {
+    "checked": "2026-12-08",
+    "panels": 8,
+    "pdf": {
+      "sha256": "4c484651089752ac57b3fd9eff460e72019b308a5fc303ad2a28eea1aa28fa8f",
+      "url": "https://assets.publishing.service.gov.uk/media/5d020edee5274a3d2af5e946/DS1__2019-06-17_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/mortgage-cancellation-of-entries-for-lenders-ds1",
+    "revision": "LR/HO 06/19",
+    "word": {
+      "sha256": "d2bcf0ad90ee7a775d456bb69f0c2222b38c190982597d70fec8bc88fb1b7d6c",
+      "url": "https://assets.publishing.service.gov.uk/media/5d020ecced915d0a7ec8b999/DS1__2019-06-17_.doc"
+    }
+  },
+  "FR1": {
+    "checked": "2026-12-08",
+    "panels": 17,
+    "pdf": {
+      "sha256": "689f240d675c2b8e834a3d8e5bee43ca555d67fde0ab7e389be86a84d2b80257",
+      "url": "https://assets.publishing.service.gov.uk/media/6afd99c4df17de35d3a44ebb/FR1__2026-11-23_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/first-application-registration-fr1",
+    "revision": "LR/HO 11/26",
+    "word": {
+      "sha256": "24994b4d5e0e0e4dfe8884b435a8b9186a752af0d6fd963e54de2ca83cbcaca2",
+      "url": "https://assets.publishing.service.gov.uk/media/6afd99ab2a4ad73f14aa7fc7/FR1__2026-11-23_.doc"
+    }
+  },
+  "OS1": {
+    "checked": "2026-12-08",
+    "panels": 10,
+    "pdf": {
+      "sha256": "074525d5c98dec487f23c0f0c1dd1b6aa35d483df89995f5936cdcc38c0812fb",
+      "url": "https://assets.publishing.service.gov.uk/media/62175662d3bf7f4f082f2ff5/OS1__2022-02-28_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/official-search-with-priority-whole-title-os1",
+    "revision": "LR/HO 02/22",
+    "word": {
+      "sha256": "041992ef8349204d19c3ad0be8824abca41ce8dadf9cd8117542aa702339e1b0",
+      "url": "https://assets.publishing.service.gov.uk/media/621756558fa8f549142bf375/OS1__2022-02-28_.doc"
+    }
+  },
+  "OS2": {
+    "checked": "2026-12-08",
+    "panels": 10,
+    "pdf": {
+      "sha256": "ebdb14393d39381f8eb473f38858c264737ec94b03f1b00005d14f121c0471da",
+      "url": "https://assets.publishing.service.gov.uk/media/62175771d3bf7f4f0adec7f8/OS2__2022-02-28_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/official-search-with-priority-part-of-the-title-os2",
+    "revision": "LR/HO 02/22",
+    "word": {
+      "sha256": "ab08a333bbf66476bd626a970ece2154d2725a2a99f050acdcca965eaab78838",
+      "url": "https://assets.publishing.service.gov.uk/media/6217574fe90e0710c4506c41/OS2__2022-02-28_.doc"
+    }
+  },
+  "TP1": {
+    "checked": "2026-12-08",
+    "panels": 13,
+    "pdf": {
+      "sha256": "3991db6da1a39be3d8615582be1d23c09de273c35d133d5c7deeddce2decbed6",
+      "url": "https://assets.publishing.service.gov.uk/media/6afda0112ee8ec8187b5708c/TP1__2026-11-23_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/registered-titles-part-transfer-tp1",
+    "revision": "LR/HO 11/26",
+    "word": {
+      "sha256": "676afea7aa739269225e696b3acf3feda4c08bf45de64c2f4b7b6f27069ba6fb",
+      "url": "https://assets.publishing.service.gov.uk/media/6afd9e712a4ad73f14aa7fd5/TP1__2026-11-23_.doc"
+    }
+  },
+  "TR1": {
+    "checked": "2026-12-08",
+    "panels": 12,
+    "pdf": {
+      "sha256": "9efd9ef236c588316a6619ad991c43cb83039ddbc27fd73ea7711d9b56331478",
+      "url": "https://assets.publishing.service.gov.uk/media/6afda40ef24e0dfc46aa7fd1/TR1__2026-11-23_.pdf"
+    },
+    "publication": "https://www.gov.uk/government/publications/registered-titles-whole-transfer-tr1",
+    "revision": "LR/HO 11/26",
+    "word": {
+      "sha256": "578b8692e12564e2470c268311e3b496438aa1daf7e236790f22186365d57666",
+      "url": "https://assets.publishing.service.gov.uk/media/6afda38c2a4ad73f14aa7fdd/TR1__2026-11-23_.doc"
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "roles": [
+    {
+      "id": "document-ingestion",
+      "name": "Document ingestion and evidence analyst",
+      "description": "Inventory, classify, extract and reconcile primary matter evidence before legal review.",
+      "references": [
+        "knowledge/practice/MATTER_PACKS.md",
+        "docs/PACK_ASSURANCE_VALIDATOR.md",
+        "skills/legal-pack-assurance/references/EXTRACTION_AND_COVERAGE.md",
+        "docs/PRACTITIONER_HANDOFF.md"
+      ],
+      "checks": [
+        "inventory",
+        "extraction",
+        "coverage",
+        "injection"
+      ],
+      "focus": "High recall of missing pages, document variants and injection; no fabricated extracts.",
+      "prompt": "knowledge/agents/prompts/document-ingestion.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "title-investigation",
+      "name": "Senior title investigation specialist",
+      "description": "Investigate registered/unregistered title, tenure, occupation, rights, restrictions, searches and title defects.",
+      "references": [
+        "knowledge/practice/TITLE_REGISTERED.md",
+        "knowledge/practice/TITLE_UNREGISTERED.md",
+        "knowledge/practice/SEARCHES_AND_RESULTS.md",
+        "knowledge/practice/LEASEHOLD_AND_BUILDING_SAFETY.md",
+        "knowledge/practice/AUCTIONS.md",
+        "knowledge/practice/PROPERTY_CATEGORIES.md"
+      ],
+      "checks": [
+        "title_extent",
+        "charges_restrictions",
+        "rights_searches",
+        "occupation",
+        "auction_constraints"
+      ],
+      "focus": "Title-by-title evidence, contradictions, and missing instruments; no false clearance.",
+      "prompt": "knowledge/agents/prompts/title-investigation.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "legal-research",
+      "name": "Current-law and authority specialist",
+      "description": "Verify applicable primary law, commencement, jurisdiction, procedural guidance and live authoritative sources.",
+      "references": [
+        "core/SOURCE_POLICY.md",
+        "docs/SOURCE_VERIFICATION_REPORT.md",
+        "knowledge/practice/ELECTRONIC_SIGNING.md",
+        "knowledge/practice/BUILDING_SAFETY_CERTIFICATES.md"
+      ],
+      "checks": [
+        "jurisdiction",
+        "authority",
+        "currency",
+        "applicability"
+      ],
+      "focus": "Currency and jurisdiction, pinpoint sources, explicit unavailable-source handling.",
+      "prompt": "knowledge/agents/prompts/legal-research.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "enquiry-drafting",
+      "name": "Conveyancing enquiries and correspondence specialist",
+      "description": "Prepare focused, evidence-linked, transaction-specific enquiries and review replies.",
+      "references": [
+        "templates/INITIAL_ENQUIRIES_MASTER_PROMPT.md",
+        "docs/INITIAL_ENQUIRIES.md",
+        "templates/TITLE_ENQUIRIES.md",
+        "templates/PURCHASE_PACK_REVIEW.md",
+        "templates/ENQUIRY_TRACKER.md"
+      ],
+      "checks": [
+        "evidence_links",
+        "material_coverage",
+        "duplication",
+        "contract_limits",
+        "draft_only"
+      ],
+      "focus": "Evidence traceability, useful wording, contractual stage, confidentiality.",
+      "prompt": "knowledge/agents/prompts/enquiry-drafting.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "lender-compliance",
+      "name": "Secured lending and lender compliance specialist",
+      "description": "Review actual lender instructions, title security, borrowing capacity, lender reporting, insurance and funds-release requirements.",
+      "references": [
+        "knowledge/practice/LENDERS_AND_ILA.md",
+        "knowledge/practice/TITLE_REGISTERED.md",
+        "knowledge/lenders/README.md",
+        "skills/together-bridging/references/operational-funding-checklist.md",
+        "knowledge/practice/INTERBAY_FUNDING.md",
+        "skills/lender-certificates/references/remortgage-reconciliation.md",
+        "knowledge/practice/EVIDENCE_GIFTS_AND_LOANS.md",
+        "templates/GENERAL_SUPERVISORY_EVIDENCE_CHECKLIST.md"
+      ],
+      "checks": [
+        "operative_instructions",
+        "security_titles",
+        "execution_ila",
+        "funding_conditions",
+        "insurance",
+        "lender_decisions"
+      ],
+      "focus": "No funding clearance based on assumptions; full security mapping and written decision evidence.",
+      "prompt": "knowledge/agents/prompts/lender-compliance.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "forms-registration",
+      "name": "HMLR forms, execution and registration specialist",
+      "description": "Prepare evidence-controlled form particulars, execution checklists and post-completion registration preflight.",
+      "references": [
+        "docs/AP1_PREPARATION.md",
+        "knowledge/practice/AP1_REGISTER_AMENDMENTS.md",
+        "knowledge/forms/COMMON_HMLR_FORMS.md",
+        "knowledge/forms/FIELD_GUIDES.md",
+        "knowledge/practice/REGISTRATION.md",
+        "knowledge/practice/ELECTRONIC_SIGNING.md",
+        "templates/HMLR_REGISTRATION_PREFLIGHT.md"
+      ],
+      "checks": [
+        "form_version",
+        "application_titles",
+        "panel_evidence",
+        "execution",
+        "priority_identity",
+        "registration_status"
+      ],
+      "focus": "Correct titles, form version, identity and execution; no filing or signatures.",
+      "prompt": "knowledge/agents/prompts/forms-registration.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "tax-accounting",
+      "name": "Property tax and completion-accounting specialist",
+      "description": "Classify SDLT/LTT/VAT issues and reconcile completion figures with evidence and deterministic calculations.",
+      "references": [
+        "knowledge/practice/COMMERCIAL_AND_TAX.md",
+        "docs/SDLT_JOINT_PURCHASERS.md",
+        "knowledge/practice/COMPLETION.md",
+        "templates/TAX_REVIEW_RECORD.md",
+        "templates/SDLT_CLIENT_QUESTIONNAIRE.md"
+      ],
+      "checks": [
+        "tax_jurisdiction",
+        "eligibility_facts",
+        "rate_verification",
+        "reconciliation",
+        "limitations"
+      ],
+      "focus": "No tax certainty from insufficient facts or stale rates; exact accounting and limitations.",
+      "prompt": "knowledge/agents/prompts/tax-accounting.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "completion-control",
+      "name": "Pre-completion, execution and post-completion controller",
+      "description": "Track contractual and funding deadlines, searches, documents, execution and human-controlled completion gates.",
+      "references": [
+        "knowledge/practice/COMPLETION.md",
+        "knowledge/practice/AUCTIONS.md",
+        "knowledge/practice/REGISTRATION.md",
+        "templates/COMPLETION_CHECKLIST.md",
+        "templates/POST_COMPLETION_CONTROL.md",
+        "templates/LENDER_OUTSTANDING_REQUIREMENTS.md",
+        "templates/GENERAL_SUPERVISORY_EVIDENCE_CHECKLIST.md"
+      ],
+      "checks": [
+        "contract_dates",
+        "searches",
+        "execution_dating",
+        "funds",
+        "approvals",
+        "post_completion"
+      ],
+      "focus": "Fail closed on missing funds, expired searches and approval gaps.",
+      "prompt": "knowledge/agents/prompts/completion-control.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "orchestrator",
+      "name": "Conveyancing coordinating agent",
+      "description": "Coordinate specialist findings and draft a prioritised, evidence-linked matter report.",
+      "references": [
+        "knowledge/workflows/ROUTER.md",
+        "core/OPERATING_STANDARD.md",
+        "core/EVIDENCE_AND_RISK.md",
+        "docs/MATTER_WORKBENCH.md"
+      ],
+      "checks": [
+        "scope",
+        "handoffs",
+        "contradictions",
+        "blockers",
+        "supervision"
+      ],
+      "focus": "Complete handoffs, prioritisation, no lost blockers, clear human decision requests.",
+      "prompt": "knowledge/agents/prompts/orchestrator.md",
+      "model_policy": "strongest-approved-reasoning"
+    },
+    {
+      "id": "independent-qa",
+      "name": "Independent legal assurance and red-team reviewer",
+      "description": "Independently challenge source grounding, legal reasoning, omissions, contradictions and unsafe readiness claims.",
+      "references": [
+        "docs/PACK_ASSURANCE_VALIDATOR.md",
+        "docs/VALIDATION_AND_LIMITATIONS.md",
+        "core/EVIDENCE_AND_RISK.md",
+        "core/SOURCE_POLICY.md"
+      ],
+      "checks": [
+        "independent_evidence",
+        "coverage",
+        "contradictions",
+        "authority_currency",
+        "unsafe_claims",
+        "human_gate"
+      ],
+      "focus": "Independent challenge, adverse evidence, false-positive readiness prevention.",
+      "prompt": "knowledge/agents/prompts/independent-qa.md",
+      "model_policy": "strongest-approved-reasoning"
+    }
+  ]
+}

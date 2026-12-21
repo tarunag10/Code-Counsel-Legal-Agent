@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "core_agents": [
+    "matter-intake",
+    "deadline",
+    "correspondence",
+    "due-diligence",
+    "transaction",
+    "disclosure",
+    "regulatory-intelligence",
+    "contract-obligations",
+    "knowledge-management",
+    "quality-assurance",
+    "billing-support",
+    "client-reporting"
+  ],
+  "specialists": [
+    {
+      "id": "conveyancing-specialist",
+      "domain": "conveyancing",
+      "triggers": [
+        "matter.intake",
+        "document.received",
+        "explicit profile configuration",
+        "validated handoff import"
+      ],
+      "tasks": [
+        "plan",
+        "screen",
+        "import"
+      ],
+      "core_role_mapping": {
+        "document-ingestion": [
+          "matter-intake",
+          "due-diligence"
+        ],
+        "title-investigation": [
+          "due-diligence"
+        ],
+        "legal-research": [
+          "regulatory-intelligence"
+        ],
+        "enquiry-drafting": [
+          "correspondence"
+        ],
+        "lender-compliance": [
+          "transaction"
+        ],
+        "forms-registration": [
+          "transaction",
+          "deadline"
+        ],
+        "tax-accounting": [
+          "transaction"
+        ],
+        "completion-control": [
+          "transaction",
+          "deadline"
+        ],
+        "orchestrator": [
+          "matter-intake",
+          "client-reporting"
+        ],
+        "independent-qa": [
+          "quality-assurance"
+        ]
+      },
+      "authority": "private review records and artifacts only",
+      "independent_subagent_roles_executed": false
+    },
+    {
+      "id": "litigation-specialist",
+      "domain": "litigation",
+      "triggers": [
+        "matter.intake",
+        "document.received",
+        "explicit profile configuration",
+        "validated handoff import"
+      ],
+      "tasks": [
+        "plan",
+        "screen",
+        "import"
+      ],
+      "core_role_mapping": {
+        "intake": [
+          "matter-intake"
+        ],
+        "evidence": [
+          "disclosure",
+          "due-diligence"
+        ],
+        "research": [
+          "regulatory-intelligence"
+        ],
+        "route": [
+          "matter-intake"
+        ],
+        "service": [
+          "deadline",
+          "correspondence"
+        ],
+        "deadlines": [
+          "deadline"
+        ],
+        "drafting": [
+          "correspondence"
+        ],
+        "coordinator": [
+          "client-reporting"
+        ],
+        "qa": [
+          "quality-assurance"
+        ]
+      },
+      "authority": "private review records and artifacts only",
+      "independent_subagent_roles_executed": false
+    },
+    {
+      "id": "contract-specialist",
+      "domain": "contract",
+      "triggers": [
+        "matter.intake",
+        "document.received",
+        "explicit profile configuration",
+        "validated handoff import"
+      ],
+      "tasks": [
+        "plan",
+        "screen",
+        "import"
+      ],
+      "core_role_mapping": {
+        "intake": [
+          "matter-intake"
+        ],
+        "risk": [
+          "due-diligence"
+        ],
+        "drafting": [
+          "correspondence"
+        ],
+        "execution": [
+          "transaction",
+          "contract-obligations"
+        ],
+        "qa": [
+          "quality-assurance"
+        ]
+      },
+      "authority": "private review records and artifacts only",
+      "independent_subagent_roles_executed": false
+    }
+  ]
+}

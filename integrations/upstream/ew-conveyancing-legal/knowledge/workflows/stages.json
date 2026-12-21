@@ -1,0 +1,908 @@
+[
+  {
+    "id": "intake",
+    "title": "Initial instructions",
+    "sequence": 1,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Record retainer/client role and title(s)",
+      "Confirm property jurisdiction and transaction type",
+      "Obtain contract and key dates",
+      "Identify proposed completion funding",
+      "Confirm role, scope, authority and any proposed separate representation against instructions",
+      "Reconcile identities, property, title numbers, transaction type, jurisdiction and key dates with documents",
+      "Record proposed funding, dependencies, urgency and any missing instruction or engagement evidence"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "instruction letter",
+      "sale memorandum",
+      "offer/auction notice"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "missing authority or conflicting client interests"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "scope confirmed; client and roles evidenced"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Matter scope and client role summary",
+      "Property, jurisdiction and transaction summary",
+      "Key date and deadline register",
+      "Proposed funding summary"
+    ],
+    "review_prompts": [
+      "Are the parties, property and scope consistent across instructions and documents?",
+      "Which dates are actual deadlines and what evidence establishes them?"
+    ],
+    "escalation_triggers": [
+      "Unclear authority, conflict, property identity or jurisdiction",
+      "A deadline precedes necessary instructions or checks"
+    ]
+  },
+  {
+    "id": "cdd",
+    "title": "Client due diligence and conflicts",
+    "sequence": 2,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Complete client identity and beneficial ownership checks",
+      "Check authority/capacity and conflict position",
+      "Screen sanctions/PEP and financial crime risk in approved firm systems",
+      "Record the firm-approved identity and beneficial ownership checks and their evidence references",
+      "Record capacity, authority, conflict assessment and screening outcome in approved systems",
+      "Refer discrepancies and unresolved risk to the responsible compliance officer"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "ID/KYC documents",
+      "corporate register where relevant"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "intake"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "unresolved client/beneficial owner verification or conflict"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "supervisor confirms risk-based onboarding"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Identity and beneficial ownership check record",
+      "Authority and capacity record",
+      "Conflict check outcome",
+      "Sanctions/PEP screening reference and escalation status"
+    ],
+    "review_prompts": [
+      "Who is the client, who controls the client, and who has authority to instruct?",
+      "Are identity, conflicts and screening results recorded without treating AI output as clearance?"
+    ],
+    "escalation_triggers": [
+      "Identity or ownership discrepancy, lack of authority or potential conflict",
+      "Unresolved sanctions, PEP or compliance escalation"
+    ]
+  },
+  {
+    "id": "aml",
+    "title": "AML and funds",
+    "sequence": 3,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Obtain verifiable source of funds and where required wealth",
+      "Reconcile bank chain/transfers to contribution",
+      "Flag third-party gifts, company accounts or unexplained cash",
+      "Map each contribution to evidence and reconcile transfers, lender funds and third-party gifts",
+      "Record source of wealth assessment where required by the firm’s risk assessment",
+      "Refer unexplained gaps or changes to the firm’s compliance process; record the decision reference"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "bank-issued statement evidence",
+      "funds/source of wealth documents"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "cdd"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "unexplained or incompatible source of funds"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "funding chain reviewed by firm compliance"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Source-of-funds trail and reconciliation",
+      "Source-of-wealth rationale where required",
+      "Gift/third-party/company-funds assessment",
+      "Compliance escalation or clearance reference"
+    ],
+    "review_prompts": [
+      "Does evidence support the entire funds trail and the timing and amount of contributions?",
+      "Are third-party funds, changed payment details and unexplained gaps independently investigated?"
+    ],
+    "escalation_triggers": [
+      "Unexplained funds, inconsistent evidence or unapproved third-party contribution",
+      "Payment diversion warning or unresolved compliance referral"
+    ]
+  },
+  {
+    "id": "contract",
+    "title": "Contract pack",
+    "sequence": 4,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Compare the draft contract, sale memorandum, property particulars and title identifiers for consistency",
+      "Record parties, price, deposit, tenure, property extent, included items, VAT wording and vacant-possession/occupation terms where relevant",
+      "Review incorporated standard conditions, every special condition, completion mechanics, default consequences and any notice provisions",
+      "Identify missing papers, non-standard obligations, amendments needed and points requiring client or lender instructions",
+      "Prepare a clause-referenced contract issues and amendments schedule for lawyer review"
+    ],
+    "conditional_tasks": [
+      "For auction or deadline-led transactions, extract the actual completion date, notice mechanics, deposit terms and any accelerated obligations from the pack",
+      "For new build, leasehold, company, mixed-use or VAT-sensitive transactions, add the relevant profile and specialist module review",
+      "Where the borrower has lender representation, check contractual terms against the actual offer and lender instructions and record any referral"
+    ],
+    "documents_required": [
+      "draft contract and incorporated conditions",
+      "sale memorandum or auction particulars",
+      "title documents and plan",
+      "seller property forms and replies",
+      "special conditions and referenced documents",
+      "amendments, side letters or incentives where supplied"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "aml"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "onerous unapproved contract default or uncertain property extent"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "all material terms understood and instructions obtained"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Parties, property, title, tenure, price and deposit cross-check",
+      "Clause-referenced terms and special-condition summary",
+      "Material deviations, liabilities, deadlines and default consequences",
+      "Missing/referenced documents and targeted questions",
+      "Agreed amendments and client instructions record",
+      "Lender referral/decision record where required",
+      "Exchange and completion mechanics summary for lawyer review"
+    ],
+    "review_prompts": [
+      "Does the contract identify the same parties, title/property extent and tenure as the instructions and evidence?",
+      "Which incorporated, varied or special terms depart from the expected transaction or create unusual cost, risk or timing?",
+      "Are all referenced documents available and reviewed, or explicitly listed as missing?",
+      "What must the client understand or decide before an irreversible step?",
+      "What lender approval or disclosure is required by the actual instructions?"
+    ],
+    "escalation_triggers": [
+      "Property, party, title or price mismatch",
+      "Unreviewed incorporated document or material non-standard obligation",
+      "Unclear deposit, completion, default, notice or vacant-possession arrangement",
+      "Possible VAT, incentive, linked transaction or lender-security issue",
+      "Contract deadline that may expire before required advice, evidence or approval"
+    ]
+  },
+  {
+    "id": "title",
+    "title": "Title investigation",
+    "sequence": 5,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Identify and review the correct current register and title plan, or establish the unregistered title evidence chain",
+      "Reconcile registered proprietor/seller, title number, class, extent and tenure against the contract and physical/property evidence",
+      "Analyse relevant property, proprietorship and charges entries and each referenced or filed instrument",
+      "Map rights, reservations, covenants, easements, leases, charges, restrictions, notices and other interests to their evidence and practical effect",
+      "Track each title defect, missing deed, consent, discharge or third-party dependency with a proposed evidence-based cure"
+    ],
+    "conditional_tasks": [
+      "For unregistered title, build the epitome and assess root, land charges and evidence gaps under the unregistered title module",
+      "For leasehold, estate, shared ownership, development or auction matters, add the relevant specialist module and profile checks",
+      "For lender representation, assess title against actual lender requirements and record report/approval status"
+    ],
+    "documents_required": [
+      "current official register and title plan or complete unregistered epitome",
+      "all relevant filed deeds and referenced instruments",
+      "contract plan and sale particulars",
+      "evidence addressing charges, restrictions, rights and consents",
+      "relevant leases, transfers, variations and prior conveyances as applicable"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "contract"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "material defect, defective root, unresolved charge or third-party right"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "title findings supported by source evidence"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Title identity, class, tenure and extent reconciliation with source locators",
+      "Property, proprietorship and charges register analysis or unregistered evidence-chain summary",
+      "Rights, covenants, easements, restrictions, charges and notices schedule",
+      "Plan/physical extent and access discrepancies requiring investigation",
+      "Missing instruments and defect/cure tracker with responsible party",
+      "Lender title-reporting and approval items where applicable",
+      "Draft title conclusions and residual assumptions for human review"
+    ],
+    "review_prompts": [
+      "Does each title conclusion trace to the current register, filed instrument or other identified evidence?",
+      "Are plans and descriptions consistent, and what cannot be verified from supplied material?",
+      "What third-party rights, restrictions or obligations affect use, access, transfer, mortgage or registration?",
+      "Is there evidence for discharge, consent or compliance, rather than an unsupported assertion?",
+      "What remains uncertain and what document or enquiry could resolve it?"
+    ],
+    "escalation_triggers": [
+      "Uncertain ownership, title extent, class or root",
+      "Unresolved charge, restriction, adverse right or missing instrument",
+      "Material plan, access, boundary or contract discrepancy",
+      "Evidence does not establish required discharge, consent or compliance",
+      "Potential title defect affecting use, marketability, lender security or registration"
+    ]
+  },
+  {
+    "id": "searches",
+    "title": "Searches and enquiries",
+    "sequence": 6,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Create a search plan based on jurisdiction, property, transaction profile, tenure, client instructions and actual lender requirements",
+      "Record each search as not considered, not required with rationale, ordered, received, reviewed or superseded; capture provider, scope, result date and limitations",
+      "Compare search results with title, contract, property forms, inspection information and other supplied evidence",
+      "Raise precise, numbered enquiries tied to the search/document source and track response, evidence and unresolved status",
+      "Assess whether a result requires client advice, specialist input, insurance consideration or lender referral without treating any as automatic clearance"
+    ],
+    "conditional_tasks": [
+      "Add local, drainage, environmental, highways, planning, mining, flood, commons/village green, chancel or other enquiries only where relevant to the location, property and risk assessment",
+      "For leasehold, new build, commercial, rural or development matters, use the applicable profile and specialist module to identify additional searches and enquiries",
+      "Where a search is not obtained, record who made that decision, the stated rationale, client instruction and any lender position"
+    ],
+    "documents_required": [
+      "search plan and search order/receipt records",
+      "search results with scope, date and limitations",
+      "title and contract documents used for cross-checking",
+      "enquiry schedule and replies with source attachments",
+      "client/lender decisions or specialist reports where relevant"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "title"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "search defect not resolved or required lender approval absent"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "results assessed and material issues resolved or formally accepted"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Search plan with each search status, rationale, provider/scope and result date",
+      "Search limitation and adverse-result register with source locators",
+      "Cross-check findings against title, contract and other evidence",
+      "Numbered enquiry log with response/evidence and unresolved status",
+      "Client advice, specialist referral and lender referral/decision records",
+      "Outstanding actions with owner and relevant transaction deadline"
+    ],
+    "review_prompts": [
+      "Which searches are appropriate for this property and transaction, and what is the recorded basis?",
+      "What is outside the search provider’s scope or date coverage?",
+      "Do search results conflict with title, contract or other evidence?",
+      "Does each material result have a response, advice path, or expressly documented unresolved status?",
+      "Has an omitted search or accepted risk been documented with client and lender implications?"
+    ],
+    "escalation_triggers": [
+      "Adverse or inconsistent result affecting access, use, value, safety, planning or security",
+      "Search missing, out of scope, stale for the transaction, or subject to material limitation",
+      "No adequate response/evidence for a material enquiry",
+      "Client proposes to proceed with an unresolved risk or waived search",
+      "Lender approval or specialist advice may be required but is not evidenced"
+    ]
+  },
+  {
+    "id": "leasehold",
+    "title": "Leasehold/estate management",
+    "sequence": 7,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Review the lease and variations for term, rent/review, repair, insurance, use, alienation, alterations, service and enforcement provisions",
+      "Reconcile the lease plan, demise, rights, reservations and obligations against title and contract evidence",
+      "Review the management information for service charges, reserve funds, accounts, budgets, planned works, insurance, arrears and disputes where provided",
+      "Identify required notices, certificates, consents, licences, deeds, certificates of compliance and fees from the lease, title and actual lender requirements",
+      "Identify relevant building-safety status and evidence questions; do not infer status from building type or a single certificate",
+      "Track missing management, landlord, resident-management or building-safety evidence and the party responsible for obtaining it"
+    ],
+    "conditional_tasks": [
+      "For a flat, block, estate, shared ownership or managed development, assess the relevant management structure and transaction-profile checks",
+      "Where works, major charges, disputes, insurance claims, arrears or building-safety matters are indicated, request the underlying evidence and seek specialist review as appropriate",
+      "Where lender security is involved, check the actual lease requirements and lender instructions and record any referral or approval"
+    ],
+    "documents_required": [
+      "lease and all variations, deeds and plans",
+      "official register and filed lease/instruments",
+      "LPE1/TA7 or current management pack and supporting accounts/budgets",
+      "insurance schedule and relevant claims information",
+      "licences, consents, certificates, notices and fee schedule as applicable",
+      "building-safety material and correspondence relevant to the property where applicable"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "searches"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "registration restriction or missing essential landlord certificate"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "consents and conditions mapped"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Lease term, rent, review, repair, use, alienation and enforcement summary with clause references",
+      "Demise, rights, reservations and lease/title/contract consistency check",
+      "Service-charge, reserve, budget, planned-works, insurance, arrears and dispute summary",
+      "Consents, notices, certificates, deeds, compliance steps, fees and responsible-party tracker",
+      "Building-safety evidence/status questions and unresolved items where relevant",
+      "Client/lender advice and referral records tied to evidence",
+      "Outstanding management-pack items and actions with owner/deadline"
+    ],
+    "review_prompts": [
+      "Which lease provisions affect ownership, occupation, transfer, mortgage, costs or future use?",
+      "Are the lease, plan, register and contract consistent about the property and rights?",
+      "What do the management documents show, and which periods or documents are missing?",
+      "Which post-completion or registration steps require a landlord, manager, resident body or other third party?",
+      "What building-safety evidence is available, what does it actually establish, and what remains unanswered?"
+    ],
+    "escalation_triggers": [
+      "Unclear or short lease term, rent review, use, repair, insurance or alienation position",
+      "Material inconsistency between lease, plan, register and contract",
+      "Unquantified major works, substantial disputed charges, material arrears or insurance concerns",
+      "Required consent, certificate, deed or notice path unclear or unavailable",
+      "Building-safety evidence incomplete, inconsistent or potentially material to occupation, value or lender security"
+    ]
+  },
+  {
+    "id": "mortgage",
+    "title": "Mortgage and lender compliance",
+    "sequence": 8,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Identify lender instruction source and version",
+      "Compare offer against security, valuation assumptions and title facts",
+      "Track each lender requirement with evidence and reporting/approval",
+      "Reconcile the offer, borrower, property, loan amount, validity and special conditions to the matter",
+      "Review applicable lender instructions and current lender-specific requirements; track each condition and evidence",
+      "Record any required report, consent or waiver from the actual lender and its decision"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "mortgage offer",
+      "specific instructions",
+      "applicable handbook Part 1/2/3",
+      "report-on-title issues"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "leasehold"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "unreported disclosable issue or unmet mortgage completion condition"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "all lender conditions verified/waived by authorised lender"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Applicable lender instruction sources and versions",
+      "Condition-by-condition evidence and status register",
+      "Disclosure, referral and lender decision log",
+      "Outstanding conditions to completion"
+    ],
+    "review_prompts": [
+      "Are offer conditions and title/contract details consistent with the evidence?",
+      "What must be disclosed to the lender and has its decision been received?"
+    ],
+    "escalation_triggers": [
+      "Offer expiry, discrepancy, unmet condition or unauthorised change",
+      "Unanswered lender referral or unverified lender waiver"
+    ]
+  },
+  {
+    "id": "client-report",
+    "title": "Reports and instructions",
+    "sequence": 9,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Issue client title and financial report",
+      "Explain mortgage restrictions, searches, defects, risks and tax assumptions",
+      "Obtain specific informed instructions and sign-off",
+      "Prepare an evidence-linked report of title, search results, costs and material risks",
+      "Record advice, outstanding enquiries, decisions and express client instructions",
+      "Identify lender disclosures and any specialist referral without assuming acceptance"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "title report",
+      "search summary",
+      "financial statement",
+      "mortgage report"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "mortgage"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "informed consent absent for material risk"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "client instructions evidenced"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Client report and financial summary reference",
+      "Risks, assumptions and options explained",
+      "Client instructions and informed decisions",
+      "Outstanding client actions"
+    ],
+    "review_prompts": [
+      "Can every material conclusion be traced to evidence?",
+      "Has the client been advised of remaining risk and actually instructed on it?"
+    ],
+    "escalation_triggers": [
+      "Material risk or exception not explained or unresolved",
+      "Missing instructions, uncertainty or conflict with lender requirements"
+    ]
+  },
+  {
+    "id": "exchange",
+    "title": "Exchange",
+    "sequence": 10,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Verify contract agreed, title/searches/lender approvals and agreed deposit",
+      "Check chain position, property insurance responsibility and authority",
+      "Obtain authorised exchange instruction and record exchange particulars",
+      "Check agreed contract, deposit, completion date and outstanding conditions against evidence",
+      "Record express authority and professional confirmation that all relevant matters have been reviewed",
+      "Track unresolved title, funds, searches, lender and client instruction issues for human decision"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "signed contract",
+      "deposit confirmation",
+      "exchange authority"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "client-report"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "material outstanding prerequisite or no authority"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "exchange only with authorised conveyancer decision"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Pre-exchange conditions checklist and evidence references",
+      "Deposit and chain position",
+      "Insurance responsibility and authority record",
+      "Exchange particulars recorded by authorised conveyancer"
+    ],
+    "review_prompts": [
+      "Are the final contractual terms and completion date agreed and evidenced?",
+      "Are all material blockers resolved or referred for a documented authorised decision?"
+    ],
+    "escalation_triggers": [
+      "Missing client authority or unreviewed contract",
+      "Unresolved material issue, funds uncertainty or lender condition"
+    ]
+  },
+  {
+    "id": "precompletion",
+    "title": "Pre-completion",
+    "sequence": 11,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Raise requisitions, review TA13 or equivalent replies",
+      "Obtain redemption figures, completion statement and undertakings",
+      "Complete OS1/OS2 as applicable, bankruptcy search, finance and restrictions",
+      "Record priority and bankruptcy search details where applicable, validity and adverse entries",
+      "Reconcile completion statement, redemption figures, lender funds, client funds and undertakings",
+      "Verify payment instructions through the firm’s independently approved process and record authority"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "seller completion statement",
+      "mortgage redemption",
+      "priority and bankruptcy results"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "exchange"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "search priority expired, uncertain redemption or completion funds gap"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "title priority and completion mechanics validated"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Requisitions and replies status",
+      "Priority/bankruptcy search and expiry tracking",
+      "Redemption, undertakings and completion funds reconciliation",
+      "Outstanding pre-completion actions and owner"
+    ],
+    "review_prompts": [
+      "Are search results, expiry dates, redemption figures and completion funds supported by current evidence?",
+      "Are changed bank details independently verified through an approved channel?"
+    ],
+    "escalation_triggers": [
+      "Adverse search, expired protection or unverified priority deadline",
+      "Funds shortfall, disputed redemption or suspicious payment instruction"
+    ]
+  },
+  {
+    "id": "completion",
+    "title": "Completion",
+    "sequence": 12,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Reconcile funds and execute completion statement",
+      "Review conditions, payment verification and completion undertakings",
+      "Check dated documents, release/possession and completion confirmations",
+      "Prepare the completion ledger, payment schedule and conditions for human review",
+      "Record actual completion confirmation, date, payment evidence and key release arrangements",
+      "Track redemption, undertakings and notices with responsible person and evidence"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "ledger reconciliation",
+      "completion statement",
+      "executed deeds",
+      "completion authorisation"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "precompletion"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "no cleared funds, no bank-verification or missing essential documents"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "lawyer confirms cleared funds, conditions and completion"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Completion funds and ledger reconciliation",
+      "Completion conditions and payment verification record",
+      "Completion confirmation and time",
+      "Deeds, keys/possession and undertakings follow-up"
+    ],
+    "review_prompts": [
+      "Do reconciled funds and actual authority cover the intended payments?",
+      "Is completion supported by actual confirmation rather than an anticipated date?"
+    ],
+    "escalation_triggers": [
+      "Unverified payment instructions, shortfall or unauthorised payment",
+      "Unconfirmed completion, discharge or outstanding undertaking"
+    ]
+  },
+  {
+    "id": "tax",
+    "title": "Tax compliance",
+    "sequence": 13,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Determine England SDLT versus Wales LTT and tax effective date",
+      "Check consideration, reliefs, surcharge, VAT and exemption",
+      "Prepare return/payment where notifiable and obtain certificate",
+      "Determine jurisdiction, effective date, consideration, transaction features and return requirements from evidence",
+      "Record the tax analysis, applicable rates and reliefs, calculation, approval and filing deadline for human review",
+      "Track return submission, payment and the actual certificate where required"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "tax return",
+      "calculation with legal basis",
+      "certificate/receipt"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "completion"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "unverified rate, inconsistent facts or tax deadline missed"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "authorised return filed and tax paid where due"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Jurisdiction and effective-date basis",
+      "Consideration, relief and surcharge assumptions for review",
+      "Return/payment responsibility and deadline",
+      "Filed return, payment and certificate/receipt references"
+    ],
+    "review_prompts": [
+      "Have linked transactions, reliefs and unusual consideration been assessed by the appropriate specialist?",
+      "Is the tax result expressly unverified if current rules or facts cannot be confirmed?"
+    ],
+    "escalation_triggers": [
+      "Uncertain jurisdiction, effective date, consideration or relief",
+      "Tax calculation or return cannot be independently verified before deadline"
+    ]
+  },
+  {
+    "id": "registration",
+    "title": "Registration",
+    "sequence": 14,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Select accurate application forms and edition",
+      "Comply with restrictions and fees, prepare certified supporting evidence",
+      "Lodge within priority period; manage requisitions and receipt",
+      "Record title, disposition, application documents, restriction compliance, fee and supporting evidence",
+      "Track application submission, official reference, priority expiry and requisition deadlines",
+      "Reconcile completed register and title plan with application, charges and lender requirements"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "AP1/FR1 and deed(s)",
+      "SDLT5/WRA evidence",
+      "discharge/identity/certificates"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "tax"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "missing discharge, consent, evidence or deadline"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "application acceptance monitored and registration confirmed"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Application type, forms and supporting evidence checklist",
+      "Restriction/consent/discharge satisfaction evidence",
+      "Priority expiry and lodgement tracking",
+      "Requisition owner, response and registration outcome"
+    ],
+    "review_prompts": [
+      "Is each document, signature, identity requirement and consent supported and checked?",
+      "Has the final register actually been received and compared against the application?"
+    ],
+    "escalation_triggers": [
+      "Missing or defective execution, identity, consent, fee or certificate",
+      "Priority expiry, requisition deadline, cancellation risk or final register discrepancy"
+    ]
+  },
+  {
+    "id": "closure",
+    "title": "Post-completion and file closure",
+    "sequence": 15,
+    "applies": "unless expressly not applicable on documented review",
+    "mandatory_tasks": [
+      "Check updated title and lender charge entries",
+      "Serve landlord/management notices; confirm any Companies House filing",
+      "Issue final title report to client and lender; reconcile file balances",
+      "Confirm registration outcome and review final register, plan and charge entries",
+      "Track completion of notices, undertakings, lender reporting, client reporting and documents",
+      "Record residual actions, ownership and retention in the firm’s approved system"
+    ],
+    "conditional_tasks": [
+      "Add requirements from the selected matter profile, lender instructions, tenancy and local searches"
+    ],
+    "documents_required": [
+      "updated official copies",
+      "closing statement",
+      "notice receipts",
+      "final lender report"
+    ],
+    "responsible_parties": [
+      "conducting conveyancer",
+      "supervisor as applicable"
+    ],
+    "dependencies": [
+      "registration"
+    ],
+    "deadlines": "Calculate from relevant contract, statute, lender offer and documentary dates",
+    "professional_obligations": [
+      "SRA/CLC professional duties as applicable",
+      "confidentiality and evidence accuracy"
+    ],
+    "risks": [
+      "unregistered lender security or outstanding undertaking"
+    ],
+    "client_confirmation": "Document express instructions when risks, cost or irrevocable steps arise",
+    "lender_reporting": "Use actual lender instructions; not automatically required for every transaction",
+    "completion_criteria": [
+      "all required entries and notices evidenced; residual tasks allocated"
+    ],
+    "default_status": "outstanding",
+    "expected_outputs": [
+      "Updated title and lender charge evidence",
+      "Landlord/management notices and receipts",
+      "Client/lender final report references",
+      "Final account, undertakings and residual task closure"
+    ],
+    "review_prompts": [
+      "Is registration complete rather than merely lodged?",
+      "Are outstanding undertakings, notices and lender reporting evidenced?"
+    ],
+    "escalation_triggers": [
+      "Registration incomplete, cancelled or materially inconsistent",
+      "Outstanding undertaking or unresolved post-completion obligation"
+    ]
+  }
+]

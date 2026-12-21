@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "deadline",
+  "required": [
+    "event",
+    "source_ids",
+    "status"
+  ],
+  "properties": {
+    "event": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trigger_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "status": {
+      "enum": [
+        "unknown",
+        "provisional",
+        "disputed",
+        "reviewed"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "time": {
+      "type": "string",
+      "minLength": 1
+    },
+    "court": {
+      "type": "string",
+      "minLength": 1
+    },
+    "calendar_coverage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "override_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "reviewer": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

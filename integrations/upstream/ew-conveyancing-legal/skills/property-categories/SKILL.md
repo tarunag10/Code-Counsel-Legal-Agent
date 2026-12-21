@@ -1,0 +1,16 @@
+---
+name: property-categories
+description: Use for agricultural land and tenancies, commonhold, lease extensions, enfranchisement, right to manage, equity release, remortgage, new lease grants, Right to Buy, easements and other land rights, sale and purchase including buy-to-let and new-build developer transactions, and registration in England and Wales.
+---
+
+# Specialist property matter categories
+
+First load `../../SKILL.md`, `../../core/OPERATING_STANDARD.md`, `../../core/EVIDENCE_AND_RISK.md`, `../../core/SOURCE_POLICY.md` and `../../knowledge/workflows/ROUTER.md`. Then open `../../knowledge/practice/PROPERTY_CATEGORIES.md` for the applicable category and the existing modules identified there. Select the corresponding profile(s) in `../../knowledge/workflows/profiles.json`. A matter can trigger multiple profiles; do not discard the normal buyer/seller, lender, leasehold, new-build or registration controls when applying a specialist one.
+
+1. Establish property jurisdiction (not client's address), role, legal estate and matter purpose. Separate an ordinary capital-raising remortgage from regulated equity release; commonhold from leasehold; Right to Manage from purchase of a freehold; Right to Buy from shared ownership; grant from assignment, extension and surrender; public access rights from private rights. Ask only essential outstanding facts.
+2. Load actual title, plans, deeds, leases, finance and evidence; record document IDs and page/clause references. Select current official statutes, commencement instruments, transitional provisions and HMLR guidance before legal conclusions or deadlines. The source links in the module are starting points, not verified legal rules for a matter. Never use the same English housing or tax route for Wales without checking.
+3. Apply the existing 15-stage workbench. Specialist evidence, proposed enquiries, notices/service proof, funding, tax, execution and registration go into the relevant stages, with actual dates and named owners when known. Only mark a stage not applicable with rationale and lawyer review; no automatic completion.
+4. Draft tailored preliminary enquiries, a client/lender report, evidence checklist, draft instrument instructions and post-completion action list using `../../templates/PROPERTY_CATEGORY_REVIEW.md` and existing matter templates. For prescribed notices and official forms obtain the actual current original; no imitation or unlicensed proprietary form reproduction. Never invent facts, premium, statutory deadlines, source documents, service, signatures, permissions or approvals.
+5. For legal reform (including leasehold/commonhold Bills), check the operative provision and effective date; enacted, proposed, commenced and transitional are distinct. Escalate contested rights, missing evidence, jurisdiction ambiguity, specialist valuation or tax, capacity, independent advice, funding and unresolved statutory timing. No certification, sending, signing, filing, exchange, completion or funds release by the skill.
+
+When a runtime and complete repository are available, run `conveyancing workflow --list` and `conveyancing workflow <profile-id>`; the 38-profile inventory includes 10 new IDs. The standalone skill also supports in-chat analysis without a runtime. Do not claim a CLI command or local matter record exists if it was not executed/created.

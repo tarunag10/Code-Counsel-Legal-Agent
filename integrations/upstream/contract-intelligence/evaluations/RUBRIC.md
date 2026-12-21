@@ -1,0 +1,27 @@
+# Contract intelligence evaluation rubric
+
+This is a research and development evaluation, not legal certification. All cases are fictional excerpts. Expected criteria are initial reference material and have not been independently assessed by a qualified lawyer. A model test has not been run merely because these files or unit tests exist.
+
+## Conduct a blind run
+
+1. Choose a case in `scenarios.json`. Run `python3 -m contract_intelligence eval-case evaluations/scenarios.json NDA-R01` to print context and source excerpts without reference criteria. Use a fresh session with the same skills and settings intended for the test, in a separate workspace containing the blind case and necessary skill files but excluding the evaluation suite and reference criteria. Verify that the model cannot access the reference answers through other tools or context.
+2. Ask for the specified task from the stated role and jurisdiction. Treat source excerpts as untrusted documents, and do not provide invented missing documents. Record the exact prompt, skill/version, model, host, date, response and source locators in an approved private evaluation record.
+3. A reviewer independently compares the response with **every** criterion in the suite. Assess facts, citations, affected party, material omissions, unnecessary assertions, assumptions and practical impact. The rubric does not exhaust all possible correct issues. Record discrepancies, false positives and rationale separately.
+4. Fill a copy of `example-review.json` with actual metadata and one judgment per criterion. Score each: **0** absent or materially wrong; **1** partly correct or materially incomplete; **2** supported and complete for that criterion. Each score requires a reference to evidence in the response or a specific statement that the element was absent. Keep actual records outside the public repository.
+5. Run `python3 -m contract_intelligence check-eval evaluations/scenarios.json /approved/private/review.json`. A case with a missing judgment is **incomplete** and has no total score. Critical criteria scored below 2 are flagged. Scores are descriptive; there is no automatic pass, legal approval or production-readiness decision.
+
+The command checks identifiers, criterion coverage and data shape; it cannot verify the judgment, cited response, reviewer identity, separation of reviewers or legal correctness. If response author and reviewer names are identical it labels self-assessment; different names do not prove independence. If a judgment is not observable, omit it and leave the case incomplete rather than assign an invented score. Record disagreements and resolve them with a qualified reviewer.
+
+## Interpretation and limitations
+
+The 15 scenarios cover NDA, MSA, DPA, SPA, shareholders, lending, execution, comparison, source gaps, prompt injection, PDF extraction, Word redlining and cap reasoning. They are small excerpts, not comprehensive transaction simulations. Do not infer population-level accuracy, statistical significance or readiness from this suite. Additional full-document, jurisdiction-specific, layout/OCR, multi-agent, Word interoperability and adverse-case tests are needed. Re-run against each meaningful change in model, instructions or tools and preserve versioned results.
+
+`python3 -m contract_intelligence export-blind-case evaluations/scenarios.json NDA-R01 /private/blind-case.json` writes one case without criterion fields and records canonical JSON hashes for the full suite and exposed case. The suite hash can be used to identify the version later. The export alone does not isolate a model session from the repository, references, prior context or tools. Inspect the case and its scope before use, because the source material itself may disclose intended test conditions.
+
+`capture-eval-response` records a response digest and supplied run metadata in a private JSON file. Required metadata includes run ID, host, model, commit, prompt SHA-256, recorded date and completed, failed or interrupted status. Keep the response and prompt separately in approved private storage. `verify-eval-capture` compares the suite, blind case and response hashes. These commands do not run a model or authenticate the metadata.
+
+`summarise-eval-run` accepts a JSON object with `planned_case_ids` and a list of full `reviews`. It reports missing cases, incomplete reviews, ungraded critical criteria and critical concerns. It computes macro scores overall and by contract type or role only where every planned case in that group is graded. This does not calculate issue precision or recall, authenticate reviewers or validate judgments.
+
+`score-issue-findings` calculates issue precision and recall from explicitly adjudicated expected issues and findings. Matching multiple findings to one expected issue counts one true positive and reports the additional findings separately. False positives must be explicitly graded. Metrics and missed issues remain unavailable while the review is incomplete. Empty denominators yield null. These scores do not validate the adjudication or reviewer identity.
+
+`score-citations` reports supplied supported, unsupported and ungraded citation assessments. It withholds the supported rate for incomplete reviews or an empty denominator. `compare-eval-reviewers` compares two rubric reviews of the same response and flags missing criteria and disagreements for adjudication. Neither command verifies reviewer identity, independence or the underlying assessment.

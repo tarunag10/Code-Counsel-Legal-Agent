@@ -1,0 +1,16 @@
+---
+name: conveyancing-searches
+description: "Use for HM Land Registry OS1 OS2 OS3 SIM OC1 OC2 K15 K16 priority/index-map searches, LLC1 CON29 CON29O and environmental drainage highway search requests and result reviews."
+---
+
+# Search ordering and report workflow
+
+Load root `SKILL.md`, `knowledge/practice/SEARCHES_AND_RESULTS.md`, `knowledge/forms/PRIORITY_FORMS.md`, `knowledge/practice/OS1_OS2_SEARCH_FROM_DATE.md`, `templates/searches/SEARCH_ROUTING_CATALOGUE.json` and appropriate worksheet. Distinguish official HMLR prescribed forms from internal worksheets. Always use a live official or authorised form/portal. For OS1/OS2 priority, record the actual protection period, search-from date, disposition, applicant, and all relevant titles; OS3 does **not** confer protection.
+
+**Mandatory OS1/OS2 date gate (registered title):** Obtain the actual recent official copy of the relevant title register or qualifying remote-terminal register view. Read the date on which the entries shown were **subsisting**. Use that precise calendar date as the search-from date under rule 131, not (a) the title's edition date, (b) the issue/download date unless it is also the subsisting-entries date, (c) the day before that date, (d) the OS1/OS2 application date, or (e) the completion date. There is no standard rule to subtract one day. HMLR PG12 section 4 already returns results from one second past midnight at the **beginning of the search-from day**. If the actual source date is missing, inconsistent, or not independently evidenced, mark the panel for manual review; do not infer or backdate it. For pending first registrations, inspect PG12's parent-title exception and record the source title(s) before drafting. Use `priority_search_dates.py` validation for structured automated drafts, while retaining solicitor review.
+
+**Independent priority gate:** The search-from date is not when priority begins. Under rule 148, priority begins at entry of the priority-search notice on HMLR's day list. Under PG12 section 5.2, priority normally ends at midnight at the end of the 30th working day after the day the search was received. Record **actual start and expiry** from the issued certificate and confirm the protected disposition, applicants, affected title(s), and registered/part extent. For safeguarding priority, plan lodging the protected registration application by noon on its expiry date, subject to the actual HMLR day-list rules. Never calculate an actual certificate date or claim protection from the date on the official copy alone. Any expired, adverse, pending, unmatched, or missing result is an issue requiring investigation, possible lender escalation, and human approval. Do not imply OS1/OS2 covers a different title or unprotected disposition.
+
+For SIM use a properly scaled plan; OC1/OC2 differ. For K15 vs K16 verify relevant names/identity. For LLC1 check whether HMLR is the authority; CON29/CON29O provider-licensed text is NOT bundled. Reports on environmental, drainage and highways require appropriate provider/authority and scope.
+
+Generate only ordered requests and factual result reviews with unresolved queries, not assumed search clearance. Keep completed client data in approved private matter storage, never in distributed templates; no automatic applications or fee payment.

@@ -1,0 +1,11 @@
+{
+  "matter_id": "FICTIONAL-001",
+  "originator": "fictional-intake-role",
+  "recipient": "fictional-review-role",
+  "scope": "Illustrative renewal clause only",
+  "sources": [{"id": "D1", "version": "draft-1", "locator": "8.1", "status": "DOCUMENTED"}],
+  "findings": [{"id": "CI-01", "source_id": "D1", "summary": "Annual auto-renewal requires review", "uncertainty": "Full agreement and notices clause unavailable", "next_action": "Obtain complete agreement"}],
+  "review_mode": "sequential",
+  "independent_reviewer": "",
+  "independent_review_evidence": ""
+}

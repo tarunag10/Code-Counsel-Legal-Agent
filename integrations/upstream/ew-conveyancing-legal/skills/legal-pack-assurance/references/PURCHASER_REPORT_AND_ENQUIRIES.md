@@ -1,0 +1,37 @@
+# Purchaser’s risk review and seller’s enquiries
+
+Use this workflow alongside the legal-pack-assurance gates when asked to review a purchase bundle and draft, revise or explain initial enquiries. The two working outputs are an internal purchaser’s risk review and a draft schedule for the seller’s solicitors. Follow a narrower requested scope when applicable. When using the [initial-enquiries generator](../../../docs/INITIAL_ENQUIRIES.md), supply only reviewed structured evidence and keep its internal evidence schedule separate from the seller-facing draft.
+
+## 1. Intake and source review
+
+- When uploads are staged and the user asks you to wait for START, wait for that instruction. At START assemble all relevant batches, including earlier originals, the current draft and the user’s Word precedent. Treat later documents and corrections as new evidence.
+- Inventory the contract and special conditions, memorandum, register and plan, filed instruments, signed seller forms, replies, searches and policies, and lender offer and instructions. Record version, date, register effective date versus issue date, pages checked and any missing, partial or illegible material. Check the inventory before repeating a document request from an old review. A cover letter, order receipt or earlier summary is evidence of a reference to a document. Inspect the document itself to establish its contents.
+- Read each applicable page. Extract text and visually verify plans, red edging, legends, ticks, handwritten answers and signatures where available. Use OCR as a reading aid. Record ambiguous markings and give the exact page or question that needs clarification. Confirm whether a document is held and current before asking for a copy.
+
+## 2. Record the facts and decide what to ask
+
+Use an internal record: finding ID | document and page, clause, entry or question | verified fact or exact wording | conflict or gap | purchaser/lender consequence | seller enquiry or internal action | owner and timing | final enquiry number. Mark what is directly evidenced, what is inferred and what you propose. Cross-check:
+
+| Compare | What to resolve |
+|---|---|
+| Memorandum, contract and offer | Parties and name variants, extent, tenure, price, deposit, completion time/date, title guarantee, contents, conditions and actual chain/funding assumptions. Keep blank terms unresolved. |
+| Contract and title | Quote the contract’s exact heading and wording when material, including “Specified Incumbrances” if that is the wording used. Record the front-page locator and register snapshot identified in the clause. Compare the actual clause with current entries, express exclusions and intended treatment at completion. Any proposed amendment is a drafting position for approval. |
+| Register, filed deeds, plans and proposed transfer | Distinguish proprietor, charge, restriction, notice, covenant and easement. Identify each charge and its redemption/discharge mechanics separately from restriction compliance or removal. Verify current title and pending applications. Where an entry refers to a charging order, obtain the underlying order and status, check the exact recipients, evidence and certificate wording and verify the applicable registration route against current HMLR guidance. Keep title extent, general boundaries, parking/access, shared costs and lender security in view. |
+| Signed protocol forms, contract and seller correspondence | Check actual answers, signatures, names, dates, attachments, agreed inclusions and separate prices. If an adult occupier is named in the form but the contract provision is blank, ask for the specific contractual consent and vacant possession arrangements. Tie objections and proposed amendments to the exact document. |
+| Works, deed, local search, drainage and environmental results | Compare scope and dates of actual works with decisions, plans, conditions, completion certificates and private covenant approval. Distinguish a mapped sewer from a proximity flag and verify routes and any build-over evidence. Distinguish broad screening alerts from property-specific results. A missing certificate or report warrants targeted enquiries or investigation, with any insurer/lender implications recorded separately. |
+| Mortgage and completion | Compare lender conditions with title, parking, services, charges and actual funding. Keep the buyer’s debts, funding plan, client instructions, lender reporting and internal conveyancing checks in the internal review unless a specific factual question belongs with the seller. |
+
+If a user asks where a finding came from, reopen the operative source, give the filename and exact locator, quote only the necessary wording, and identify which part was the proposed enquiry or interpretation.
+
+## 3. Prepare and verify the outputs
+
+1. Lead the internal report with material purchaser risks and the evidence or decisions needed before exchange. Include the source inventory, clause and title analysis, implications for lender/registration, and a cross-reference to the corresponding enquiries or internal actions. Identify missing papers and incomplete verification explicitly.
+2. Draft one focussed seller-facing question or group of linked subquestions per issue. Identify the relevant contract clause, register entry, seller answer or search question. Request a concrete document, confirmation, explanation or undertaking as appropriate. Use conditional wording where the fact remains uncertain. Keep earlier corrections, remove duplicates and retire questions answered by originals or replies. Do not copy internal lender conditions, untested conclusions, or the purchaser’s private strategy into the seller draft.
+3. When supplied, edit the actual Word precedent. Preserve its page setup, styles, section headings, table grid, list numbering and empty reply/further-action columns. Retain the matter heading and insert text into the relevant rows. Add or remove rows using the existing paragraph/list and table formatting. Keep the internal report separate. If native editing or rendering is unavailable, state what was checked and clearly identify any fallback format.
+4. Reopen and render the finished files where supported. Check table headers, numbering, pagination, truncated or duplicated text, blank response columns, and absence of old client or matter details. Compare the final seller draft with the internal crosswalk and originals, especially unusual clauses, entry numbers, figures and dates. Use the existing pack validation workflow and disclose any unavailable validation or source. Deliver as drafts for solicitor review and obtain separate authorisation for external sending.
+
+## Fictional acceptance checks
+
+- An old review says the register and contents form are missing, but both originals are in a later batch. Confirm the draft uses their actual entries and answers and asks only for genuinely outstanding evidence or an updated copy.
+- A fictional register contains two mortgages and a separate restriction referring to a charging order. Check that the report and enquiries distinguish both discharges and the separate registration evidence, rather than treating them as one repayment.
+- A contract’s broad “Specified Incumbrances” clause expressly excludes financial charges. The report attributes that exclusion to the front page, while the schedule distinguishes any proposed amendment from the redemption undertaking. The original Word section headings and reply columns survive.

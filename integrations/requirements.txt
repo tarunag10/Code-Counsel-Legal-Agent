@@ -1,0 +1,2 @@
+# Needed for full upstream JSON Schema Draft 2020-12 validation.
+jsonschema>=4.18,<5

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "building-safety-certificate",
+    "title": "Building safety and leaseholder certificate",
+    "roles": [
+      "buyer conveyancer",
+      "seller conveyancer",
+      "leaseholder solicitor",
+      "landlord solicitor",
+      "supervising solicitor"
+    ],
+    "module": "knowledge/practice/BUILDING_SAFETY_CERTIFICATES.md",
+    "scope": "England leasehold purchase, sale, remortgage, statutory notice, post-completion and remediation liability preflight",
+    "priority_documents": [
+      "Original notice and service proof",
+      "Current official prescribed form",
+      "Lease and historical title/ownership evidence",
+      "Prior leaseholder deed and landlord certificate",
+      "Historical sale and shared ownership evidence",
+      "Remediation and actual lender evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Review applicability and statutory qualifying time",
+      "Record original reply date, minimum receipt date, reminder, timely statutory extension and separate written agreement",
+      "Verify prior certificate, prescribed form, historic evidence and execution",
+      "Review Schedule 8 and escalation; prepare supervisor-reviewed correspondence and evidence tracker"
+    ],
+    "conditional_variation_tasks": [
+      "Review corporate or joint ownership and connected replacement leases",
+      "Review previous charges, shared ownership and statutory valuation",
+      "Escalate expired or contested notice and actual remediation demand"
+    ],
+    "risk_escalation": [
+      "Urgent deadline or unproved extension",
+      "Unverified historical status, corporate authority or prescribed form",
+      "Material demand, lender requirement, missing or conflicting certificate"
+    ],
+    "stage_overrides": {},
+    "human_approval_required": true
+  }
+]

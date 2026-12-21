@@ -1,0 +1,2903 @@
+{
+  "schema_version": 1,
+  "captured_on": "2026-12-21",
+  "sources": [
+    {
+      "repo": "contract-intelligence",
+      "path": "LICENSE",
+      "blob": "82780327d429e98cdeeef445aa475b3bbac7abf7",
+      "size": 534,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "b7d3c216090a530725fc0b70eff8fa6bc694c5a984b097fa8d432bd67889089c",
+      "path_in_repository": "integrations/upstream/contract-intelligence/LICENSE"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "README.md",
+      "blob": "df74699d58371e0534bea19209f0312fb6c119a2",
+      "size": 4073,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "a018eb89c81765402cf448cfa51ae12f698c69c2863dfbc01cd41192c91e622d",
+      "path_in_repository": "integrations/upstream/contract-intelligence/README.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "agents/contract-drafter.md",
+      "blob": "b4cae9d751d24ccaa8dcb09a6b027dcf54c640b4",
+      "size": 616,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "82ae6e8b36072030f6a6b8b8a69c55617b913348c2b94ba6f2058249c742d5da",
+      "path_in_repository": "integrations/upstream/contract-intelligence/agents/contract-drafter.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "agents/contract-execution.md",
+      "blob": "d187cda78b32f4f1bece76d3153eaa1385114893",
+      "size": 630,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "1fc1e141b2f519ee40fc339510cb8e9927362d22bba65dfb4b8030968e07e29e",
+      "path_in_repository": "integrations/upstream/contract-intelligence/agents/contract-execution.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "agents/contract-intake.md",
+      "blob": "9885dd6a9454ad7c592a682d00013ef9d64822e6",
+      "size": 623,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "6f9abd783d9152f26b1b1caac2d86dce210d5ff65cecafadb465cc8a5a1baeda",
+      "path_in_repository": "integrations/upstream/contract-intelligence/agents/contract-intake.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "agents/contract-quality.md",
+      "blob": "3e5fd7bc5f0c3efd36ec445c8b9c224cedf65db8",
+      "size": 650,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "d5ba3d5e708b1192447a99d4cd192c8dec4660bc4db3413065b76f7a542be41b",
+      "path_in_repository": "integrations/upstream/contract-intelligence/agents/contract-quality.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "agents/contract-risk.md",
+      "blob": "769617598b32ca5914addcc439887ff25e4b7fb0",
+      "size": 635,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "8aa102200ec0ab1076d17ecc87895fb73614fc3b26ad0e2725be366d9bc1743f",
+      "path_in_repository": "integrations/upstream/contract-intelligence/agents/contract-risk.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "contract_intelligence/assurance.py",
+      "blob": "62a244c5b31ded94ff2c879c173ae38e166cdf05",
+      "size": 8883,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "80941d9ffbf34ec062b73c413e1d3ee6f501e31b88d634bd8a5c9a5b7e487873",
+      "path_in_repository": "integrations/upstream/contract-intelligence/contract_intelligence/assurance.py"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "contract_intelligence/decisions.py",
+      "blob": "82b56942591e16ed1b40da15d619d116b5d8f247",
+      "size": 7852,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "2359ec547cd1136327bbf57ec87333c8cb694d201f026eb792faf2333231255e",
+      "path_in_repository": "integrations/upstream/contract-intelligence/contract_intelligence/decisions.py"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "contract_intelligence/matter.py",
+      "blob": "d34191c7ef9acebaeb266d6ed6de281ff775dad9",
+      "size": 5530,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "9cc59b0d13067a7669bfc8d548eee2e8c006302729c79a70c5d90e198df60496",
+      "path_in_repository": "integrations/upstream/contract-intelligence/contract_intelligence/matter.py"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "contract_intelligence/reconcile.py",
+      "blob": "d456b5a3f8684e516a6be9f93e587ada11ad29dc",
+      "size": 6251,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "6e7e3a9131a5d6eb03335874165cbcb6c7c266f65a44e738ba1892b9d67d97f5",
+      "path_in_repository": "integrations/upstream/contract-intelligence/contract_intelligence/reconcile.py"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "contract_intelligence/traceability.py",
+      "blob": "4c4e511c4a3ca200a780980b1b894d70e44da4d6",
+      "size": 6862,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "c3e3f550ff44eef9f1c9dacc560ee943f29c214cb1e2b02b6dbf5d68085a6fcb",
+      "path_in_repository": "integrations/upstream/contract-intelligence/contract_intelligence/traceability.py"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "core/OPERATING_STANDARD.md",
+      "blob": "64aa169fd2b5b27c4901829d59604c755b232874",
+      "size": 3209,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "8a0bf126c3a509cf15d64928141b5b9879a8cbf7bd28babe3a7e6f20a14ae7bc",
+      "path_in_repository": "integrations/upstream/contract-intelligence/core/OPERATING_STANDARD.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "core/RISK_AND_EVIDENCE.md",
+      "blob": "954782e2c69917c5809316773bb81d741053f550",
+      "size": 1200,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "dd7d6242f7d67e7352882e9d513a0056091dbeb579160cf9686224f4505941fc",
+      "path_in_repository": "integrations/upstream/contract-intelligence/core/RISK_AND_EVIDENCE.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/AGENT_WORKFLOWS.md",
+      "blob": "e5600b352433d41d553393529933ae6bbb1c4ee9",
+      "size": 3004,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "59fe779691414ef187bb13f278af2924cc23842470e67eefd6ec9d1025fbba51",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/AGENT_WORKFLOWS.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/CAPABILITIES.md",
+      "blob": "67ee4c6cc2b38ae52d48fe56b8c649804581cf66",
+      "size": 2625,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "b58bd3bfef30a4671e72854d53cbedeaebbb38d5b9157cdb1492949c4c6d5130",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/CAPABILITIES.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/PACK_INTAKE.md",
+      "blob": "81008a58a8f2557375e24698ae2ca72526b54409",
+      "size": 2517,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "107a99cdb5eaf412fa30d146158dc894fd999530e2fdf0c65deebfe986721d00",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/PACK_INTAKE.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/PDF_INTAKE.md",
+      "blob": "98f2220cc8c676c269213cc27394f1611185a997",
+      "size": 4957,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "54eb623f039f22794830411b43a91559e8d16440d59c9ea1d4024bcadc702ab4",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/PDF_INTAKE.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/VALIDATION.md",
+      "blob": "d7b0c287f388aa396b86cd6ed0733c32383230d8",
+      "size": 7375,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "905c55f458c71573e9d6ebea413717b821cfa9db0b1ea72f7bd58dce66a26c8a",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/VALIDATION.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/WORD_REDLINING.md",
+      "blob": "e9649bfd107e2e47ea289c6398753e38a69573df",
+      "size": 6093,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "3ddf50fcae249a7147a6ac08157431e0a968b39547056afe9317e7754b6e13cf",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/WORD_REDLINING.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "docs/WORKFLOW.md",
+      "blob": "b88c34271a09421649e44c34463c833d29f7d7f3",
+      "size": 2927,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "eed44f9f505b42c4ce04aae0f8208f7519ac1fd4595173b2d9b3a73b72ddc841",
+      "path_in_repository": "integrations/upstream/contract-intelligence/docs/WORKFLOW.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "evaluations/RUBRIC.md",
+      "blob": "6d91d414a8b20046073ffd706ae3b8cbf5869724",
+      "size": 5497,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "823c0a0750dff59081017ab4c537a5a56aa4fc2dffce5e5b3e63d95182204e08",
+      "path_in_repository": "integrations/upstream/contract-intelligence/evaluations/RUBRIC.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "evaluations/contract_cases.json",
+      "blob": "b2dd22dbd14d346545af9d0fc37622af2608ff8f",
+      "size": 1727,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "32477cfee87c9d0f8a3f99c509d4b08a719f5f2b9e90bf4a290a08c40f3aaf27",
+      "path_in_repository": "integrations/upstream/contract-intelligence/evaluations/contract_cases.json"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "evaluations/proof_cap/README.md",
+      "blob": "81c612ea1e964470c55b4ae878f51af4cb5e2cf7",
+      "size": 4907,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "58cf0967558ba800ea9f2150cbbaff7b03b56f4ac44be227923558a2c32f8147",
+      "path_in_repository": "integrations/upstream/contract-intelligence/evaluations/proof_cap/README.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "examples/formal/handoff.json",
+      "blob": "3a172a22e866b49ae3529eaada26225b1255d63c",
+      "size": 564,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "c2199db1a908162f02faa153ca8a44683e90fcd0266e211ac8ba73acf34b1f37",
+      "path_in_repository": "integrations/upstream/contract-intelligence/examples/formal/handoff.json"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "examples/formal/matter.json",
+      "blob": "aea4658257a056c2e3f321e445e446ea6566c710",
+      "size": 505,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "627275ade7b7b3e08ed8d0ff7e990ec7f50f95f7a866401398362845c8df5385",
+      "path_in_repository": "integrations/upstream/contract-intelligence/examples/formal/matter.json"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "examples/formal/trace.json",
+      "blob": "c46aa090b866481d2265a445446b12fdbc7ae066",
+      "size": 434,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "f1ff653dcb5eec9ca1f0e60b892f8c7f21a8d596e5794c2527a83e965b7585ef",
+      "path_in_repository": "integrations/upstream/contract-intelligence/examples/formal/trace.json"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "examples/nda/extractions.json",
+      "blob": "9b954f254df6040f322bb6bd334df1981f539ed1",
+      "size": 587,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "30c8c047f21ff629438cb9055fbf4c9ec6a1ee6822cd5142536b69c8812a7ffb",
+      "path_in_repository": "integrations/upstream/contract-intelligence/examples/nda/extractions.json"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "examples/nda/trace.json",
+      "blob": "fe2baddb72d69b78e3456433b15ce3f8d8778f2b",
+      "size": 891,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "359a55eca86addd1f52b9e89cfcdc294e34010f5825af154f115f2493f2d987c",
+      "path_in_repository": "integrations/upstream/contract-intelligence/examples/nda/trace.json"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "formal/CONSTRAINTS_AND_STATES.md",
+      "blob": "ca548feb3c9b10080876ef101e50e624849336a4",
+      "size": 2321,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "eee9b5099d2f6c99cf899a9e393742573bc8918a3890c66b915a94baf4394e38",
+      "path_in_repository": "integrations/upstream/contract-intelligence/formal/CONSTRAINTS_AND_STATES.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "formal/Cap.lean",
+      "blob": "217075a492821f488337feceb3b6fc4cf85f7102",
+      "size": 1389,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "cba81807186689a803c187756a43a6deee117cfa1c6de7ddb050365fa76429b7",
+      "path_in_repository": "integrations/upstream/contract-intelligence/formal/Cap.lean"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "formal/README.md",
+      "blob": "6767cfa5daa0abe1e1c255774c5e25d149f66fc1",
+      "size": 2478,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "8c17f69156e76bdeac16504051246bc93cffae895b026152e4bb77c6a16caa36",
+      "path_in_repository": "integrations/upstream/contract-intelligence/formal/README.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/agents/HANDOFF_PROTOCOL.md",
+      "blob": "9a9d52511732a8d523fadae7ec61a81189ae3add",
+      "size": 1996,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "47c24c63dfe4d4527d15dffca585815940ce48c11326f6a32df4401c689c406c",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/agents/HANDOFF_PROTOCOL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/agents/PROTOCOL.md",
+      "blob": "1829222969bc85a460a1253e9cbffddd0c37c032",
+      "size": 1132,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "11ff1c5b426ddd71ab4f8e4ce8bfd2cd4eb9912d14d41aa62f17ec7528ab4205",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/agents/PROTOCOL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/clauses/LIBRARY.md",
+      "blob": "c68771dca4cfc4855a2024484781f621c5516701",
+      "size": 3246,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "c4dd60b4489057d71e34c10bcea4025d5232832a41e4e6a4a1b6248262d2e351",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/clauses/LIBRARY.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/playbooks/DPA.md",
+      "blob": "656e982f6663c831153441b97f70ce0120d4a95c",
+      "size": 2413,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "20bf4897c692d273589874bc589bacc80d67a8ee9e2ca6fb27ef8cacb05ada41",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/playbooks/DPA.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/playbooks/LOAN.md",
+      "blob": "1d1b7d56a4ef68611f0e1cfcb7bbf0ce30f6fdb5",
+      "size": 1765,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "d82a81024f38ca9fd9b14afc2f8d6c76e7cf7fc013454a1103ca120434a75c39",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/playbooks/LOAN.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/playbooks/MSA.md",
+      "blob": "6f102a541755f7662c1ac775e5a3c1ce94937c14",
+      "size": 2182,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "8693c5446f57140b3b75400d6e5f94410fc8f5c7b87eebb89c584a2434de1ae5",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/playbooks/MSA.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/playbooks/NDA.md",
+      "blob": "8b507b798c917e4fcddd3540fb314415491fc284",
+      "size": 2368,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "f71ad2b884d45629a8b9309e70072969a83dce0ce15b581a7d65a6f7281d242b",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/playbooks/NDA.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/playbooks/SHAREHOLDERS.md",
+      "blob": "03cc88410f4bae1a46e488560d8d0eaefecd8a9a",
+      "size": 1566,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "7d2753315ddd69b1f819d24788c66f7f5fd37a8bac38ab02056d0f1ad41574c1",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/playbooks/SHAREHOLDERS.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/playbooks/SPA.md",
+      "blob": "6098439203efb72be8e95802c5fad7e65e3852ce",
+      "size": 1874,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "6d0e024eed5af6bd7eed3a42996027034b65fdf52b1abdd4d5f61642e9d2ddaf",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/playbooks/SPA.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/COMPARISON_AND_REDLINING.md",
+      "blob": "c08af3e7de7d4c1baa31fa4127c17313cc400b0b",
+      "size": 1337,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "5cb47482975fe73551c0bc56a627b63a7e6dd1aa06a934c5e651779da88358fb",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/COMPARISON_AND_REDLINING.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/CONTRACT_THEORY.md",
+      "blob": "f11f1098d5c1aed95975ba80ce3e34dcd59f226b",
+      "size": 1855,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "ceb4bd2bde6a6f3da21a23dfe4ba8c98a9630dcdfe4c80716681c3caaf595232",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/CONTRACT_THEORY.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/EXECUTION_AND_LIFECYCLE.md",
+      "blob": "3af41ed7569433c27a8cc688bdad469c6f308180",
+      "size": 1838,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "a0d7b3db388c1e82b550eb384f3247be857fd448f79e30733172920c3ff35484",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/EXECUTION_AND_LIFECYCLE.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/NEGOTIATION.md",
+      "blob": "caafac38966f569da2d109624c9e686ecf494e62",
+      "size": 967,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "1e28ca154b1b9adb676af074ab9a00fa9bc6e49bc7d2bf73e7cd3c646dd8e2e8",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/NEGOTIATION.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/REVIEW_AND_DRAFTING.md",
+      "blob": "2b2940ab8e48bf4adf73e753e0287a718eab0858",
+      "size": 3093,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "26bca08764c3386eb31ec1de7e296e852b81108e3049a4a576c89e4c11a24b7c",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/REVIEW_AND_DRAFTING.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/SOURCE_REGISTER.md",
+      "blob": "4147b0183596d07536130be4dbabca547bcbffc2",
+      "size": 961,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "26eb6cc97fe88945ebaa365609257d879383fe78f5c4ea7d4619f2e295044c46",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/SOURCE_REGISTER.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/SOURCE_REVIEW_REGISTER.md",
+      "blob": "9c16c3786664f84c98cc633a152c7c47aae1cc93",
+      "size": 1809,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "9f0ed2db3743933ed85b7093e8f46e39271c752cbee168e00788b314f18c547a",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/SOURCE_REVIEW_REGISTER.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/practice/SPECIALIST_MODULES.md",
+      "blob": "2e6260f15b589808d1c3ac1fccf0f58795734285",
+      "size": 1140,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "de47af5bae91676cc8ddfa0ff67fe635a77d4733c1152ab4674cc02d9c3e931e",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/practice/SPECIALIST_MODULES.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/precedents/COMMERCIAL_CLAUSES.md",
+      "blob": "0e9f4635a9f47ebbec227daa8f362344987cf69d",
+      "size": 4739,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "ed81f37c41fefeafdb21a7eda2f44fc03093ed8284ba58d621918b7ccdaa7a7d",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/precedents/COMMERCIAL_CLAUSES.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/precedents/DPA_WORKING_DRAFT.md",
+      "blob": "7b9556582af9a3348968e8e82a77b44ec4ba0a0a",
+      "size": 4163,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "9269b76a62e56c3a18245c895edd37fd4b8d4258b1dcca623284c0033a83d83d",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/precedents/DPA_WORKING_DRAFT.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/precedents/MSA_DPA_DRAFTING_MAP.md",
+      "blob": "b5c824d5fedf53c55099329534d6756bc4bc8857",
+      "size": 2245,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "aea35b78d2c2a557248b0a38adc7404bbe4ccd9a0f8be32c940202dcae56a59a",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/precedents/MSA_DPA_DRAFTING_MAP.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/precedents/MSA_WORKING_DRAFT.md",
+      "blob": "0c4c78cf632d102ec13fb0027d3dbb13e894da0a",
+      "size": 5162,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "35d3db9a83125cf98cea9b19400816476d3ff7eb2779f432a05866c92252886c",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/precedents/MSA_WORKING_DRAFT.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/precedents/NDA_WORKING_DRAFT.md",
+      "blob": "374c6ddae9a5010b0fbe44a06e4da6d1a5149c53",
+      "size": 4270,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "d7e84faccb36efdb1c2a877a3812a12b7f29ce72a490bf537466dae18d2e8313",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/precedents/NDA_WORKING_DRAFT.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "knowledge/transactions/DEAL_WORKFLOWS.md",
+      "blob": "1415bd0b6ceee11cd74697a1c6bede5e2f0511e8",
+      "size": 1905,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "fa65594b294ebeb38c202efbb8504b34bcbeb07211ec027508cdae14a740685d",
+      "path_in_repository": "integrations/upstream/contract-intelligence/knowledge/transactions/DEAL_WORKFLOWS.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/contract-drafting/SKILL.md",
+      "blob": "76b010534fcbb08f37cde2ab4a3c63fa91557a4f",
+      "size": 653,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "1fdefc46f8c2ad10a8ebf72b1e9d95e1ef49f0347bc23157e07d7c4ac64de7ae",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/contract-drafting/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/contract-execution/SKILL.md",
+      "blob": "44fe20afe5d19e8da1d788ee6c81beaea8748843",
+      "size": 652,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "7f48d5cac172a5f33c1b8f33a3b5367a1c0ca7f96fa8e336e3ad72205f35b60c",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/contract-execution/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/contract-intelligence/SKILL.md",
+      "blob": "71f59af996fcebd51292fc631e44bee7ffe0cb93",
+      "size": 3009,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "26c50e4a23c9563396448e0c85de54ce94a50f4411408f7158c3f66f83a6face",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/contract-intelligence/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/contract-negotiation/SKILL.md",
+      "blob": "4d1091f8264a4c1884d69904f58e35d99d263cb4",
+      "size": 569,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "2867b16aeaf6010c609d813ff63f04ece8d33ed3d3de3bece01baac72f0dfe87",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/contract-negotiation/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/contract-redlining/SKILL.md",
+      "blob": "155f1e1e3b2e6cf4cb44ab3e86560f61d5604075",
+      "size": 616,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "92dfcabb5717ab629f017f75e6068ac18cbb78dad91e26285255366e555b388e",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/contract-redlining/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/contract-review/SKILL.md",
+      "blob": "dcd3ab4a21d8af716825a7f78621d9b18c9cf2f7",
+      "size": 656,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "700c7e85bb958fb5bf14b11af18859a15caa95a8b66c54c41c6ae21fda935f78",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/contract-review/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "skills/document-intake/SKILL.md",
+      "blob": "900095bef6efc9c9949209e9ac6be4b368204a33",
+      "size": 1324,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "d60e35bd258c3ecb9f977317760f8bbeb403bf4cf683d0124ee6468311b23514",
+      "path_in_repository": "integrations/upstream/contract-intelligence/skills/document-intake/SKILL.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/CHANGE_LOG.md",
+      "blob": "3fc3dc3b33618bfdfb538bd600870645cb640808",
+      "size": 272,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "0922a0509dd7eed004167d9369f97d6dd70b99b2f03aeae74aa71b8f2ffbef6b",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/CHANGE_LOG.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/DOCUMENT_INVENTORY.md",
+      "blob": "3ff9c3413128c3348b2b2eb0823702d6fe78226c",
+      "size": 264,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "61b57f223a9af82b60c0d1db9f7527f22e05e23b626aa3ad9847a1dc246d06d3",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/DOCUMENT_INVENTORY.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/DRAFTING_BRIEF.md",
+      "blob": "782dfb27f3d590786567907d0adf006ae4132bec",
+      "size": 925,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "46f0ca923cbc4aaa781a4c6f479c85cb4beb76a83ca5d4ccedbaf3e726b93a6e",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/DRAFTING_BRIEF.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/EXECUTION_CHECKLIST.md",
+      "blob": "45a4830d3c66ab7e8d054034256173e2f2446278",
+      "size": 1163,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "9fa02f92fafd3fc285500253fc57a7796f1093bb575446f706de43819d445d71",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/EXECUTION_CHECKLIST.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/INTAKE.md",
+      "blob": "27edd6e4efd0ab00fba183c2c51e46d6762da2eb",
+      "size": 300,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "1caffb91bc118bab4ba6f1d3690bbcbd69d05e7725fc99272b0c48129cc47430",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/INTAKE.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/ISSUE_REGISTER.md",
+      "blob": "4dd61444caaee82e02ca28e98f6cc1c2e0f16612",
+      "size": 330,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "01b66a769c608f4b87fa17a77fc10b41f79874d5a3d3bf8c89c9a62540b09d52",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/ISSUE_REGISTER.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/NEGOTIATION_LOG.md",
+      "blob": "d1e2f136c9c308c6d7d9839524c15451327cb8cb",
+      "size": 582,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "b72b9ac15ef0ddade99f8f18f6fb191ca27e06b607c43bc7a3f3258a97acf205",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/NEGOTIATION_LOG.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/OBLIGATIONS_REGISTER.md",
+      "blob": "ea759e30194711cdd0afe1552894d96825ad9683",
+      "size": 292,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "6f6a940f44fd37b18d7e3a4b801bfb3a3032ede05d214a617405c7f5340ed44f",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/OBLIGATIONS_REGISTER.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/SOURCE_REVIEW.md",
+      "blob": "5b47f3f7c4774bbdc120d2ba6fdc8ed133240fd3",
+      "size": 316,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "5de620d871ce6be00029a87fc5e876ffa5169cd8b53922655ea7d1ea083dfc61",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/SOURCE_REVIEW.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/transactions/FINANCE_CONDITIONS.md",
+      "blob": "49389349af867e7fe42d550467059e003172c220",
+      "size": 1156,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "6688515bdb4e2cff6d68eea2269847b1bb880a45d5a01ddc3e6056a62874303a",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/transactions/FINANCE_CONDITIONS.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/transactions/M_AND_A_COMPLETION.md",
+      "blob": "16d3fde3ed46041aec51bcf40eca7b9effba5d3f",
+      "size": 1299,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "59454c2414fe6ccb805d08abbc79cdea9a74fca26b6a3e99f384a8b73d855264",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/transactions/M_AND_A_COMPLETION.md"
+    },
+    {
+      "repo": "contract-intelligence",
+      "path": "templates/transactions/SHAREHOLDER_GOVERNANCE.md",
+      "blob": "9555bd6790530ecdb39e5d0224af53c2012b56d1",
+      "size": 701,
+      "rev": "3d1dc0ee75eb18e29dea8151b140166c2464790c",
+      "sha256": "21eecfe24afbdf069eb280cc157e27499e6be8a4b0eb2c099d8a5a7cfbdb52f5",
+      "path_in_repository": "integrations/upstream/contract-intelligence/templates/transactions/SHAREHOLDER_GOVERNANCE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "LICENSE",
+      "blob": "a82578e9b6d20278784d20679719b50d16ac8163",
+      "size": 1066,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "68402bf5297000bea910c7b1fc487ebc80ae71a735879ad749680d441e513751",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/LICENSE"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "README.md",
+      "blob": "1ff2028fd9f90bcf91ffd5aa835cc29c5b462c09",
+      "size": 25309,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "15458a2e68255a8ebe2af6b3df42936e94b6927ba20e85a013e0d11d81b1b4c0",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/README.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "SKILL.md",
+      "blob": "edf2175592dd0a12b3507978baf7defbf49d1801",
+      "size": 14816,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b5caa511de8fae4e16d34ba74975ea9abb03a9f16edf982f3fff897ea96afb0f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "core/EVIDENCE_AND_RISK.md",
+      "blob": "eaeb2d484a09fd216c29e0169ee9ff57bdedb756",
+      "size": 3268,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "cdcfc6d0f8ca4cfbc6d185d82b3860e0d16185ba56d6ce9a770cd6bc6b120bdb",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/core/EVIDENCE_AND_RISK.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "core/OPERATING_STANDARD.md",
+      "blob": "cc04d647e58d8d591566ed03a09b0cabe356b1a4",
+      "size": 4434,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "56b8dfbbdd3a9bf4ce4796727590c89d00c9b0c73a8e4b297ef2a1ce2188b0ff",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/core/OPERATING_STANDARD.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "core/SOURCE_POLICY.md",
+      "blob": "1f4ac5d893c5bd1cd29b08c973c142c306340d05",
+      "size": 1667,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ad69bd1f2300340385bc50b673e3818fb75b3e64009a0401ac71166676aed1e6",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/core/SOURCE_POLICY.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/AGENT_TEAM.md",
+      "blob": "e17c4d169c07bb673aeb707ed9e916b285d6c856",
+      "size": 8551,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "7fa47619a1de33bd9384ee91044ded6e8b2f6ee79d894d62cd8c42e8edf9cfd5",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/AGENT_TEAM.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/AP1_PREPARATION.md",
+      "blob": "d84b7a3234c8cdfc4fa51b59b53aa1047d7bdf75",
+      "size": 8335,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "5251cfaf03d25d37b2eb028e80810f345b99708888a87856cc4af1d6db42c158",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/AP1_PREPARATION.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/CAPABILITIES.md",
+      "blob": "7f9b65ef425ae1e6c00272352703e440ae074752",
+      "size": 3422,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8b9e3442cfedc01e4f95ab8aad6f7f22ddeb231820692645e9d00d69be70cb82",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/CAPABILITIES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/CASE_SYSTEM_HANDOFF.md",
+      "blob": "99ae6522616dd57db92fae3b558e7f62cb4595b6",
+      "size": 1458,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "4dd09593bb3b5d979f6a789c57d0adee44219fbafca1ca57e6e17dd9a86345d0",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/CASE_SYSTEM_HANDOFF.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/COMMERCIAL_LEASE_DRAFTING.md",
+      "blob": "4dbca6dcb605cd82148c0b8071a169eb325604e9",
+      "size": 11955,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "afd979ccaeb701ff962ecedbf6b35ac9d9e866874bb190c834492fe6fd08dc55",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/COMMERCIAL_LEASE_DRAFTING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/GIFT_DEED_DRAFTING.md",
+      "blob": "fda49e0f2d167c1cb6ab75cb8460ef790ad61f32",
+      "size": 5398,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "1dc45c4d19f64036bd54d4e0e6935543c91a633e8caf4b4281e3d9906abe36d8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/GIFT_DEED_DRAFTING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/INITIAL_ENQUIRIES.md",
+      "blob": "e6eb751ed466c3e770b974d5e9f759865d16b228",
+      "size": 6991,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "143352cc3a166510c572c333c6414c62e36fd1e56835d4bff21889727198a563",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/INITIAL_ENQUIRIES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/INTEGRATION_CONTROLS.md",
+      "blob": "9f79c672a3cbf69d30f8b84aa7f72c26048d4f1e",
+      "size": 3009,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b70defe0f236f1d08d247c320610d1282bf63f1e8966ff0e42737f93b4acca87",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/INTEGRATION_CONTROLS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/LEGAL_REVIEW_REGISTER.md",
+      "blob": "4da3bafd832fe669a406904326dc8de2ff2def79",
+      "size": 5051,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "9cbb9b8a939a6709b028b8a00d0b422a62863c040146057571ac78008df73cee",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/LEGAL_REVIEW_REGISTER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/MATTER_WORKBENCH.md",
+      "blob": "d302eee861f97127d9aa86892c2e38f2dcb8d32d",
+      "size": 14783,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "99d7c1144364c32b1b66e791bde3787f283711e434778b673aa81da2b2b2b80a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/MATTER_WORKBENCH.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/PACK_ASSURANCE_VALIDATOR.md",
+      "blob": "cd279cf8d20a6490d7687beb389e63f1b09d30b2",
+      "size": 7422,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "43fb3712e03cc483e72cf2b39a526d1039cfdf875255655b739c56dbefc76207",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/PACK_ASSURANCE_VALIDATOR.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/PRACTICAL_MATTER_WORKFLOW.md",
+      "blob": "978009068575bb84173f2ab2ac7a420df415fd71",
+      "size": 4796,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "eb13e083baa002c8aa632e0cd346f0c74a2a67c8b9422d921235f05cc8466a04",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/PRACTICAL_MATTER_WORKFLOW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/PRACTITIONER_HANDOFF.md",
+      "blob": "c4fa4957854b5cedfe157902913e0ceff78b2ae8",
+      "size": 3968,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b3bbd5409fe7a13053bcb4c36f5b781baf46f490e77205993b3d6acbf8b61fa6",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/PRACTITIONER_HANDOFF.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/PROPERTY_CATEGORIES_RELEASE.md",
+      "blob": "4b24121330317709da8b397c402d9ae387221e4d",
+      "size": 1903,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "aceedc1835e3c0cce9cf490dd267b14bf93436a71af3695d15ac065e56f006e4",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/PROPERTY_CATEGORIES_RELEASE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/SOURCE_VERIFICATION_REPORT.md",
+      "blob": "c6a11d45796b63c5106fa88f5f49bf81a8816b6a",
+      "size": 14236,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "6075d2d2abc60466128f67b1d460a63ae90b8ddd16bef6f46811f29f5990f5ba",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/SOURCE_VERIFICATION_REPORT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/SOURCE_WATCH_COVERAGE.md",
+      "blob": "53134db3d9c7be351b2ea1b31533b4c0c908ad26",
+      "size": 3095,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "0151f48f1c44daa4f46b66091664fe75ffab70572daa07b3eafec0a5390ef7d8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/SOURCE_WATCH_COVERAGE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/SOURCE_WATCH_TRIAGE.md",
+      "blob": "5446fc7e896552efc3ebd381b705ccbd0dce503e",
+      "size": 5682,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "0515911ccc92a2506b21d63880995a19e6b3020c7135c69d45e1786db1b27852",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/SOURCE_WATCH_TRIAGE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/VALIDATION_AND_LIMITATIONS.md",
+      "blob": "291d6474b60c0ac9d6c55df0b943e54a8ab3f094",
+      "size": 7984,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "af54791d362b832a5bb0e816d1cf4376a70425b6162c5132ff538e1e5e04cf97",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/VALIDATION_AND_LIMITATIONS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-11-27-law-society-ta-forms.md",
+      "blob": "e7f0b0792f55f0ad55d213f4f630d7685f50781f",
+      "size": 6223,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a0116dad9fcabe450e963c60a53355efe8099eaaee50d2065cdfef0d67279a97",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-11-27-law-society-ta-forms.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-11-28-hmlr-tr1.md",
+      "blob": "0532e12cfdb11bfdd9409f9d26ac0f8641f1b784",
+      "size": 8221,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "2a1af35f1441fa460a8ce8c7ae1c32440723b7b23d29560e575a4f1f7f982c6f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-11-28-hmlr-tr1.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-11-28-uk-finance-lender-requirements.md",
+      "blob": "6b0ed285dd62c156546c33c6f98f7d033bbf13bc",
+      "size": 10364,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "5a9b458dd33ec913807f4ca3a96d140f8a235fecf59d30219ba496e8722e7f14",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-11-28-uk-finance-lender-requirements.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-11-29-tr1-and-lender-handbook.md",
+      "blob": "012112bfef2c55156324f5c238ab1530f5b8c8a0",
+      "size": 2352,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "184b1ef553cb7b9e697b32f78efdc10c25d7f83e2af2e11412696cfaf5be58bb",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-11-29-tr1-and-lender-handbook.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-02-pg85-electronic-signing.md",
+      "blob": "b00d3b3775fba9c455b47e5df013b04a9e240e51",
+      "size": 7544,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a0696f94a3e324a2e75d1b71fd385d52a758f3b862c99b07a545b25a12b9910d",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-02-pg85-electronic-signing.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-04-sdlt-joint.md",
+      "blob": "17279ae1bb6bb5403b6ec3476e0659dd76439934",
+      "size": 3749,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "26177f4715bcb3428bf376baf48f1dc9daf01a5cfb3082d5bb084f16a2de5aaf",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-04-sdlt-joint.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-05-seller-freehold-sale.md",
+      "blob": "9cba6a86a89f8f86e44fcc81a079be3400ea1519",
+      "size": 5581,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "249bf0f40e8d517d598e99cdcae17056685214dc014c1d6512e7d847b38e5e4d",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-05-seller-freehold-sale.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-15-pg67-pg19-issue-47.md",
+      "blob": "37fe91eb7e06b28b9e9c936abc631084380dfa0e",
+      "size": 12284,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "72ff4b00ec9bba8146881c357b980ae84e891263305e334441d0426cf24b464b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-15-pg67-pg19-issue-47.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-19-issue-52-hmlr-forms.md",
+      "blob": "d34b6eefb20b0f2c46ced399df9a2867fe1cb524",
+      "size": 6886,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b121dd1ecb236ad91dc0b8fbbf7b564fc86678d7a5e7f7e054442beca9849e23",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-19-issue-52-hmlr-forms.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-19-issue-53-hmlr-lrr-198.md",
+      "blob": "bfbe67719e5821ef7c032ad4bec58d369cef2778",
+      "size": 4262,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "1ba27f69a079a71886f5d5be9cecc76c68c1991edc3e4c3f69ae23e2d7279f0f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-19-issue-53-hmlr-lrr-198.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-19-issue-54-hmlr-notice-1-digital-mortgages.md",
+      "blob": "ec6a434fb3367a5f9fd7902809738c7ca6788081",
+      "size": 5698,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "6150a7c5e6ed3734a8adb377904ed770970a1ccd3745db14cf4ba4b75dfbf767",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-19-issue-54-hmlr-notice-1-digital-mortgages.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "docs/source-verification/2026-12-19-issue-55-hmlr-notice-2-s91.md",
+      "blob": "21b37f8a425e98abeaca4ac07c0623fbc8686449",
+      "size": 5921,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f892b4c6cfd66dfd8648f9dc207b27f72a2361b55e4b3fc5e5a97d52e9a24b02",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/docs/source-verification/2026-12-19-issue-55-hmlr-notice-2-s91.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/ISSUE_KEYS.md",
+      "blob": "e553ae3e2554e87890ace13390a5f62a10f191ec",
+      "size": 2323,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "37b91d44e944b4ab6598f01bf45c0f58015dd5d79338f60277a89aa5e1d00da2",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/ISSUE_KEYS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/PROTOCOL.md",
+      "blob": "5bc1457f55484825c82a93ad976dae995bda7f6f",
+      "size": 4524,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "7a0fcec92861e1cc0d0c7da587f64ea5a016794ad977c6172ae567bf8453070f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/PROTOCOL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/completion-control.md",
+      "blob": "0c0481a21392c42c985b7d97ad9a1378660b8d54",
+      "size": 1658,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "408a4e112adbaa626b8e5c450aef6aac0cbb88e33c77c14119e41deed69ed701",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/completion-control.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/document-ingestion.md",
+      "blob": "2099c743202986ead14c461af99e7de66fd8f5dc",
+      "size": 1498,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "4a000aa93bf549fcdb45e972026979306332f8a518fc71312326116164f7dcfe",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/document-ingestion.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/enquiry-drafting.md",
+      "blob": "a0be809a3dec97c564edcac9737ba16b605409f1",
+      "size": 1559,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a9e4f1695ad43b45d852dae8dd86d37460a66aa4ede51cff99bcbcad5f870903",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/enquiry-drafting.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/forms-registration.md",
+      "blob": "8e32b2004357726c99ba3e32703ecd61545463e3",
+      "size": 1869,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "174de9dbeed3a9ace9fe8ba72a44dd13eab621ca3e3f5d199f3fdcd9d3556168",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/forms-registration.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/independent-qa.md",
+      "blob": "b426fcb5376ff0a98b5d227b7539cb20b0f9e9dd",
+      "size": 1627,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "5ceabfdb6a4ce739b616249d8853276b9d6f63d89f591338fc3429d5430a7b32",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/independent-qa.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/legal-research.md",
+      "blob": "0a1f831ede5eb2fd66667cd698ef433c0cece9eb",
+      "size": 1478,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "7edb7835aa4122bc8a494526895b407fc0d115631b786cead95986d8663c0a09",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/legal-research.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/lender-compliance.md",
+      "blob": "c6477a2d714472770f276ef34190531b436db105",
+      "size": 2132,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "743f467e3b7a61c8cccba58caa1499d3c8bed5f2f9e6cd0d741636089f5af4f8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/lender-compliance.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/orchestrator.md",
+      "blob": "35b71afd08ba036d6e93d601fc514b30e188c267",
+      "size": 1343,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8ea2c67cbb80efbe102dd187183d7b892442c7ed1c8342dac340941e9ebdba6e",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/orchestrator.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/tax-accounting.md",
+      "blob": "b072b0701534232581e3c736caadce5d258cfba1",
+      "size": 1580,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a712b9ba01e4fe269e7e9501e459e5697acfed63e735565d40610d5dafba6f37",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/tax-accounting.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/prompts/title-investigation.md",
+      "blob": "cbf35c69f55c305350396f3f43e587f5c173c6df",
+      "size": 1994,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "16792d52f98bab754da01dba770abf7f947e4327dffc2ba8e8cc6bd81f5d16a5",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/prompts/title-investigation.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/agents/registry.json",
+      "blob": "7dd84979a5cda4f7dbdc0d3e30c9cf449ea2000d",
+      "size": 9061,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "02ad7f9113f1743018117d119570312e03684c3c45f7fc6daf1949e015f3fb50",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/agents/registry.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/building-safety/forms.json",
+      "blob": "5dc60269a978e5a39c2ff12333ce88bfbc806449",
+      "size": 4297,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "55f498923fb8db13602889435f568ca02c8f8915db9aa107918a0f88b8f5cb6e",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/building-safety/forms.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/building-safety/profiles.json",
+      "blob": "563cf31da4931dd4864fca9a6c642d01322340d2",
+      "size": 1804,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "74f185a3d92f629b074ac268796c96fd7736febd6a052621fba17e3ac2e39cda",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/building-safety/profiles.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/building-safety/rules.json",
+      "blob": "8e06cf37d7c43900cd79ce6058c06da93ef3e8dc",
+      "size": 19163,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a4253810d979af9e8491f4270f16651a844f31bd611da07cba1b44c6f296341b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/building-safety/rules.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/building-safety/sources.json",
+      "blob": "f2f44f31a374faf6dc6e3ebd8a5b7885fd410a21",
+      "size": 11417,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "63bd4cee4d11d03333ab1f34b2ec06bd5ebfc2319be2607f5247025567a8bf14",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/building-safety/sources.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/forms/COMMON_HMLR_FORMS.md",
+      "blob": "0a2ff47125cfacb1088eb0fb3e3ef972a1789e6c",
+      "size": 18663,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "efb72fa23830a3687e51c7bd94ea43a7e7cc1da6046d3a09ea6985342b6bf949",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/forms/COMMON_HMLR_FORMS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/forms/COMMON_HMLR_SOURCES.json",
+      "blob": "8289e199732ec4144c523fb02c0fca2b4a1c70da",
+      "size": 4989,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "884cc1ed886d301f57e46250dfd471cca48aa0ee3102a40a52c278907602bccc",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/forms/COMMON_HMLR_SOURCES.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/forms/FIELD_GUIDES.md",
+      "blob": "90daac5a39c68d4c019d25f5fb67b8e62c56d9dd",
+      "size": 8507,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e17712f5a4de293ca38bef8a1449f518f15cc420b264e309e2b498970d04942f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/forms/FIELD_GUIDES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/forms/PRIORITY_FORMS.md",
+      "blob": "5da3c62eb1566eb18bc4a43e2482ba9732179c0d",
+      "size": 4445,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e51accdfd3daf94ad5fe744f2a438aba063f16beb391f3cde3c04ff6e3d86f22",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/forms/PRIORITY_FORMS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/forms/TR1_PANEL6_VALIDATION.json",
+      "blob": "8ec9393729a5f004af15e45935c2508004f755bc",
+      "size": 1840,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8c5d019864de88135bb1c02cdba9416bd8409a9bb17da91626addb430d26b47f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/forms/TR1_PANEL6_VALIDATION.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/forms/catalogue.json",
+      "blob": "31cec6475390ddfb2723864e6f253fbe2c0b9728",
+      "size": 205968,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "4fef74ac50d98b183ec40c155e64b8b0dd7f37188f1de57f2ebda5ff814324a3",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/forms/catalogue.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/legislation/rules.json",
+      "blob": "d571389444f269c3457a871977dcb4592350ccc5",
+      "size": 37609,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "d2ef9a109b7e3a3168bdc7abda9d92c0c8b65b5be65df59544ad655aef7b6e48",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/legislation/rules.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/legislation/source-index.json",
+      "blob": "b512978401ee7523262efb734a2d000a184f790b",
+      "size": 44186,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8cbf10a0f7932e0ab252c90f83dabf36f7c53585db8f475028a2fc8912263eb9",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/legislation/source-index.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/legislation/tax-rates.json",
+      "blob": "21aa5faedd1fc4dea29266b332bb57693d4a81f0",
+      "size": 3679,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "455d23882ff1c1002df0c42a941f792c1a2a84d034dd74fa4d9deaea4dc9e407",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/legislation/tax-rates.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/lenders/README.md",
+      "blob": "780510ea59adbfb47fa52443ca401c80d7536abf",
+      "size": 20050,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "3f449efd3320f97379322a7739065dd821ea9b147fcb80375a29a6d78760b476",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/lenders/README.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/lenders/RESEARCH_LOG_2026-11-20.md",
+      "blob": "ec5d945cf4210cabfa565c16c2835ccf84950c38",
+      "size": 10259,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e65e735093a51e33b500fbff2c73ee68d4f0130551017bbbbb2ad0c2bf345210",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/lenders/RESEARCH_LOG_2026-11-20.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/lenders/lender-directory.json",
+      "blob": "1972f84e656c93e23bcf72d243e7bf2c19c80629",
+      "size": 144878,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "440df0e51a5498b46b776395a251d3ab537cb0f4e03bc04ae5e0118ded552874",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/lenders/lender-directory.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/AP1_REGISTER_AMENDMENTS.md",
+      "blob": "1c09d17e4cf3f75e3088702b2f3aa442afbc5edb",
+      "size": 21088,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "1ef0d686b3473394246f77e4a8377690c995ac33c42bec2d32de1ebb715a84ae",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/AP1_REGISTER_AMENDMENTS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/AUCTIONS.md",
+      "blob": "50b17f9e77b21793039ec0a51c59f3a0af2d23b0",
+      "size": 4205,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "dc04c1d755aeaa09a69de7690ea68217dc7e60f72ff02951836b71f7a664da54",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/AUCTIONS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/BUILDING_SAFETY_CERTIFICATES.md",
+      "blob": "dc811f4908b198da9e33bca31ab0dd0b37fde542",
+      "size": 13799,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a8c1b61c208b932dad39ea124ef75b9c68da94367c5f78f22c934eae035e3077",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/BUILDING_SAFETY_CERTIFICATES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/BUSINESS_TENANCY_NOTICES.md",
+      "blob": "7c4f60796c335fa0e29ddf746426370a6d28445f",
+      "size": 3150,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b69843e36d2342ad76530f931bca28fb90f2cbdf2cf5af3e80515f93cfa3b0a6",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/BUSINESS_TENANCY_NOTICES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/COMMERCIAL_AND_TAX.md",
+      "blob": "4a678d6acd34e96ee3520586a960144dd9394e16",
+      "size": 5529,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "38f3b05e6bb065ac70fbc9a28260eba420c229df77f8f89c770aebf2d4f4852a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/COMMERCIAL_AND_TAX.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/COMPANY_CHARGE_REMEDIES.md",
+      "blob": "f6379baebab7eb7cdfce2110d29859f06ba2d630",
+      "size": 3972,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b67b045cbc7ccf8ad70d4b03fc2e40689db862e627b44226cc6495b6ef25a8d7",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/COMPANY_CHARGE_REMEDIES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/COMPLETION.md",
+      "blob": "7c71aaf4b5ba3d169e89e05ba26ffd5f91c0df38",
+      "size": 3434,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "232d152badc803331e908ea5158c82cd62dc55e711db7a49602814acf43d189e",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/COMPLETION.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/CPSE.md",
+      "blob": "8dfc4587c466cc0cb847a866408ca51731ae73b2",
+      "size": 1222,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "aa55b1d3f41dda08dc5f0da5ec47861074f34db1eed5cd63137cb63e5f94c159",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/CPSE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/DEVELOPMENT_AND_SPECIAL.md",
+      "blob": "e28cb5d80e5cb401e44ed474adaf10327fdec6a3",
+      "size": 3329,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "bb676e4d48cd4a6265d2794dcfcd2337fc3ebf6d76a36fa7e8edf8eedcc4f521",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/DEVELOPMENT_AND_SPECIAL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/ELECTRONIC_SIGNING.md",
+      "blob": "66c3a0086f2847f61f3977c5d48c44ff551edf56",
+      "size": 20535,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "bbb9bc3e4d010b819093fe9eaf353eeec0c143e2932a40eb5d114e5867873fd0",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/ELECTRONIC_SIGNING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/EVIDENCE_GIFTS_AND_LOANS.md",
+      "blob": "910e102b79c2979e817435eb0170b0aca017e74b",
+      "size": 3790,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c190020960ac48862c76e7857f90d22cad8b45b3cf4922e0a58fdb4e033e335a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/EVIDENCE_GIFTS_AND_LOANS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/INTERBAY_FUNDING.md",
+      "blob": "d225808e72315f9d83b8560e66571ef52d84fc7e",
+      "size": 851,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c35df9394f0f1dc01712c34be9cd524810902f99fc087e1e3c6c6597e77c8b5b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/INTERBAY_FUNDING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/LEASEHOLD_AND_BUILDING_SAFETY.md",
+      "blob": "971702e4fac1a1e32af90770327fc57d1078dc84",
+      "size": 5211,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e4fad76e98bc3f951c2a4ae94cf2316b4293b982085def4559eed1b8ae3af7d2",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/LEASEHOLD_AND_BUILDING_SAFETY.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/LEASEHOLD_NOTICE_DRAFTING.md",
+      "blob": "33fd59bfcd6e119bf02dea93632948660b3007fd",
+      "size": 2071,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "285d6f07c41e9ead9721da88946be16681985209a080bd91ccbff3dca11659a8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/LEASEHOLD_NOTICE_DRAFTING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/LEASE_ENFORCEMENT_NOTICES.md",
+      "blob": "7c836d68519908c87d5874df291d9d1ca7e0fabf",
+      "size": 2360,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "574bc2d21d4d1adbbecdac7961c034075bd04264b300f282da774ad09a357d22",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/LEASE_ENFORCEMENT_NOTICES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/LENDERS_AND_ILA.md",
+      "blob": "2b404eba0801c5ae79d84227ddb0495369c22e21",
+      "size": 8990,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "2ffe5719f5f34d18c232f2e55340a880daf6a6306ba3e20e3baef91c6e83f07f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/LENDERS_AND_ILA.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/LTA1954_CONTRACTING_OUT.md",
+      "blob": "b1939efb633d1ba7435021bacfb02ca0553eada9",
+      "size": 5348,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "90d142c3a33c5c098262e3ab42645a7205a347454a64ba632717fa7bdeb205b8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/LTA1954_CONTRACTING_OUT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/MATTER_PACKS.md",
+      "blob": "2827bba1c9a8a84c21764946d6e033ee66ec2723",
+      "size": 4467,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ce2a4c540604fc87fb990293644ffe6b2fb5bc4aa2ae0d0946115867e6297af4",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/MATTER_PACKS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/MATTER_WORKBENCH.md",
+      "blob": "610dfe1c949c8b75d624236fa175817c5992b711",
+      "size": 3161,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c21deaf0b2ea7943c5a54ed1b420e4c5210425887bb5705e5b39c92bd03bd80c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/MATTER_WORKBENCH.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/OS1_OS2_SEARCH_FROM_DATE.md",
+      "blob": "723f26f2610298253565e9d638fcc7933b58f790",
+      "size": 7513,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "db42a2e58e8285a0aa62689e2eb88b35fc190ff6fc712c36fd958a3bd334f072",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/OS1_OS2_SEARCH_FROM_DATE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/PROPERTY_CATEGORIES.md",
+      "blob": "84fe4018c88187f09c25030bee056e0084ebd18d",
+      "size": 26419,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "755f18fc4a2cfa3728fb8ec5838319e8bbbfdebabc954053e59566a1ab67541c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/PROPERTY_CATEGORIES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/REGISTRATION.md",
+      "blob": "8e9453da04630d94d6cbe5fb6a79d4b303dd4fbf",
+      "size": 8195,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c0fb20eebf720dde95b8fe31de9ad99c1c8d2d7c92bac4eec61659b4828c40f5",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/REGISTRATION.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/RESIDENTIAL_NOTICE_ROUTING.md",
+      "blob": "8e2a2eb548cf498d4d19f2d0a2bd689b7577a1fe",
+      "size": 1874,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "73d060b0c718f432e1c83fdebd851bb7fea9a2764bee036dc269139536a69562",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/RESIDENTIAL_NOTICE_ROUTING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/SEARCHES_AND_RESULTS.md",
+      "blob": "073e223db91aa1b1d9688c9b33185c7b48210f9e",
+      "size": 3716,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "78f1c3da6a6928b13d56a86c92ba43b4d99e3669f275569b378bb78b7d71ee77",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/SEARCHES_AND_RESULTS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/SELLER_FREEHOLD_SALE.md",
+      "blob": "001a0eadb7adce4ac0d35862ae112cec5f713bdd",
+      "size": 15141,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "3027eca42e5bab786bd04cb9b24b6615d3fab36ca9ce2bbfe83836eb9777b064",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/SELLER_FREEHOLD_SALE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/TITLE_REGISTERED.md",
+      "blob": "a6046de4bef3737810e887b1825f84febfa24910",
+      "size": 8135,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "3226957ef5c6143b6c90a6ae5f6f04772befdbff5a9ad9e0fc80493ef190a62e",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/TITLE_REGISTERED.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/practice/TITLE_UNREGISTERED.md",
+      "blob": "f7473d39827505b01bd38a756a333aea38f8ead1",
+      "size": 4386,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b7bc4dace27a8fdf4a9b5e894303f3f8db4a9b2df75f0b61d0e5b97b8f158ebf",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/practice/TITLE_UNREGISTERED.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/workflows/DOCUMENT_MATRIX.md",
+      "blob": "ae42d2a05353fef8d3e736406f960ac13baf7b61",
+      "size": 3608,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "343c5d92d2ea81f813d0718608b198ac7aea557fbb43ac78875c0453766383be",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/workflows/DOCUMENT_MATRIX.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/workflows/ROUTER.md",
+      "blob": "3e24f07595320494325b86332a1052c4cb71fcf5",
+      "size": 10021,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ab90a00c975a1b4e1796c003a0e2ff717e5de43828ff26bf348f595efc1bbd68",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/workflows/ROUTER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/workflows/profiles.json",
+      "blob": "bd65d7c961e4a129ad82060f35a2b379b7a1bbfb",
+      "size": 51932,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a4f1c37b356a13e6705b276ec3a35953d9eee3b7d38a26673b1a3af1bae09282",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/workflows/profiles.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "knowledge/workflows/stages.json",
+      "blob": "41d0491bf98dcdf29970928b7cfee2e675b02160",
+      "size": 43168,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "890085145fc11e290f6f8a20057fa777b77b9cd52cdfc8a0f5e9f65c44cfe600",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/knowledge/workflows/stages.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "schemas/agent-handoff.schema.json",
+      "blob": "fedb24de23c2744516e8fb47e8f81c9d34fd81e0",
+      "size": 9587,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "249fc84aba28bdfd1b4addf7b50bfffd4b16704b5bd4431ee10404e3eacc60ec",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/schemas/agent-handoff.schema.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "schemas/agent-request.schema.json",
+      "blob": "5139bf5634a2438c83e8290e2646ea38dcb92f40",
+      "size": 2084,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "1b75812b0c9a4ebacf58614e1924fece678357459711403cdd53c07f75033065",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/schemas/agent-request.schema.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "schemas/legal-pack-review.schema.json",
+      "blob": "e25140b80259046a15e93858e667f81490f0d4c8",
+      "size": 12426,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "525434688ee2a57a9c16b7fb3576b65ea0d97e5f0c26c67bbc5f20d6e9cd8c1e",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/schemas/legal-pack-review.schema.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "schemas/matter.schema.json",
+      "blob": "af4d59d951d62a5ff913c35225cb663787ea8408",
+      "size": 5369,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "6fa39de32c6b5d71815158f12af960975af8ff59753ca7dbfac2c73623c2f50d",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/schemas/matter.schema.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "schemas/source.schema.json",
+      "blob": "90b97e99b27cb752e0ec25312dbd529b4bb2f771",
+      "size": 858,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "5ebe27478a4bdcf62d1a4316e0dc9aeffe3bfa4c5f2fabdbecc5b7bb76892898",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/schemas/source.schema.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "schemas/workbench-matter.schema.json",
+      "blob": "a164473479b61417735b092b2cf782f1b7a887ab",
+      "size": 13379,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "10a0606734a151973898dca057f9816c8e32d4d7169fe7b295e8fea2ba2426c2",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/schemas/workbench-matter.schema.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/building-safety-leaseholder-protection/SKILL.md",
+      "blob": "c66622dee57de7459cfaf9b865dc5450b5973420",
+      "size": 5030,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "827df395e5cd15ae501d699ca0b3f951d8a54313329ddedd5db7951279bd61fb",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/building-safety-leaseholder-protection/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/building-safety-leaseholder-protection/references/CERTIFICATE_FIELD_WORKSHEET.md",
+      "blob": "3a3d90da18c05a35cf1ab1190f27311b95260818",
+      "size": 1524,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "36e5598fd4d7226ad8c45f794c8fc2f15f1f268beea143b76811a4a6704b9983",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/building-safety-leaseholder-protection/references/CERTIFICATE_FIELD_WORKSHEET.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/building-safety-leaseholder-protection/references/CORRESPONDENCE.md",
+      "blob": "35751dd0dde63153ad28c1d50831f5892901aa09",
+      "size": 9872,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a6a8cc9b09e0f8409ae462fc8e3271c92d4ab626595014fa344b4b175b3f9140",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/building-safety-leaseholder-protection/references/CORRESPONDENCE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/building-safety-leaseholder-protection/references/MATTER_TRACKER.md",
+      "blob": "5e6ba0de9121658bb6c03e3ff4a71bd0f7a26d5f",
+      "size": 1789,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f2639a1a2773c3c60b26f8a96a3cb5d2d9a8f2ed3560b22917e9edb845c83f06",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/building-safety-leaseholder-protection/references/MATTER_TRACKER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/building-safety-leaseholder-protection/references/WORKFLOW.md",
+      "blob": "dc811f4908b198da9e33bca31ab0dd0b37fde542",
+      "size": 13799,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a8c1b61c208b932dad39ea124ef75b9c68da94367c5f78f22c934eae035e3077",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/building-safety-leaseholder-protection/references/WORKFLOW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/business-tenancy-notices/SKILL.md",
+      "blob": "88d44719e00fd11c1a9ef520b99eccfe34a10e3d",
+      "size": 1484,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "bebde66bb64c413bd4b424b6ccf137f61fd8590c01b284193bf9a92419997536",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/business-tenancy-notices/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-lease-drafting/SKILL.md",
+      "blob": "b3e7e9f2633283c03ecb2327f5b0910397c6ecdd",
+      "size": 8987,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "59dafd7b06849df31f83ba236227b07fe34dfbef18c02f9d01fece14757e975d",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-lease-drafting/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-lease-drafting/references/COMMERCIAL_LEASE_DRAFTING.md",
+      "blob": "4dbca6dcb605cd82148c0b8071a169eb325604e9",
+      "size": 11955,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "afd979ccaeb701ff962ecedbf6b35ac9d9e866874bb190c834492fe6fd08dc55",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-lease-drafting/references/COMMERCIAL_LEASE_DRAFTING.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-lease-drafting/references/TEMPLATE_README.md",
+      "blob": "096abff90d50492bc417035eaee73d86ba3cd2df",
+      "size": 2469,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c99c194d45f59f4c4e0ce9d26e931e67874aa50cee8cf3db03ab98e4d05dc587",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-lease-drafting/references/TEMPLATE_README.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-property-enquiries/SKILL.md",
+      "blob": "b61b75bb02ad962c4be141a6f3fdd4ba2ae9b893",
+      "size": 7486,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "41246350d8c474c6d42822144d390bd0d10a67a4f1fedd378f6ce8ee528b5213",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-property-enquiries/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-property-enquiries/references/PUBLISHER_REGISTER.json",
+      "blob": "ab2d001f8f9709d4b286078762cbf5ebfd6f0b4c",
+      "size": 2802,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b695d4f3c0c5143b1e1246912a298a5e7fe108f9ca28c8b30b8a61ccfe525416",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-property-enquiries/references/PUBLISHER_REGISTER.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-property-enquiries/references/REVIEW_WORKSHEET.md",
+      "blob": "5384a159f0bd15b9df1018c2ff89eb1c4fd9ebeb",
+      "size": 2142,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "7ddfa226489575742f7cb54ec07cee6d72b333eb314d2049995635b62d36c96b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-property-enquiries/references/REVIEW_WORKSHEET.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/commercial-property-enquiries/references/WORKFLOW.md",
+      "blob": "a6f8a43dc807dfeac8038b97ea0706b7f32e5da6",
+      "size": 11121,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8963cee9bdfcf27e45098ea512b049afd8b0114022d60a69b8753d7c82738f12",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/commercial-property-enquiries/references/WORKFLOW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/conveyancing-legal/SKILL.md",
+      "blob": "4f4280f7e62e9cc8138cbb5d00198866c7e91ac7",
+      "size": 9978,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "5c87824b5913428d176afbd473b75b0c550c28ba8048ae9f07fdd895817247eb",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/conveyancing-legal/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/conveyancing-searches/SKILL.md",
+      "blob": "00e05f2743356e3ec474ccfb2b9898db4a0dc903",
+      "size": 3315,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e413ff9587594ead370e6448d8aa31e8ce90665581dfa509a4b81846b3a15409",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/conveyancing-searches/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/gift-deeds/SKILL.md",
+      "blob": "d613d3c45ab762addbc070a6cf2f620f71b1c92f",
+      "size": 4788,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "9ddad9c2730b68186dc17895f599a699659ad5ef89048e98c0ba6ee6d0baf80b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/gift-deeds/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/interbay-funding/SKILL.md",
+      "blob": "98cb1ce8077c0fc2bc44212de3bfc179ccd36fc8",
+      "size": 6640,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "496be3508b6dd127698f705085b2de67b1de6bf4fcdb75eb3b86e488bafcba7e",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/interbay-funding/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/interbay-funding/references/common-delays-and-release.md",
+      "blob": "7050f2974bef12ccc5d1a25c58d8afb786693f87",
+      "size": 7747,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "0284b1f99093864e77b9cf24e80e50e6156f1075194626b48f7ffc32271446cb",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/interbay-funding/references/common-delays-and-release.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/interbay-funding/references/controls.json",
+      "blob": "f8d8fd058f35640d6e7af1a4adc5124a168b0097",
+      "size": 7418,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "d8f989abaacc2f66be78a32c0e5f0e19cbec4a47dbae2586264ee77ffeb545a2",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/interbay-funding/references/controls.json"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/lease-enforcement-notices/SKILL.md",
+      "blob": "4259b19270c0837cdf3cce28c7657ac1fba18d8b",
+      "size": 936,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f24aeaf0520cf73a86d1bbaa089dbda17979f0ed3c747c025f1d8f7e992efad6",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/lease-enforcement-notices/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/leasehold-notices/SKILL.md",
+      "blob": "089c37cfc235fddc1527b3ef5c12d8fe50baf450",
+      "size": 1214,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "30b160722624daa3856551ffe68e6c600bd822f7cd33f044342ae4663d324f07",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/leasehold-notices/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/legal-pack-assurance/SKILL.md",
+      "blob": "65a992cc8e058ea07d86633373a563605af72c98",
+      "size": 13144,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "879931ab3e3f2b1038b4f5b264484bf5c5e2973dbac977d349bae7f43e307250",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/legal-pack-assurance/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/legal-pack-assurance/references/EXTRACTION_AND_COVERAGE.md",
+      "blob": "4332ea1adfe78963712b3878f5f29d52e48ee102",
+      "size": 5233,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8785e63dcf1dafb2e455887d80d7112dcc38b1c99b86526f03a8811bcbdc99d8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/legal-pack-assurance/references/EXTRACTION_AND_COVERAGE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/legal-pack-assurance/references/PURCHASER_REPORT_AND_ENQUIRIES.md",
+      "blob": "10163a164d58fca965ea4e0ef47341e1c96700b1",
+      "size": 7519,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "11463e345a2057996cd36a0bacd84016bc352e5935fc804ada7e1c0db6573f89",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/legal-pack-assurance/references/PURCHASER_REPORT_AND_ENQUIRIES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/legal-source-watch/SKILL.md",
+      "blob": "69c48b01e5a74e70b7529c18800b0124a837ac18",
+      "size": 3053,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "d204856c224f278606e61b76825af53097b31dc73af645b241b6433fdc58852b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/legal-source-watch/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/lender-certificates/SKILL.md",
+      "blob": "a61b86722bea83e4fca8fec7214bc152564a5369",
+      "size": 5550,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a487f8e95f9b88c3614be3eefdd441c3f0b6255f37171a7f910b5a1fc950e230",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/lender-certificates/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/lt1954-contracting-out/SKILL.md",
+      "blob": "229b281ceae4daad9e30c4cb104366f7fd17c490",
+      "size": 5741,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "3fb8f3f23d74c7da456f4c762d9cdf19f3e7a42723aa6e62a43ec0e8236f1ed9",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/lt1954-contracting-out/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/matter-workbench/SKILL.md",
+      "blob": "3b86fbc01c7e81d9df1a8b01e22d01616075f677",
+      "size": 7377,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "410b1795ee748062e73f6724d3bc03656e3f25768a9cdf657a77cc71e6ae5e08",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/matter-workbench/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/property-categories/SKILL.md",
+      "blob": "aad121166e4d16dad7a9c41fbf4b10182b5512cb",
+      "size": 3360,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "bb2079279afe73dc5ef1ab4be0fe3a60d35562b3ae6f2abd729879e318a898ec",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/property-categories/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/residential-tenancy-notices/SKILL.md",
+      "blob": "dd3e9fca0b828d08763d40ed1af541e3f195480d",
+      "size": 1211,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "432fe123ac09b8d8e98a3a0fb5a1e206b1593b6deda376344aa9dbd9045093ba",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/residential-tenancy-notices/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/setup/SKILL.md",
+      "blob": "03f73a659e277735556dbba0c9060777c94e5587",
+      "size": 1042,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "9b337edd90b054639299c6f3571f6b582dcae2baee746813b25e2511b79e4ba0",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/setup/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/together-bridging/SKILL.md",
+      "blob": "607382e2a61e473df8234d6f2740d7295aa99042",
+      "size": 1555,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "58608554818cd92cf42f76af6db8e1e0c097d12c33f5e7de2ff6ded796afab0c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/together-bridging/SKILL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/together-bridging/references/operational-funding-checklist.md",
+      "blob": "4fc5c7f533754db7bd5f39bd8812c619242c476b",
+      "size": 21435,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "0d158c5a95ac01350c3891adce5c079063d16377612645abd65cb56740db28cd",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/skills/together-bridging/references/operational-funding-checklist.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/AGENT_BENCHMARK_SOLICITOR_REVIEW.md",
+      "blob": "bb187707ec77de4c756a0a183b1d6a48884f6810",
+      "size": 3238,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e0fafa344d651be64ca1e6aa13ae88f721a981060e1abe907c055098cbe1a273",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/AGENT_BENCHMARK_SOLICITOR_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/AUCTION_PACK_MATRIX.md",
+      "blob": "380b9b50f9d6fb0b95a2751739be7736ec328050",
+      "size": 1100,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f614125f8516b8c496629256d546d277359095509ecd5ed96b92913828831d3a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/AUCTION_PACK_MATRIX.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/AUCTION_RISK_REPORT.md",
+      "blob": "1ef499f4d61a34221d3c7fb25aa9ee49e13e8e28",
+      "size": 1329,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "098975e8eb009ea6ccf4c9394d4f31aaac08ddd8591b1bf96fd8bb898b1ed57c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/AUCTION_RISK_REPORT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/CLIENT_TITLE_REPORT.md",
+      "blob": "fcdfa60e65f4f93fd547471e9d95f700689f9936",
+      "size": 1188,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "dbb921185280484cdea2a8acc10dd66476f763acc00d6ab3772732cd31ea9351",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/CLIENT_TITLE_REPORT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/CLIENT_UPDATE_DRAFT.md",
+      "blob": "cf7bb1a651ff4d6b2e7a717224c457dbe8046c37",
+      "size": 1073,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "79ed351a9e5a122d842d6c79651fc7750e557e49ea144ff7e1fac1f62af2d1f0",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/CLIENT_UPDATE_DRAFT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/COMMERCIAL_LEASE_TEMPLATES_README.md",
+      "blob": "096abff90d50492bc417035eaee73d86ba3cd2df",
+      "size": 2469,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c99c194d45f59f4c4e0ce9d26e931e67874aa50cee8cf3db03ab98e4d05dc587",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/COMMERCIAL_LEASE_TEMPLATES_README.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/COMPLETION_CHECKLIST.md",
+      "blob": "6e41870d307fa3cd7237963d3692d7534518a0c8",
+      "size": 1615,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "76a41d32b50b1dd20553b02febf5954e10d8feb1fddeae774a0ab7a400ab4370",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/COMPLETION_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/COMPLETION_CONFIRMATION.md",
+      "blob": "85648f1b63b7835f54e10ebf3173e332038b1c50",
+      "size": 627,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c4e993aa41995d9a10ecb9711c8ab3fb1b948151c50675e52c03efa018872cca",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/COMPLETION_CONFIRMATION.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/DECLARATION_FACT_SCHEDULE.md",
+      "blob": "a69095a21fb9162bc17710b1e12358ee13a13351",
+      "size": 659,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "7761efe37446681c7eb9fbdae7cdb1edf8c0249d4eb0841188e2ef59a49d265a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/DECLARATION_FACT_SCHEDULE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/DOCUMENT_REGISTER.md",
+      "blob": "b6a5b73fcf1b2a7bbcfd7fe9b2cbedf67707df13",
+      "size": 533,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "fed3a5fcb3f7e8f18e5926d9d42217ccdc1b43f24e324625187caacde9dc834d",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/DOCUMENT_REGISTER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/ENQUIRY_TRACKER.md",
+      "blob": "090fc4584dddf2e581c379b10a3b8474b6042df6",
+      "size": 472,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "5ac004f8f689fb748cd0de277acf607a29cb5a58fbd6ed5f1412c0e63dadc0f3",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/ENQUIRY_TRACKER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/EVIDENCE_GIFT_LOAN_REVIEW.md",
+      "blob": "ef1efb72e9264f80cb985f0445fb03d70fc29b2e",
+      "size": 1082,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "af8891fdfee016408061fb917dcfb690fdfc02b522ca317f4c2100c70cbc42a7",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/EVIDENCE_GIFT_LOAN_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/FACILITY_REVIEW.md",
+      "blob": "756716eaeafeefe6e35a4cd389a019641301d81c",
+      "size": 895,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e5229c020bb936cb35233af515ef70226e90d1bed67378680dff5d9ef7e7465f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/FACILITY_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/GENERAL_SUPERVISORY_EVIDENCE_CHECKLIST.md",
+      "blob": "de29e1dc70248c594859e4ea1ca87b555b69d912",
+      "size": 5501,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8344511d6741f01cdf4f7c060b632dad48cc73bd68c9c13ddb391d4b568e77cf",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/GENERAL_SUPERVISORY_EVIDENCE_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/HMLR_FORM_EVIDENCE.md",
+      "blob": "4074dd3cfabc035b2f81d32b06ba96e2c0a8d15b",
+      "size": 1665,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "fe008adef47547ed3d6c498896d7a31232905669bcad8037f7d27a1fbe82d6b1",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/HMLR_FORM_EVIDENCE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/HMLR_REGISTRATION_PREFLIGHT.md",
+      "blob": "a024d7528e9fabab2da6aaf1f8694068647d0168",
+      "size": 2222,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e3d0f08df59b2b44bb331dfa96f9a1160a3e970ecdd7f61d4144e730caf2880d",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/HMLR_REGISTRATION_PREFLIGHT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/ILACERTIFICATE_REVIEW.md",
+      "blob": "460c33d7c961691a9ac817d107a0fc0c370fc52b",
+      "size": 1278,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "3b761a299c0e72a065f3c409a548e09f00a720eca5d69a96020926c890a816b2",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/ILACERTIFICATE_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/INITIAL_ENQUIRIES_MASTER_PROMPT.md",
+      "blob": "33ad638e4df5e9a0a64886fab5132f6264fb3dba",
+      "size": 6806,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ec96f45f6da6897579cc05bd808e4f8b187791c0c46a86edf6ed3cd26e102477",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/INITIAL_ENQUIRIES_MASTER_PROMPT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/INTERBAY_FUNDING_TRACKER.md",
+      "blob": "bace430c06bbcdd5faec85ccde75382e7d095cbb",
+      "size": 3424,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "6334819051740b66057582bdc87cdf0909305a108cbf1f361af9f62a6328052a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/INTERBAY_FUNDING_TRACKER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/ISSUE_REGISTER.md",
+      "blob": "52743b1f8ad9164d1e801be6a8bdf7b56355842a",
+      "size": 528,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a39fd9accaecb00423cc8f91d83dc5d5f46607a7255e782dfe3a7995b4ce0d06",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/ISSUE_REGISTER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/KEY_DATES_AND_ACTIONS.md",
+      "blob": "53106a19ed3ff2cf0a7a857cf4c666d1dc7fce90",
+      "size": 453,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8d1b1e4f86d756a56605b3b59d550502e7e9fec472db1727fa9b488970228bf5",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/KEY_DATES_AND_ACTIONS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LAND_REGISTRY_REQUISITION.md",
+      "blob": "129824b1feb103de267bb6107bdc9c36fbec1618",
+      "size": 661,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "1fa02fa8348d7cc84a1d8f4ccb1df723cf9f02ba6ac3695a43b18045489993dc",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LAND_REGISTRY_REQUISITION.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LEASE_MANAGEMENT_REVIEW.md",
+      "blob": "8176c7d53ffeca7836ce1cc9d5332d5fe671d459",
+      "size": 898,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a93b0f25b9bdb20e3a7b3ab96b6cef4781a7bc8eb97493d5ddcb2c7a51e77b3a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LEASE_MANAGEMENT_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LEGAL_PACK_COMPLETENESS_AUDIT.md",
+      "blob": "885e8f1d62a605e74a2b18698003a3b19c097959",
+      "size": 2558,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "54807554cbd56e9d177fbeb2416facc08d31e0f526649328e64e83b81994d992",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LEGAL_PACK_COMPLETENESS_AUDIT.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LENDER_CONDITION_CHECKLIST.md",
+      "blob": "b64a0a0a3abfb060cba4180c42cb86cac634a78f",
+      "size": 1470,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "fabfe27acf509922a13d75639931ede977f2791a67bff0c3243898f71d328ec9",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LENDER_CONDITION_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LENDER_COT_ROUTING_AND_SUBMISSION_CHECKLIST.md",
+      "blob": "ecbeada46242defb8194f20cc8940a1ba0dab318",
+      "size": 4005,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f5db322f9eb51d20761bb15e84ea17d68a1eb433412b3fd8415289079c561468",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LENDER_COT_ROUTING_AND_SUBMISSION_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LENDER_OUTSTANDING_REQUIREMENTS.md",
+      "blob": "a2cfa1013566e01850dc32c0de6cbbad8c14cd78",
+      "size": 877,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "09449d6ba5b8c9ecd0d747ee1c344cbff18684c9ebb26417b44f9efb8593c5c6",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LENDER_OUTSTANDING_REQUIREMENTS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/LENDER_TRANSACTION_CHECKLIST.md",
+      "blob": "0d5f89ad165d3b36ff1e2186c94c7b93be2ecba0",
+      "size": 9633,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "620ff05bc24b4228c627e91874e89e6f392b3b1a81f746ca2829c8f87b256625",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/LENDER_TRANSACTION_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/MATTER_FACTS_RECORD.md",
+      "blob": "bbd0890bbd866af00f292dc1f01088bd8cb4883e",
+      "size": 982,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "93895c53329e20edc700bd6fef034df9c123c0ece075f9360123b15bef827a36",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/MATTER_FACTS_RECORD.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/MATTER_REVIEW_RECORD.md",
+      "blob": "67e0e57f970f39f4dbbbe313dc8433982726a0bb",
+      "size": 1766,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "e21a6be113684f9167282b73b58af884e12b3ad51c53f44a3c293498876fd104",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/MATTER_REVIEW_RECORD.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/NOTICE_TO_COMPLETE_REVIEW.md",
+      "blob": "2f82e62da3081b1f84c2aaaf8bc189ba1fcdc0c4",
+      "size": 874,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "b34f91e615c35619a713a1f3230ff15033f9ee392fdd4930e840c00f5172e613",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/NOTICE_TO_COMPLETE_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/PLAN_REVIEW.md",
+      "blob": "0d459a32c96951bbf90113b2db4307773c607e78",
+      "size": 822,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "bcd35190b2b0b4660aa73eec3e1f2cac9a50dbfda3b68c75f7e8e0298acfd3c8",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/PLAN_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/POST_COMPLETION_CONTROL.md",
+      "blob": "6e2387d4ac45ed2d1692b07802715c6b3665819c",
+      "size": 1161,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a893957dbbcaccd64bb24919238c5d4d69533703f7441ef9d184687913a9f5ca",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/POST_COMPLETION_CONTROL.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/PROPERTY_CATEGORY_REVIEW.md",
+      "blob": "a30a148e0c76191e2568e27b8ea029488eae4db9",
+      "size": 1792,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "cf1477f37e1c3ecc9e5f87502ab4e71273d42c0716b7e4fca8a0b2de7b9748a3",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/PROPERTY_CATEGORY_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/PURCHASE_PACK_REVIEW.md",
+      "blob": "b3f4aec53e2561d8cb318df15eda9d386da8794f",
+      "size": 924,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "cafc284c7cfa60b018937344a3ee95900ae524604cd20f534cd05d0226c72010",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/PURCHASE_PACK_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/REGISTRATION_PROGRESS.md",
+      "blob": "1dc6963297c2329fab02b7401f5198230f3a7f2d",
+      "size": 933,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a3d3f66e54525e33e1ac57f893506bef15aaa07c1ead7b3a4251f4576fbde99a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/REGISTRATION_PROGRESS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/REPORT_ON_TITLE.md",
+      "blob": "704a4458345f8e348e0c39fac7453015e2f533d9",
+      "size": 1554,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ff4167159017832545a0efb5c1db6859e48393a90219b8a20204250952d780db",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/REPORT_ON_TITLE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/SALE_PACK_REVIEW.md",
+      "blob": "32b181686d8185fa6c66328e5111b5d17b4c9779",
+      "size": 1100,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "bca0e0a7fed0fc1b93f341b042eff2235ab1eb1f37cab098d54d331fe293ede4",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/SALE_PACK_REVIEW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/SDLT_CLIENT_QUESTIONNAIRE.md",
+      "blob": "efb2c5f37a322cc72f1a49f95d5437878a10eaa8",
+      "size": 4835,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "c938c635c89ddffdf9ca2134081941e3f4c037c66ac7d9a49be2d6cbb4514c7a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/SDLT_CLIENT_QUESTIONNAIRE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/SELLER_FREEHOLD_SALE.md",
+      "blob": "0984da182189398d0f5e6750a5b859cbb60430d0",
+      "size": 7532,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ff8b5c8dbb2b546074befd20ade1f8d0d159f9ef9bd984f201ff93b53aaad83c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/SELLER_FREEHOLD_SALE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/SETUP_INTAKE.md",
+      "blob": "71c0a206ae722ec19239480edc28c589b9fc9a69",
+      "size": 1230,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "0fd9fb180fdfeb78c03bded7134ba91fa155019462ae83a69cae12a676584a5a",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/SETUP_INTAKE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/SOURCE_REVIEW_RECORD.md",
+      "blob": "87a60795cb5ec75786649f30aa94911c524f7ade",
+      "size": 926,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "892c42209c6cd3986bf67245b443cb771c16ee2c4f1fd34bb619bb8364dff460",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/SOURCE_REVIEW_RECORD.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/TAX_REVIEW_RECORD.md",
+      "blob": "ad3383fa871e909fd4c5bea9f28e63489fbb2ad7",
+      "size": 892,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "ea126473eedca254c3f0f691d03f50140931d6f5edaea958532192c8134917b1",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/TAX_REVIEW_RECORD.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/TITLE_ENQUIRIES.md",
+      "blob": "b56f040e636721c1790dd3203ae3d7ba1073749f",
+      "size": 1391,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "0332669c5214e4e32f97e3a559f0fd93ffc6ca2721f13ec460f7739b4326d4ba",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/TITLE_ENQUIRIES.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/TOGC_VAT_QUESTIONS.md",
+      "blob": "ae8632e22ac6403270d4440ec9b148557e691291",
+      "size": 1100,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "937a466f33641909ccd3a66b6b478029dbb0d51e9217f9ce9abb7683bb06a8d4",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/TOGC_VAT_QUESTIONS.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/TR1_PANEL6_CHECKLIST.md",
+      "blob": "59421afd68b6821f34ae57e1278a12de43ea46fc",
+      "size": 1859,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "8ca629985cd30000dd4168015db3e7abb0cb697bb59aa84dfdec8ad68c625ff1",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/TR1_PANEL6_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/building-safety/CERTIFICATE_FIELD_WORKSHEET.md",
+      "blob": "3a3d90da18c05a35cf1ab1190f27311b95260818",
+      "size": 1524,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "36e5598fd4d7226ad8c45f794c8fc2f15f1f268beea143b76811a4a6704b9983",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/building-safety/CERTIFICATE_FIELD_WORKSHEET.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/building-safety/CORRESPONDENCE.md",
+      "blob": "35751dd0dde63153ad28c1d50831f5892901aa09",
+      "size": 9872,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a6a8cc9b09e0f8409ae462fc8e3271c92d4ab626595014fa344b4b175b3f9140",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/building-safety/CORRESPONDENCE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/building-safety/MATTER_TRACKER.md",
+      "blob": "5e6ba0de9121658bb6c03e3ff4a71bd0f7a26d5f",
+      "size": 1789,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f2639a1a2773c3c60b26f8a96a3cb5d2d9a8f2ed3560b22917e9edb845c83f06",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/building-safety/MATTER_TRACKER.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/cpse/REVIEW_WORKSHEET.md",
+      "blob": "5384a159f0bd15b9df1018c2ff89eb1c4fd9ebeb",
+      "size": 2142,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "7ddfa226489575742f7cb54ec07cee6d72b333eb314d2049995635b62d36c96b",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/cpse/REVIEW_WORKSHEET.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/lta1954/LEASE_CONTRACTING_OUT_CLAUSE.md",
+      "blob": "a2c39dbb0c3f2dccbf0fa2cf9846751c20784175",
+      "size": 2666,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a5bf1983aab23636438559133903fad52158bfec1c3898c877f1452400801c54",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/lta1954/LEASE_CONTRACTING_OUT_CLAUSE.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/lta1954/SERVICE_AND_EXECUTION_CHECKLIST.md",
+      "blob": "061d1cac3d136de8ffefa8818162a3b31ea222ba",
+      "size": 1795,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f7aeb855a4a4022166bf4b8745331f3fba044076cf4620e06bcc16f78d0f904c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/lta1954/SERVICE_AND_EXECUTION_CHECKLIST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/lta1954/SURRENDER_WORKFLOW.md",
+      "blob": "6300c7a484c6abc4cc9701d2ca68b4968453a769",
+      "size": 1599,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f08125cb51a2014b1d439c809fb2a6e6cb38f234b0620b6446ca66089826dc39",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/lta1954/SURRENDER_WORKFLOW.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/lta1954/TEMPLATE_INDEX.md",
+      "blob": "430307b809b12bc81b4009e673850fe488a8a390",
+      "size": 2551,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a5674dbe0952bc3bda8f07f5968fd2762b302387623da63f52ca92a114a02f4f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/lta1954/TEMPLATE_INDEX.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/notices/INDEX.md",
+      "blob": "042aa8f144f9fed5211103e89e178ff4219d6367",
+      "size": 1969,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "abda5793650289178d64499a93ccc9a0c913483a92135dc5870934f0f6c7c8f4",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/notices/INDEX.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/notices/business/READ_ME_FIRST.md",
+      "blob": "11b3ffea2ac5aa7aef085ba2e007e58fb7e53173",
+      "size": 1731,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "89f760f4367cf9e91cd2c50c8b1d370002cd1c0fe7357f74a2fd8ed822f518f5",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/notices/business/READ_ME_FIRST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/notices/residential/READ_ME_FIRST.md",
+      "blob": "27389df4efb6844c0d0f7239a6e98c5d07413746",
+      "size": 1277,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "f87dce88049e063b853bb5824ec0df934cc1061523f55fa234ad43e051cd3d3f",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/notices/residential/READ_ME_FIRST.md"
+    },
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "templates/searches/README.md",
+      "blob": "d3f104610224335b88b83adc86c159232bd02e39",
+      "size": 1440,
+      "rev": "d78b2c67e142d4cea977b75b9b526cb2a20f08d2",
+      "sha256": "a22443767153254b787a74eace5ce0e0da12a65c6fd790b19767646881612b2c",
+      "path_in_repository": "integrations/upstream/ew-conveyancing-legal/templates/searches/README.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "LICENSE",
+      "blob": "a3f17eee13298beec749b60cb17bd359f3d24b79",
+      "size": 543,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "ea37118a043fd8ee590f5c67b229c7047d4b92b3c1ce276bd8dcbd20151c5629",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/LICENSE"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "README.md",
+      "blob": "fd3f09906ba55b5a8428dd385348dd5e42f08f06",
+      "size": 1981,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "9b22e946050f3b098d35244786c4d3a151b423a1d283f053b9978de40fa227de",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/README.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "SKILL.md",
+      "blob": "96dbe03c543dcc1115815182012e405b0f97e7c3",
+      "size": 3303,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "ea193820a19a9bfc5cf387b26d22747c98cbc6ca09003f916bb8dda21ed80ee4",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/SKILL.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "core/OPERATING_STANDARD.md",
+      "blob": "7fc5109822aad2e86def6ebc2e649d34a2622591",
+      "size": 1277,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "21c4e6b0f2a747aca7ed76410103a090c96452caf1a7929b301bf04aeb6ccc15",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/core/OPERATING_STANDARD.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/CASE_GRAPH.md",
+      "blob": "95a086c7c083e64efba19bdc3d93963accd1f729",
+      "size": 1190,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "be41d25ad263a46ddb98631d78259652b216e9c781e528ff986baf98d8438de3",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/CASE_GRAPH.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/EVIDENCE_ANCHORS.md",
+      "blob": "8f1c9efa5ff075e0dc0e12446289cccbd8e71a3c",
+      "size": 3794,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "0121573563d323d272f549cd9dcfe927a5ef44b233bc3f2f08bc4c5e934394e9",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/EVIDENCE_ANCHORS.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/FORMAL_MODEL.md",
+      "blob": "1c4541403cd2ae324bddecb3ae41558d6efd8d66",
+      "size": 2306,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "1522c8175c10eb4831b07603202c8d0305caca9e5146514ac5119f46279389fe",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/FORMAL_MODEL.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/PDF_VISUAL_REVIEW_AND_CONFLICTS.md",
+      "blob": "b4d1ff682a6e821f2d7c7564facc83808c77a3af",
+      "size": 3223,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "3a66de80652db3e76bc611d747248a6dc93ba322978683640921c61a18aee7ea",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/PDF_VISUAL_REVIEW_AND_CONFLICTS.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/RULE_REGISTER.md",
+      "blob": "5c45890203b5da5594be037038eaae0b7e6a084f",
+      "size": 2658,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "0754694c0cc4b354e02ba9796c50cf202666f00ad71f5c9ba0d421b2903dddc1",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/RULE_REGISTER.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/SOURCE_MAINTENANCE.md",
+      "blob": "141f0bfac03e4075ae8a2b6274d11cece7c4deb9",
+      "size": 5470,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "b97459f990cc91509b642121514e8258df7711214686920eff4f6c64d895dd97",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/SOURCE_MAINTENANCE.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/SOURCE_MATRIX.md",
+      "blob": "1be11585407ac09b1617697906c0d023ef4ddd6d",
+      "size": 1376,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "6ac64a855caaf23bc4ac3c06aa9dc0f12a42003d557e3d6f077a1f5ef136a150",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/SOURCE_MATRIX.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/SOURCE_WATCH_COVERAGE.md",
+      "blob": "f9cd8be90316cce1d739ca9b4078fe7ba87d5013",
+      "size": 2383,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "c53e60e15592e4525f4b42e17f0c0a2fdea58d2adcf21974b709ba9ff72a77c1",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/SOURCE_WATCH_COVERAGE.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/T02_TIME_AND_CALENDAR.md",
+      "blob": "f9087fa6c96b068c992c99c0ab963edb1d7434d3",
+      "size": 3145,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f56438374b548901f4fd8a51abf8105643f6a724538d4266df7233b3e378cad9",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/T02_TIME_AND_CALENDAR.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/VALIDATION.md",
+      "blob": "7c640eaebc0a0a950b6f710bf9b03501de3f78f3",
+      "size": 9400,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "a99d016434c3696a02ce175c63fd0d045723f762de89fb932dce9ce0e5b8ccfe",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/VALIDATION.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "docs/WORKFLOWS_AND_HANDOFFS.md",
+      "blob": "bc0dce994d42206d3bf7017bedc6afdb402d4739",
+      "size": 6199,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "5eaf2765701189fc3fb7343290c7fd81f075c8b8307dd038ff2e39ea885a7d26",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/docs/WORKFLOWS_AND_HANDOFFS.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "evals/structured/REVIEW_RUBRIC.md",
+      "blob": "e3e3ab87f4b0a1ea003d266ebfc3d38eedcf2a37",
+      "size": 1327,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "89fb4b8baee579195f80a319a93d4a94748219320a96199f10cd1355b5d7e2a5",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/evals/structured/REVIEW_RUBRIC.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "examples/case-graph-synthetic.json",
+      "blob": "952ae7cc5b1e95e914c7a820cce5d1e6dd48453e",
+      "size": 2387,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "1d7105c5a914b44978d7891d722a372b2e07bbe7a4b56d7104cb8a095991c9fc",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/examples/case-graph-synthetic.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "examples/case-v2-synthetic.json",
+      "blob": "9db1a1c5662b2e6caacdf5435851b67dd952a60e",
+      "size": 2894,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "56da4a45741f3661699d64f8d21e5b4b4ed3be7b940da96f874ca38fee06d749",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/examples/case-v2-synthetic.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "examples/event-synthetic.json",
+      "blob": "944c4b6af6d434b5667abfa68a29a285fcb65487",
+      "size": 510,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "844c23851521d140188f0e022c2c2227dc2d2e430fb68ea364ae9e46fcb60acd",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/examples/event-synthetic.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "examples/matter-synthetic.json",
+      "blob": "9fe5907b769631a2ece203df4f5bfa4d29e78b75",
+      "size": 1481,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "168c8d652c813dcb32f741fdd3fa04fbb834a47a0272c85d436b0ee70ae0f29e",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/examples/matter-synthetic.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/agents/PROTOCOL.md",
+      "blob": "d45d0b38cb6328476cfbcd544f0ffa44f36e9451",
+      "size": 1512,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "4e13928335811fcc7198d4548815578e52756556254dc6bbfe2cb1a0d9dfdf14",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/agents/PROTOCOL.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/rule-register.json",
+      "blob": "c0b7f2deadbc463bd7d49f53eaed1c0ff3af42e4",
+      "size": 11909,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "ded34665362e1d1d2d9fc13f1fd84eb687a8eb78253e52cba2e681c6b472b8d8",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/rule-register.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/source-enrolments.json",
+      "blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "size": 3,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/source-enrolments.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/source-review-decisions.json",
+      "blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "size": 3,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/source-review-decisions.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/source-watch.json",
+      "blob": "a96c0f3067fa1ceec1dbc77c1158c589989706cd",
+      "size": 320,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "ae5f4dfebe6ade2be0924dd88555e342e27fd3c312f9589091d4d350bcefd909",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/source-watch.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/workflows/DOCUMENT_MATRIX.md",
+      "blob": "ecab0b1ce31f07b0fe33695fedb551269845dcc1",
+      "size": 2550,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "918e791d63c863ee29d2c52e834db996cd72985da96fdc7a597241a125420e89",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/workflows/DOCUMENT_MATRIX.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "knowledge/workflows/profiles.json",
+      "blob": "ac82c380fc5597b478edaa0a55ea0a912979142a",
+      "size": 1863,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "c688c0f422133150821b2db01490a5694ba1c42fb03e41fcac6fc128fa9a00f4",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/knowledge/workflows/profiles.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "practice/COMPANIES.md",
+      "blob": "4d92d54640b2a90c2a3732e3905181f845f1f137",
+      "size": 2063,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "e02ffcabd8ae64cd21829fb76a6b6eeb1ae1f915a1c7fade3750582af2966c77",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/practice/COMPANIES.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "practice/DEADLINES.md",
+      "blob": "e442e00855b5e907d97c1e8532c97a8503d688aa",
+      "size": 1796,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f7bbb5cc6c0258cca0e23b6bd523e8c88cbba8161d27f944136a16e2ced5e034",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/practice/DEADLINES.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "practice/PART8.md",
+      "blob": "99e67e50e59e4604cf2c34664a10814a464fb1c0",
+      "size": 1442,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "2cfbfdd3782ba881f50648ee0bcc3851a2e033957d7de1b1554fd11ab4415958",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/practice/PART8.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "practice/ROUTES.md",
+      "blob": "09fb8cd547020836d70613d6ecbc073d5cb82f13",
+      "size": 2130,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "291868fcce1c13c611bcd6eb0cf5f3dd2063c3112fbd0dffe22de497dc77ca89",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/practice/ROUTES.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "practice/SERVICE.md",
+      "blob": "7c7d0c8cb3116c24cf618140cf923eb083a00f2b",
+      "size": 1796,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "7e6cb262ffbe615f2a95899db7531fd6d6553aa9600a581a559c667160f71cd6",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/practice/SERVICE.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/case-graph.json",
+      "blob": "d79a3ce01e4c1edd2d4cc3b417c1c2d44632f0b6",
+      "size": 1604,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "212a6cdf0f3b2cde9d41f70ea2c4ac926a6907cca19f3799824a6fb793a763fd",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/case-graph.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/case-report-v2.json",
+      "blob": "674b712439c23adae1795d3dc4d564060e89e101",
+      "size": 490,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "3683b2b83f8aae3818e6ee142653e01a8800d7ebf17084753f31e4669936fa7d",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/case-report-v2.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/case-v2.json",
+      "blob": "bc27821d0404058431b7869b91939617045861b0",
+      "size": 25488,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "bedc49aff2b9d453ba7dec22dd5b710a8fef0f4dd0d7fd9037353e014dcf1f38",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/case-v2.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/deadline.json",
+      "blob": "2827ff7eb7c767597a5cded9d80e155713d9b960",
+      "size": 1165,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "1e698bbbc65a9d7af7f5af83c1741948aae726f3217f0315f00db371b6103dc7",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/deadline.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/document.json",
+      "blob": "d044c5093e4707840aa6d890ca9f76f69fbb1dde",
+      "size": 841,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "e45360639d0793926edbc7f7b62b500104219875ceb6f5d303adc7074ff4f965",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/document.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/event-record-v2.json",
+      "blob": "4c0cff9e7ed5018e0f7c1b2bd3d682d93efcd484",
+      "size": 2440,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f7862f0c4bad4bf17b7abcffb810e15a39ad4a2e827aadb286e66783536a8e17",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/event-record-v2.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/event-record.json",
+      "blob": "322f61d8606b73237d9d5d140011c811968a4352",
+      "size": 2367,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f9f0051eab45e44489901aea08eab36d053dae65f89b1afaaab31150b56da3bb",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/event-record.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/evidence-handoff.json",
+      "blob": "78e649a75b7f23164a2be5d22a8d6270027daa97",
+      "size": 2518,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f8d1bc2da1a6a46947125d9bbbeaf64ad2002af428bc77a0dcda2d26d65cdf4a",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/evidence-handoff.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/evidence.json",
+      "blob": "8a62e9e4b23f76b6cf257f04b83150c6a40e9d2c",
+      "size": 915,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "e0f3b840830f8051a9bd39b45fc67ad8c6c22adb96c44e037e641cf8ba458b0e",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/evidence.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/handoff.json",
+      "blob": "e90fda072383f6a02759f9f35769456d16aface6",
+      "size": 1224,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f6956532e5fbdef711771138ea2ad898d9442d7f3a8f313b9396665062bc5378",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/handoff.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/service-record.json",
+      "blob": "47ca6859f816bca58460d396eb12f768365d8042",
+      "size": 1225,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "f9493ce05cfebdee8c92b5bd66b049643433bacec6c3800bcb5d4192a9ff3c83",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/service-record.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/simple-handoff.json",
+      "blob": "922553c9fb943a57969de079e999e97a5c93f1e1",
+      "size": 7566,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "b6af568b4ab700256a11de842fe31ebe29a348ac939cafb99c14d1351097491c",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/simple-handoff.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/source-record.json",
+      "blob": "b3683fec563ed622c89bfaab8268b77f48bf4cb6",
+      "size": 1220,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "0a4822e058409f59064d521cd231f3c32a2d6eee017c5e066d5f4dfe0d06a060",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/source-record.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "schemas/task-result-v2.json",
+      "blob": "ee37b25da886ab76e852588f78d8a4165867bac1",
+      "size": 1055,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "1845762dfce6244828f452d4fb7bf9b23175ab68c2d1e74ec8600bbe30e85079",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/schemas/task-result-v2.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "skills/ew-litigation/SKILL.md",
+      "blob": "96dbe03c543dcc1115815182012e405b0f97e7c3",
+      "size": 3303,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "ea193820a19a9bfc5cf387b26d22747c98cbc6ca09003f916bb8dda21ed80ee4",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/skills/ew-litigation/SKILL.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "sources.json",
+      "blob": "e01f8c20af31b4fe6116af3cc6f2f5c96a186913",
+      "size": 14240,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "bcb8b2dc9de54df76c3519428106b63738f87741ecdf6884ad56c6a7d9a741f4",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/sources.json"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "templates/EVIDENCE_CHRONOLOGY.md",
+      "blob": "9af3243f49b1e496cd75b16c011b1b1d2cbdde33",
+      "size": 744,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "75664d46df12bfdfc1a729f71e7369f96f12e97064f7a57eb5d36dd870b2beff",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/templates/EVIDENCE_CHRONOLOGY.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "templates/MATTER_INTAKE.md",
+      "blob": "160e74113c42d67bed9d3aa6852990323115230f",
+      "size": 802,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "175aa853ffa1379b796a00d0f661f45efa24b16a0287148c28210be029317e74",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/templates/MATTER_INTAKE.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "templates/SOURCE_REVIEW.md",
+      "blob": "79df3897733e1d41cf615ba402b5b017df0df7a5",
+      "size": 884,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "4dc7f2c95c06f8912d6fa6eaccc67fc7f89fa2bee9afccd60c107d56269718cb",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/templates/SOURCE_REVIEW.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "templates/court-update.md",
+      "blob": "363654eb4216205ec0b5237a63aca79f78f1c06f",
+      "size": 588,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "eacfd3c066b4a646d109d0b397b279601da18bc1989f4dec01bd90ddf8c352d9",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/templates/court-update.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "templates/cover-service.md",
+      "blob": "60519fe2cbbf98c194c7883d4f3182cf993c162e",
+      "size": 699,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "03aaffe0ebe1e0e699e46c19e881afc15c08b6a9200a2d29f9fff13b6fdf7025",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/templates/cover-service.md"
+    },
+    {
+      "repo": "ew-litigation-legal",
+      "path": "templates/registrar-charge.md",
+      "blob": "cbc2ba16d52d467c0180e088b8ba6f52196d729d",
+      "size": 840,
+      "rev": "b63f14bdc9fa59c8f21e1732161e3cdd79e55de3",
+      "sha256": "d92c53cb5bbdae5ac8ce89249216757a091127e9e2193a6e318cda56c9d0d230",
+      "path_in_repository": "integrations/upstream/ew-litigation-legal/templates/registrar-charge.md"
+    }
+  ],
+  "excluded": [
+    {
+      "repo": "ew-conveyancing-legal",
+      "path": "skills/lender-certificates/references/remortgage-reconciliation.md",
+      "reason": "References a separate firm-specific plugin; not needed for portable public integration."
+    }
+  ],
+  "notice": "Historical snapshots, not point-of-use legal verification. Original licence notices preserved. Binary assets, third-party prescribed forms, secrets, deployment and private client data excluded by selection."
+}

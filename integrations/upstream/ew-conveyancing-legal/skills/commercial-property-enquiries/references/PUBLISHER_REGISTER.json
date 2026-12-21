@@ -1,0 +1,23 @@
+{
+  "publisher": "Thomson Reuters Practical Law Property; suite prepared by Property Support Lawyers Group member firms and endorsed by Real Estate:UK",
+  "jurisdiction": ["England", "Wales"],
+  "legal_character": "Non-statutory professional pre-contract enquiries and related solicitor requirements; use free of charge subject to GN/CPSE conditions; not Law Society TA forms",
+  "listing_checked_date": "2026-12-04",
+  "verification_status": "Publisher search listing observed; live landing-page open and original Word/PDF downloads not independently tested; verify at point of use",
+  "catalogue_url": "https://uk.practicallaw.thomsonreuters.com/6-502-2923",
+  "guidance": {"code":"GN/CPSE","version":"3.3","url":"https://uk.practicallaw.thomsonreuters.com/3-628-1672"},
+  "historical_versions_url": "https://uk.practicallaw.thomsonreuters.com/1-502-2888",
+  "forms": [
+    {"code":"CPSE.1","version":"4.2","purpose":"General commercial enquiries","page":"https://uk.practicallaw.thomsonreuters.com/w-049-3913"},
+    {"code":"CPSE.2","version":"3.4","purpose":"Property sold subject to commercial tenancies","page":"https://uk.practicallaw.thomsonreuters.com/w-019-4092"},
+    {"code":"CPSE.3","version":"3.1","purpose":"Grant of a new commercial lease","page":"https://uk.practicallaw.thomsonreuters.com/7-579-3285","word_landing_page":"https://uk.practicallaw.thomsonreuters.com/w-007-8179","pdf_landing_page":"https://uk.practicallaw.thomsonreuters.com/1-579-4805"},
+    {"code":"CPSE.4","version":"3.3","purpose":"Assignment of commercial leasehold property","page":null},
+    {"code":"CPSE.5","version":"3.3.1","purpose":"Surrender of a rack-rent commercial lease","page":null},
+    {"code":"CPSE.6","version":"2.0","purpose":"Property subject to residential tenancies","page":"https://uk.practicallaw.thomsonreuters.com/w-049-8901","word_landing_page":"https://uk.practicallaw.thomsonreuters.com/w-049-9679"},
+    {"code":"CPSE.7","version":"1.3.3","purpose":"Short-form general enquiries where agreed and sufficient","page":null},
+    {"code":"RQ","version":"3.18","purpose":"Optional request identifying forms and separate additional enquiries","page":"https://uk.practicallaw.thomsonreuters.com/w-047-2976"},
+    {"code":"STER","version":"3.1","purpose":"Solicitor title and exchange requirements","page":null},
+    {"code":"SCR","version":"3.5","purpose":"Solicitor completion requirements","page":"https://uk.practicallaw.thomsonreuters.com/w-036-7142"}
+  ],
+  "policy": "For null individual links use the publisher index; do not invent URLs. No source form text or binaries redistributed. Check conditions and current version independently; listing version is not file revision verification. CPSE numbering is obtained from the actual authorised copy, not inferred from this register."
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "form_code": "TR1",
+  "panel": 6,
+  "checked_date": "2026-11-28",
+  "publisher_update_date": "2026-11-23",
+  "sources": [
+    "https://www.gov.uk/government/publications/registered-titles-whole-transfer-tr1",
+    "https://www.gov.uk/government/publications/registered-titles-whole-transfer-tr1/guidance-completing-form-tr1-for-the-transfer-of-registered-property",
+    "https://www.gov.uk/government/publications/address-for-service-pg55/practice-guide-55-address-for-service",
+    "https://www.legislation.gov.uk/uksi/2003/1417/article/198"
+  ],
+  "rules": {
+    "scope": "Validate the addresses for each transferee separately.",
+    "maximum_addresses_per_transferee": 3,
+    "minimum_postal_addresses_per_transferee": 1,
+    "postal_address_may_be_overseas": true,
+    "care_of_address_permitted_as_postal": true,
+    "additional_address_types": ["postal", "uk_dx", "email"],
+    "uk_dx_requires_hmlr_service_provider_arrangement": true,
+    "combination_rule": "Any combination of postal, UK DX and email addresses is permitted within the limit, provided at least one address is postal.",
+    "transitional_rule_identified": false,
+    "transitional_note": "The 23 November 2026 publication describes a clarification and states no commencement or transitional provision. Use the current official form at point of use."
+  },
+  "validation_input": {
+    "addresses": "List of objects with type (postal, uk_dx, or email) and a non-empty value. A postal address may include care_of: true. A uk_dx entry must include uk_dx_confirmed: true.",
+    "result": "List of validation messages; an empty list means these structural panel 6 checks passed, not that the address is factually correct or the application is legally approved."
+  },
+  "status": "source_review_prepared; formal_solicitor_approval_pending"
+}

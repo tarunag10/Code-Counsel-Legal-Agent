@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "registered-freehold-purchase",
+    "title": "Registered Freehold Purchase",
+    "roles": "Buyer; optional buyer+lender",
+    "module": "title",
+    "scope": "Investigate freehold register, filed deeds, plan, restrictions, charges and rights; physical extent/roads",
+    "priority_documents": [
+      "OC1/OC2",
+      "seller contract and TA6",
+      "enquiries and searches",
+      "TR1",
+      "AP1"
+    ],
+    "mandatory_variation_tasks": [
+      "Prove title and right to buy",
+      "Check covenants affecting intended use",
+      "Resolve discharge and registration restrictions"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "registered-freehold-sale",
+    "title": "Registered Freehold Sale",
+    "roles": "Seller",
+    "module": "title",
+    "scope": "Conventional seller-side registered freehold sale, with separate occupation and specialist routes",
+    "priority_documents": [
+      "Sale memorandum and seller authority",
+      "Official register, plan and relevant filed deeds",
+      "Licensed contract, TA6, TA10 and supporting documents",
+      "Agreed enquiries and replies",
+      "Agreed TR1",
+      "Charge releases and completion-date redemption statements if applicable",
+      "Licensed TA13 or agreed requisitions and undertakings",
+      "Buyer and seller completion statements",
+      "Completion, discharge and undertaking performance evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Resolve title impediments and mortgage payoff",
+      "Accurately respond to enquiries",
+      "Verify undertakings and completion statement"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {
+      "intake": {
+        "mandatory_tasks": [
+          "Open a seller matter, agree scope and fees, and identify all owners, titles, property jurisdiction and proposed timetable.",
+          "Obtain sale memorandum, occupation instructions, mortgages, estate agent terms, related purchase and arrangements for an EPC."
+        ],
+        "expected_outputs": [
+          "Seller instruction and route record"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ]
+      },
+      "aml": {
+        "mandatory_tasks": [
+          "Apply the firm’s risk-based seller AML process and verify the source and authority for any funds or shortfall contribution actually required.",
+          "Escalate unexplained third-party payments, rapid resale, changed payment instructions or other financial crime indicators."
+        ],
+        "expected_outputs": [
+          "Seller AML decision reference and shortfall funding record if relevant"
+        ],
+        "conditional_tasks": [
+          "If the seller must contribute a shortfall or other funds, document the contribution and proportionate evidence."
+        ],
+        "documents_required": [
+          "Firm AML decision and escalation record",
+          "Contribution evidence only where funds are contributed or risk requires it"
+        ],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ]
+      },
+      "title": {
+        "mandatory_tasks": [
+          "Obtain official register, plan and relevant filed deeds; reconcile proprietor, authority, extent, rights, charges and restrictions.",
+          "Record a legally deliverable route for each consent, release or restriction, including post-completion evidence where appropriate."
+        ],
+        "expected_outputs": [
+          "Seller title and clearance schedule"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "dependencies": [
+          "aml"
+        ],
+        "sequence": 4
+      },
+      "contract": {
+        "mandatory_tasks": [
+          "Prepare and index the draft contract pack after seller title review, check approved conditions and reconcile signed seller forms and attachments.",
+          "Record numbered, seller-confirmed replies and supporting evidence, obtain approval for supplemental issues, and correct earlier replies promptly."
+        ],
+        "expected_outputs": [
+          "Approved issue pack and dispatch record",
+          "Versioned enquiry and reply log"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "dependencies": [
+          "title"
+        ],
+        "sequence": 5
+      },
+      "searches": {
+        "mandatory_tasks": [
+          "Respond to evidenced buyer search enquiries and check anything the seller has agreed to obtain or provide."
+        ],
+        "expected_outputs": [
+          "Search-related reply log or reviewed applicability record"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Buyer conveyancer",
+          "Seller conveyancer"
+        ],
+        "dependencies": [
+          "contract"
+        ],
+        "review_prompts": [
+          "Which results or enquiry evidence did the buyer actually supply?"
+        ],
+        "documents_required": [
+          "Any buyer results or questions supplied",
+          "Applicable seller source documents and replies"
+        ],
+        "completion_criteria": [
+          "Seller search-related replies agreed for dispatch and any material issues escalated"
+        ]
+      },
+      "leasehold": {
+        "mandatory_tasks": [
+          "Confirm actual tenure and occupation; record why leasehold tasks do not apply or refer leases, tenancies or estate management obligations for review."
+        ],
+        "expected_outputs": [
+          "Tenure and possession decision"
+        ],
+        "conditional_tasks": [
+          "Load occupational tenancy, leasehold or estate management guidance if triggered."
+        ],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "documents_required": [
+          "Register, contract and occupancy evidence",
+          "Leases, occupation contracts or estate documents if relevant"
+        ],
+        "completion_criteria": [
+          "Contract occupation and any necessary consents supported by evidence"
+        ],
+        "review_prompts": [
+          "Is the sale with vacant possession or subject to a named occupation arrangement?"
+        ]
+      },
+      "mortgage": {
+        "mandatory_tasks": [
+          "Identify each charge and secured facility; obtain lender authority, an indicative payoff and a verified discharge route.",
+          "Quantify any shortfall and resolve funding or obtain an acceptable lender-approved release before exchange."
+        ],
+        "expected_outputs": [
+          "Charge and redemption plan or evidence-backed no-charge determination"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer",
+          "Seller lender if applicable"
+        ],
+        "documents_required": [
+          "Official title",
+          "Lender authority, secured facility records and indicative redemption if applicable"
+        ],
+        "lender_reporting": "Seek confirmed payoff, consent or release from the seller lender as applicable.",
+        "completion_criteria": [
+          "All securities matched to a deliverable release route or evidenced as inapplicable"
+        ],
+        "review_prompts": [
+          "Does every lender figure identify all facilities and relevant titles?"
+        ],
+        "escalation_triggers": [
+          "Unfunded shortfall, unavailable release or conflicting security evidence"
+        ]
+      },
+      "client-report": {
+        "mandatory_tasks": [
+          "Explain price and net proceeds, possession obligations, defect solutions, exchange liability, insurance and dates.",
+          "Obtain informed seller instructions and refer any material unresolved issue for supervising solicitor review."
+        ],
+        "expected_outputs": [
+          "Seller advice, decisions and authority record"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "lender_reporting": "Record any approved communication with the seller lender and its actual decision.",
+        "documents_required": [
+          "Seller advice record, draft net proceeds and client decisions"
+        ]
+      },
+      "exchange": {
+        "mandatory_tasks": [
+          "Check final contract counterparts and attachments, signed seller contract, deposit basis and chain, completion date, insurance and possession plan.",
+          "Confirm title, restrictions and every charge have deliverable clearance; record seller authority and separate supervising solicitor approval.",
+          "Record the actual approved exchange mechanism, parties, date/time, release limits where used and deposit treatment only after exchange is confirmed."
+        ],
+        "expected_outputs": [
+          "Exchange readiness record",
+          "Actual exchange record if exchanged"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "escalation_triggers": [
+          "Unresolved title, occupation or repayment risk; missing approved authority; incompatible chain terms"
+        ]
+      },
+      "precompletion": {
+        "mandatory_tasks": [
+          "Check agreed TR1 and execution; answer TA13 or agreed requisitions under authorised supervision.",
+          "Refresh dated redemption statements for every relevant facility, verify payment instructions independently, and reconcile buyer and seller statements.",
+          "Confirm signed documents, consent and possession plans, cleared shortfall if required, client instructions and supervisor approval."
+        ],
+        "expected_outputs": [
+          "Agreed TR1 and execution record",
+          "Requisitions and undertaking register",
+          "Completion-date redemption and reconciled statements"
+        ],
+        "conditional_tasks": [
+          "Confirm any seller-side searches or priority evidence the contract actually requires; buyer searches usually belong to the buyer conveyancer."
+        ],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "documents_required": [
+          "Final TR1, agreed contract, requisitions, buyer and seller statements",
+          "All live payoff statements and verified payment evidence as applicable"
+        ],
+        "review_prompts": [
+          "Are payoff figures valid for the actual completion date and sufficient after adding all applicable payments?"
+        ],
+        "completion_criteria": [
+          "Seller deed, authorities, requisitions, discharge and funds checks reviewed before completion"
+        ]
+      },
+      "completion": {
+        "mandatory_tasks": [
+          "Verify cleared incoming funds against the agreed balance, validate any required shortfall and escalate any deficit or late receipt.",
+          "Record authorised actual completion and execution/delivery of the dated transfer; confirm key or tenancy handover under the contract.",
+          "Record authorised loan repayment, accounting and other undertaking actions with diary dates and proof of payments."
+        ],
+        "expected_outputs": [
+          "Cleared funds and completion record",
+          "Key or tenancy handover and payment evidence"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ]
+      },
+      "tax": {
+        "mandatory_tasks": [
+          "Record seller tax referral and deadlines where applicable, including UK property CGT and any commercial VAT obligations.",
+          "Record buyer conveyancer ownership of SDLT in England or LTT in Wales where applicable and retain any evidence relevant to seller obligations."
+        ],
+        "expected_outputs": [
+          "Seller tax applicability, referral and diary record"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller",
+          "Seller tax adviser if appointed",
+          "Buyer conveyancer for buyer transaction tax"
+        ],
+        "documents_required": [
+          "Contract, completion date and applicable seller tax advice or VAT evidence"
+        ],
+        "deadlines": "Check actual seller tax deadline by jurisdiction, tax and taxpayer status.",
+        "completion_criteria": [
+          "Seller obligations and owner evidenced or applicability reviewed"
+        ]
+      },
+      "registration": {
+        "mandatory_tasks": [
+          "Deliver agreed registrable documents, restriction evidence and discharge information; track seller undertakings and assist with seller-side requisitions.",
+          "Record buyer conveyancer responsibility for the buyer registration application and track seller evidence needed by that application."
+        ],
+        "expected_outputs": [
+          "Dispatch and seller requisition record",
+          "Discharge and restriction evidence where applicable"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Buyer conveyancer",
+          "Seller conveyancer",
+          "Seller lender where applicable"
+        ],
+        "documents_required": [
+          "Delivered TR1 and contractually required supporting documents",
+          "Discharge or restriction evidence where applicable"
+        ],
+        "completion_criteria": [
+          "Seller dispatch and required discharge steps evidenced; open requisitions allocated"
+        ],
+        "review_prompts": [
+          "What evidence shows repayment, and what separate evidence confirms discharge?"
+        ],
+        "dependencies": [
+          "completion"
+        ]
+      },
+      "closure": {
+        "mandatory_tasks": [
+          "Reconcile ledger, final statement, authorised client payment and proof of each undertaking’s performance.",
+          "Report to seller, advise on remaining deadlines and follow up or formally transfer residual actions under firm policy."
+        ],
+        "expected_outputs": [
+          "Final seller report, ledger and closure decision"
+        ],
+        "conditional_tasks": [],
+        "responsible_parties": [
+          "Seller conveyancer"
+        ],
+        "documents_required": [
+          "Final seller statement, ledger, undertaking register and discharge evidence where relevant"
+        ],
+        "completion_criteria": [
+          "Outstanding promises and balances accounted for; supervisor approves closure."
+        ]
+      }
+    },
+    "human_approval_required": true
+  },
+  {
+    "id": "leasehold-purchase",
+    "title": "Leasehold Purchase",
+    "roles": "Buyer and possibly lender",
+    "module": "leasehold",
+    "scope": "Lease term, variation, ground rent, service charge arrears, LPE1, management and restriction consent",
+    "priority_documents": [
+      "lease and deeds",
+      "TA6/TA7",
+      "LPE1 pack",
+      "insurance schedule",
+      "landlord certificate if relevant"
+    ],
+    "mandatory_variation_tasks": [
+      "Evaluate alienation and assignment/registration fees",
+      "Assess ground rent and forfeiture",
+      "Obtain required consent/certificate"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "leasehold-sale",
+    "title": "Leasehold Sale",
+    "roles": "Seller",
+    "module": "leasehold",
+    "scope": "Supply correct management information, obtain landlord replies, resolve debts and notice requirements",
+    "priority_documents": [
+      "TA6/TA7",
+      "LPE1",
+      "lease",
+      "statement of account"
+    ],
+    "mandatory_variation_tasks": [
+      "Identify anticipated apportionments and retention",
+      "Check sale consent and landlord notice",
+      "Review licence/certificate condition"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "new-build-purchase",
+    "title": "New Build Purchase",
+    "roles": "Buyer and possible lender",
+    "module": "development",
+    "scope": "Plot layout/estate roads, adoption, building regulations, warranty, developer insolvency exposure and longstop",
+    "priority_documents": [
+      "plot plan",
+      "planning approvals",
+      "section 38/104 agreements",
+      "warranty",
+      "draft transfer/lease"
+    ],
+    "mandatory_variation_tasks": [
+      "Review incentives and reservation fee",
+      "Check infrastructure provision and access",
+      "Assess deposit protection and completion notice"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "auction-purchase",
+    "title": "Auction Purchase",
+    "roles": "Auction buyer; lender if appointed",
+    "module": "auctions",
+    "scope": "Auction contract usually binds on fall of hammer; special conditions may shift costs and default risks",
+    "priority_documents": [
+      "auction conditions",
+      "legal pack",
+      "completion notice",
+      "funding letter"
+    ],
+    "mandatory_variation_tasks": [
+      "Calculate contractual completion date and interest precisely",
+      "Reconcile auction fees and buyer premium",
+      "Flag no mortgage contingency unless inserted"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "auction-sale",
+    "title": "Auction Sale",
+    "roles": "Auction seller",
+    "module": "auctions",
+    "scope": "Prepare reliable legal pack, correct special conditions and discharge arrangements",
+    "priority_documents": [
+      "special conditions",
+      "register/deeds",
+      "tenancy schedules",
+      "seller replies"
+    ],
+    "mandatory_variation_tasks": [
+      "Check guarantee variation terms and vacant possession",
+      "Disclose auction fees and completion conditions",
+      "Plan discharge and title evidence"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "unregistered-purchase",
+    "title": "Unregistered Purchase",
+    "roles": "Buyer; may represent lender",
+    "module": "title-unregistered",
+    "scope": "Examine sound root and every subsequent deed, documentary chain of ownership and historic charges",
+    "priority_documents": [
+      "root conveyance",
+      "epitome",
+      "K15 searches",
+      "SIM search",
+      "FR1/DL"
+    ],
+    "mandatory_variation_tasks": [
+      "Trace parties, consideration and every charge",
+      "Distinguish purported vacatur from release",
+      "Lodge correct first registration evidence"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "first-registration",
+    "title": "First Registration",
+    "roles": "Owner/borrower",
+    "module": "title-unregistered",
+    "scope": "Identify voluntary or compulsory first registration and adequate class of title",
+    "priority_documents": [
+      "FR1",
+      "DL",
+      "original title deeds",
+      "searches",
+      "title plan"
+    ],
+    "mandatory_variation_tasks": [
+      "Check registration trigger and time limit",
+      "Construct full epitome and search chain",
+      "Confirm supporting originals and DL duplication"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "remortgage",
+    "title": "Remortgage",
+    "roles": "Borrower and lender where instructed",
+    "module": "lenders",
+    "scope": "Confirm existing security, redemption and new lender registration priority",
+    "priority_documents": [
+      "mortgage offer",
+      "redemption statement",
+      "DS1/e-DS1",
+      "CH1 or lender deed",
+      "AP1"
+    ],
+    "mandatory_variation_tasks": [
+      "Validate redemption completion mechanism",
+      "Check all-monies/further security",
+      "Confirm priority and security registration"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "bridging-finance",
+    "title": "Bridging Finance",
+    "roles": "Borrower/lender per retainer",
+    "module": "lenders",
+    "scope": "Check charge ranking, short completion and bespoke conditions; distinguish solicitor-client duties",
+    "priority_documents": [
+      "facility agreement",
+      "lender letter",
+      "debenture/charges",
+      "guarantee and ILA docs",
+      "valuation"
+    ],
+    "mandatory_variation_tasks": [
+      "Determine first/second charge and any deed of priority",
+      "Review exit plan and maturity/defaults",
+      "Resolve any independent advice/report-on-title condition"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "buy-to-let",
+    "title": "Buy To Let",
+    "roles": "Buyer/borrower",
+    "module": "lenders",
+    "scope": "Assess lender occupation/tenancy, licensing, minimum tenancy terms and rent schedule",
+    "priority_documents": [
+      "tenancy or proposed form",
+      "offer",
+      "local licensing",
+      "buildings insurance"
+    ],
+    "mandatory_variation_tasks": [
+      "Confirm tenant/vacant possession instructions",
+      "Check lender letting provisions",
+      "Resolve HMO/landlord compliance if applicable"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "company-purchase",
+    "title": "Company Purchase",
+    "roles": "Corporate buyer/borrower",
+    "module": "lenders",
+    "scope": "Check authority, directors, execution, registration of corporate security and UK/overseas status",
+    "priority_documents": [
+      "Companies House data",
+      "board minutes",
+      "MR01",
+      "security documents",
+      "offer"
+    ],
+    "mandatory_variation_tasks": [
+      "Verify borrower's legal existence and resolutions",
+      "Track MR01 21-day clock if applicable",
+      "Check corporate SDLT and VAT analysis"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "overseas-entity",
+    "title": "Overseas Entity",
+    "roles": "Overseas purchaser/seller",
+    "module": "development",
+    "scope": "Check Register of Overseas Entities and restrictions, signatory law and UK land registration",
+    "priority_documents": [
+      "overseas entity ID",
+      "ownership structure",
+      "constitutional proof",
+      "register"
+    ],
+    "mandatory_variation_tasks": [
+      "Review PG78 and statutory exceptions",
+      "Validate foreign execution evidence",
+      "Check register restrictions and source of funds"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "transfer-of-equity",
+    "title": "Transfer Of Equity",
+    "roles": "Transfer parties and lender",
+    "module": "title",
+    "scope": "Check mortgage consent/release, beneficial shares, undervalue, tax and ILA if appropriate",
+    "priority_documents": [
+      "TR1",
+      "offer/consent",
+      "declaration of trust",
+      "SDLT/LTT review"
+    ],
+    "mandatory_variation_tasks": [
+      "Determine whether an existing charge remains",
+      "Check insolvency/undervalue and third-party consent",
+      "Ensure executed trust arrangements supported"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "transfer-of-part",
+    "title": "Transfer Of Part",
+    "roles": "Transferor/transferee",
+    "module": "title",
+    "scope": "Ensure compliant plan, new easements/reservations, restrictive covenants and new title boundary",
+    "priority_documents": [
+      "TP1",
+      "part plan",
+      "service rights",
+      "retained land register"
+    ],
+    "mandatory_variation_tasks": [
+      "Verify roads/service media access for both plots",
+      "Agree estate covenants and maintenance",
+      "Check lender releases of part"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "lease-extension",
+    "title": "Lease Extension",
+    "roles": "Leaseholder/freeholder",
+    "module": "leasehold",
+    "scope": "Determine statutory or informal route, applicable commenced legislation, valuation and surrender/regrant",
+    "priority_documents": [
+      "existing lease",
+      "notice/counter-notice",
+      "deed/lease",
+      "valuation"
+    ],
+    "mandatory_variation_tasks": [
+      "Do not apply uncommenced 2024 reform provisions",
+      "Check lender consent and registration of regrant",
+      "Confirm ground rent, premium, term, timing"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "enfranchisement",
+    "title": "Enfranchisement",
+    "roles": "Leaseholder/freeholder",
+    "module": "leasehold",
+    "scope": "Evaluate eligibility, statutory notices, participation, valuation and tribunal route",
+    "priority_documents": [
+      "notices",
+      "leases",
+      "ownership history",
+      "valuation"
+    ],
+    "mandatory_variation_tasks": [
+      "Verify current commencement section by section",
+      "Track specialist statutory deadlines",
+      "Secure lender and title registration arrangements"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "commercial-acquisition",
+    "title": "Commercial Acquisition",
+    "roles": "Buyer, possible lender",
+    "module": "commercial",
+    "scope": "Review contract, CPSE, VAT/TOGC, property use, title, occupational leases and capital allowances",
+    "priority_documents": [
+      "CPSE replies",
+      "VAT option evidence",
+      "rent roll",
+      "EPC",
+      "title pack"
+    ],
+    "mandatory_variation_tasks": [
+      "Ascertain taxable/exempt/TOGC treatment",
+      "Review seller title, tenants and rent deposits",
+      "Check planning, asbestos and environmental exposure"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "commercial-disposal",
+    "title": "Commercial Disposal",
+    "roles": "Seller",
+    "module": "commercial",
+    "scope": "Review title, VAT status, enquiries, lettings and contractual completion mechanics",
+    "priority_documents": [
+      "sale pack",
+      "occupational leases",
+      "CPSE replies",
+      "VAT election evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Evidence seller option to tax",
+      "Resolve security and tenants/deposits",
+      "Negotiate liability and guarantee"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "commercial-lease",
+    "title": "Commercial Lease",
+    "roles": "Landlord or tenant",
+    "module": "commercial",
+    "scope": "Term, contracted-out status, rent review, breaks, repair and alienation, incentives",
+    "priority_documents": [
+      "heads of terms",
+      "draft lease",
+      "1954 Act notices/declaration",
+      "plan"
+    ],
+    "mandatory_variation_tasks": [
+      "Check 1954 Act contracting-out procedure if proposed",
+      "Review break condition precision",
+      "Assess dilapidations and security of tenure"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "commercial-assignment",
+    "title": "Commercial Assignment",
+    "roles": "Assignor/assignee/landlord",
+    "module": "commercial",
+    "scope": "Confirm alienation and consent; consider AGA, rent deposit and continuing liabilities",
+    "priority_documents": [
+      "lease",
+      "licence to assign",
+      "AGA",
+      "assignment deed"
+    ],
+    "mandatory_variation_tasks": [
+      "Obtain landlord consent and release terms",
+      "Check assignment execution and notices",
+      "Assess tax and registration triggers"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "commercial-surrender",
+    "title": "Commercial Surrender",
+    "roles": "Landlord/tenant",
+    "module": "commercial",
+    "scope": "Validate express surrender, payment, encumbrances, vacant possession and taxation",
+    "priority_documents": [
+      "deed of surrender",
+      "lease",
+      "landlord consent",
+      "vacant possession proof"
+    ],
+    "mandatory_variation_tasks": [
+      "Confirm third-party interests and lender consent",
+      "Consider reinstatement/dilapidations",
+      "Confirm registration of lease determination"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "probate-disposition",
+    "title": "Probate Disposition",
+    "roles": "Personal representatives/beneficiaries",
+    "module": "development",
+    "scope": "Test grant, assent/sale authority, title restrictions and estate tax position",
+    "priority_documents": [
+      "grant",
+      "AS1/TR1",
+      "death certificate",
+      "register"
+    ],
+    "mandatory_variation_tasks": [
+      "Identify all personal representatives and authority",
+      "Check interests/trusts and encumbrances",
+      "Register proper assent or transfer"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "property-trust",
+    "title": "Property Trust",
+    "roles": "Trustees/beneficiaries",
+    "module": "development",
+    "scope": "Verify trust powers, overreaching, Form A restrictions, declarations and advice",
+    "priority_documents": [
+      "trust deed",
+      "appointment/removal evidence",
+      "TR1",
+      "title register"
+    ],
+    "mandatory_variation_tasks": [
+      "Ensure proper trustees/capital money compliance",
+      "Consider beneficial consent and capacity",
+      "Check lender and insolvency issues"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "shared-ownership",
+    "title": "Shared Ownership",
+    "roles": "Buyer/owner/lender",
+    "module": "leasehold",
+    "scope": "Understand premium, rent, resale nomination, staircasing, restrictions and statutory changes",
+    "priority_documents": [
+      "shared ownership lease",
+      "nomination clauses",
+      "consent",
+      "mortgage offer"
+    ],
+    "mandatory_variation_tasks": [
+      "Determine provider consent and affordability",
+      "Check percentage, staircasing and tax elections",
+      "Review lender terms and lease wording"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "help-to-buy-redemption",
+    "title": "Help To Buy Redemption",
+    "roles": "Equity loan borrower",
+    "module": "development",
+    "scope": "Determine applicable legacy scheme, repayment/consent and lender charge release",
+    "priority_documents": [
+      "scheme loan agreement",
+      "redemption authority",
+      "valuation",
+      "release"
+    ],
+    "mandatory_variation_tasks": [
+      "Verify scheme remains applicable to existing loan",
+      "Obtain lender/scheme administrator consent",
+      "Calculate apportionment using scheme terms"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "development-site",
+    "title": "Development Site",
+    "roles": "Developer/investor/lender",
+    "module": "development",
+    "scope": "Planning/section 106/CIL, utilities, access, overage, clawback and lender security",
+    "priority_documents": [
+      "planning record",
+      "roads/sewers agreements",
+      "title plans",
+      "environmental searches"
+    ],
+    "mandatory_variation_tasks": [
+      "Investigate utility and highway agreements",
+      "Check permitted uses, planning conditions and building safety",
+      "Review ransom strips and easements"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "agriculture-sale-purchase",
+    "title": "Agricultural Land Sale or Purchase",
+    "roles": "Buyer/seller and lender where instructed",
+    "module": "development",
+    "scope": "Farm, estate and rural land ownership, occupation, farming rights, restrictions and transactional tax",
+    "priority_documents": [
+      "registered/unregistered title and plans",
+      "tenancy/licence and occupation schedule",
+      "rights and water/drainage evidence",
+      "environmental scheme agreements",
+      "planning and tax evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Establish all land parcels, occupation, tenancies and vacant possession",
+      "Check access, sporting/mineral rights, drainage, commons, environmental and subsidy obligations",
+      "Review overage, development restrictions, VAT and SDLT/LTT with specialist advice"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "agricultural-tenancy",
+    "title": "Agricultural Tenancy",
+    "roles": "Agricultural landlord/tenant",
+    "module": "development",
+    "scope": "Classify Agricultural Holdings Act or Farm Business Tenancy and check specialist notice, succession and compensation rules",
+    "priority_documents": [
+      "tenancy and variations",
+      "occupation and holding plan",
+      "rent and notices",
+      "improvement schedules"
+    ],
+    "mandatory_variation_tasks": [
+      "Determine statutory regime by facts and operative law, not date alone",
+      "Verify rent review, succession, termination, compensation and service route",
+      "Check lender consent, rights, tax and registration requirements"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "commonhold",
+    "title": "Commonhold Formation or Unit Transfer",
+    "roles": "Developer/unit buyer or seller/association/lender",
+    "module": "leasehold",
+    "scope": "Commonhold formation, conversion or unit transaction under current legislation and registration requirements",
+    "priority_documents": [
+      "freehold and unit registers",
+      "commonhold community statement and plan",
+      "association articles and company records",
+      "consents and mortgage instructions"
+    ],
+    "mandatory_variation_tasks": [
+      "Distinguish formation, conversion, sale, charge and termination",
+      "Verify eligibility and all required consents, association obligations and unit restrictions",
+      "Check registration route, lender acceptance, assessments and dispute records"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "equity-release",
+    "title": "Equity Release and Later-Life Finance",
+    "roles": "Homeowner and lender where instructed",
+    "module": "lenders",
+    "scope": "Lifetime mortgage or home reversion, capacity, regulated advice boundaries and security",
+    "priority_documents": [
+      "product illustration and offer",
+      "lender solicitor instructions",
+      "title and redemption",
+      "independent legal advice and occupier evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Distinguish lifetime mortgage, home reversion, ordinary capital-raising remortgage and retirement interest-only product",
+      "Check capacity, undue influence, occupiers, existing security and exact lender legal-advice requirements",
+      "Document product risks and client decision without providing regulated financial advice"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "residential-lease-grant",
+    "title": "Grant of New Residential Lease",
+    "roles": "Landlord/tenant and lender as instructed",
+    "module": "leasehold",
+    "scope": "New long residential lease or underlease, current restrictions and title/registration",
+    "priority_documents": [
+      "heads of terms and approved precedent",
+      "superior title and consent",
+      "plan and proposed demise",
+      "rent/premium terms",
+      "lender and statutory evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Classify long lease versus residential letting and check applicable restrictions",
+      "Verify title powers, prescribed clauses, rent, plan, mutual rights and management",
+      "Check stamp tax, execution, notices and registration route"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "right-to-buy-purchase",
+    "title": "Right to Buy Purchase",
+    "roles": "Tenant purchaser/council or housing provider/lender",
+    "module": "development",
+    "scope": "England statutory acquisition or legacy Welsh restrictions and resale, discount and title checks",
+    "priority_documents": [
+      "eligibility decision and application",
+      "landlord offer and valuation",
+      "draft transfer/lease and discount covenants",
+      "funding and title pack"
+    ],
+    "mandatory_variation_tasks": [
+      "Confirm property jurisdiction, scheme, eligibility and operative rules",
+      "Review offer, discount repayment and resale restrictions, service charges and title rights",
+      "Confirm lender acceptance, funding, conveyance and registration"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "right-to-manage",
+    "title": "Right to Manage",
+    "roles": "RTM company/leaseholders or landlord",
+    "module": "leasehold",
+    "scope": "Statutory management acquisition, eligibility, company, notice process and operational handover",
+    "priority_documents": [
+      "building and lease schedule",
+      "floor areas and qualifying tenants",
+      "RTM company articles and membership",
+      "notices/service records",
+      "management handover evidence"
+    ],
+    "mandatory_variation_tasks": [
+      "Check current eligibility, exclusions, participation and company compliance",
+      "Verify prescribed notice content, recipients, service and statutory timetable",
+      "Track counter-notice, dispute/tribunal and transfer of funds, contracts and management functions"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "rights-over-land",
+    "title": "Rights Over Land",
+    "roles": "Dominant or servient owner/lender",
+    "module": "title",
+    "scope": "Grant, reservation, variation, release or evidence of easement and other proprietary land rights",
+    "priority_documents": [
+      "all affected registers and filed deeds",
+      "plan and rights schedule",
+      "witness/use evidence if relevant",
+      "mortgage consents",
+      "proposed instrument"
+    ],
+    "mandatory_variation_tasks": [
+      "Classify easement, covenant, profit, licence or public right and identify benefited/burdened land",
+      "Check legal creation, extent, use and maintenance, priority and consent",
+      "Select applicable HMLR protection and registration procedure for each title"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "new-build-sale",
+    "title": "New Build Sale (Developer)",
+    "roles": "Developer/seller and funder",
+    "module": "development",
+    "scope": "Plot sale pack, estate scheme, disclosures and plot-by-plot release and completion",
+    "priority_documents": [
+      "master title and plot plan",
+      "planning and infrastructure agreements",
+      "warranty and completion certification",
+      "approved transfer/lease",
+      "developer lender release arrangements"
+    ],
+    "mandatory_variation_tasks": [
+      "Check estate plot rights, reservations, adoption, utilities, management scheme and planning conditions",
+      "Verify incentives, warranty, deposit and completion-notice arrangements",
+      "Obtain actual funding release for each plot and track registration/requisitions"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  },
+  {
+    "id": "registered-disposition-registration",
+    "title": "Registered Disposition Registration",
+    "roles": "Applicant/transferor/transferee or lender",
+    "module": "title",
+    "scope": "Standalone post-completion registration and requisition management",
+    "priority_documents": [
+      "executed instruments and official register",
+      "priority search and expiry",
+      "identity and tax evidence",
+      "consents/discharges and HMLR requisitions"
+    ],
+    "mandatory_variation_tasks": [
+      "Identify actual disposition and correct application type/form and title sequence",
+      "Check execution, registration restrictions, priority and fees before lodging",
+      "Track acknowledgement, requisitions and final completed register separately"
+    ],
+    "conditional_variation_tasks": [
+      "Apply applicable lender, tax, local authority and company rules only if triggered by actual facts",
+      "Apply the corresponding section of knowledge/practice/PROPERTY_CATEGORIES.md with current official sources and actual evidence"
+    ],
+    "risk_escalation": "Any title/security defect, inability to comply with contract or missing evidence triggers lawyer review",
+    "stage_overrides": {},
+    "human_approval_required": true
+  }
+]

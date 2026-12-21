@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic simple role handoff",
+  "description": "Self-reported checks; no evidence of execution or review.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "role",
+    "checks",
+    "finding_keys"
+  ],
+  "properties": {
+    "role": {
+      "enum": [
+        "intake",
+        "evidence",
+        "research",
+        "route",
+        "service",
+        "deadlines",
+        "drafting",
+        "coordinator",
+        "qa"
+      ]
+    },
+    "checks": {
+      "type": "object"
+    },
+    "finding_keys": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "intake"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "instructions"
+            ],
+            "properties": {
+              "scope": {
+                "$ref": "#/$defs/check"
+              },
+              "instructions": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "evidence"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "coverage",
+              "conflicts",
+              "injection"
+            ],
+            "properties": {
+              "coverage": {
+                "$ref": "#/$defs/check"
+              },
+              "conflicts": {
+                "$ref": "#/$defs/check"
+              },
+              "injection": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "research"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "authority",
+              "currency"
+            ],
+            "properties": {
+              "authority": {
+                "$ref": "#/$defs/check"
+              },
+              "currency": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "route"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "jurisdiction",
+              "route"
+            ],
+            "properties": {
+              "jurisdiction": {
+                "$ref": "#/$defs/check"
+              },
+              "route": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "service"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "recipient",
+              "method",
+              "proof"
+            ],
+            "properties": {
+              "recipient": {
+                "$ref": "#/$defs/check"
+              },
+              "method": {
+                "$ref": "#/$defs/check"
+              },
+              "proof": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "deadlines"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "events",
+              "orders",
+              "calendar"
+            ],
+            "properties": {
+              "events": {
+                "$ref": "#/$defs/check"
+              },
+              "orders": {
+                "$ref": "#/$defs/check"
+              },
+              "calendar": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "drafting"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "evidence",
+              "approval"
+            ],
+            "properties": {
+              "evidence": {
+                "$ref": "#/$defs/check"
+              },
+              "approval": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "coordinator"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "coverage",
+              "blockers"
+            ],
+            "properties": {
+              "coverage": {
+                "$ref": "#/$defs/check"
+              },
+              "blockers": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "role": {
+            "const": "qa"
+          }
+        },
+        "required": [
+          "role"
+        ]
+      },
+      "then": {
+        "properties": {
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "original_evidence",
+              "adverse_interpretations",
+              "human_gate"
+            ],
+            "properties": {
+              "original_evidence": {
+                "$ref": "#/$defs/check"
+              },
+              "adverse_interpretations": {
+                "$ref": "#/$defs/check"
+              },
+              "human_gate": {
+                "$ref": "#/$defs/check"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "basis"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "unverified"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      }
+    }
+  }
+}

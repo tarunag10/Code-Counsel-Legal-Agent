@@ -1,0 +1,10 @@
+{
+  "matter_id": "FICTIONAL-NDA-01",
+  "documents": [{"id": "D1", "version": "draft-1", "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "page_count": 2, "coverage": "partial"}],
+  "issues": [
+    {"id": "I1", "document_id": "D1", "page": 1, "quote": "including information already in the public domain", "status": "open"},
+    {"id": "I2", "document_id": "D1", "page": 2, "quote": "delete all copies immediately, including disaster-recovery backups", "status": "open"}
+  ],
+  "changes": [{"id": "C1", "issue_id": "I1", "draft_version": "proposed-draft-2", "locator": "clause 2"}, {"id": "C2", "issue_id": "I2", "draft_version": "proposed-draft-2", "locator": "clause 5"}],
+  "decisions": [{"id": "A1", "issue_id": "I1", "owner": "fictional recipient", "status": "pending"}, {"id": "A2", "issue_id": "I2", "owner": "fictional recipient", "status": "pending"}]
+}

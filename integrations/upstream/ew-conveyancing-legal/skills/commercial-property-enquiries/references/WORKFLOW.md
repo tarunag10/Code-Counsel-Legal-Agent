@@ -1,0 +1,55 @@
+# CPSE matter procedure and evidence guide
+
+This is original practice guidance, not the publisher questionnaire. Topics below are investigation prompts, NOT a reproduction or numbering map. Always map the actual authorised form's question IDs and version before drafting/review. Legal requirements must be independently verified for the relevant date/jurisdiction; publisher guidance is nonbinding. GN/CPSE 3.3 conditions permit use free subject to conditions, require retention of original full text when incorporated (with applicable attribution and logo), and prohibit inserting additional enquiries into the form; consult the actual conditions for any intended use. Use separate replies and supplemental enquiries. Do not redistribute the publisher forms in the plugin or GitHub.
+
+Before using this guide on an actual transaction, load the canonical and relevant instructions named in the CPSE skill. If those are inaccessible, stop substantive work; only a blank neutral worksheet may be provided.
+
+## Applicability and pack intake
+
+| Evidence | Route |
+|---|---|
+| Vacant commercial freehold purchase | CPSE.1 (or agreed suitable CPSE.7) |
+| Freehold/leasehold investment sold with occupational commercial tenants | CPSE.1 plus .2; consider .4 if the estate acquired is leasehold |
+| New commercial letting/underletting | CPSE.1 plus .3, actual lease and contracting-out workflow if relevant |
+| Assignment of buyer's acquired commercial lease | CPSE.1 plus .4; check subtenancies and consents separately |
+| Rack-rent commercial lease surrender | CPSE.5, actual surrender terms; consider other relevant enquiries; distinct statutory surrender process if applicable |
+| Residential tenancies in acquired property | CPSE.1 plus .6; mixed with commercial tenants add .2, record agreed overlap |
+| Unknown occupation, lender requested .3 without grant | conditional route, investigate, track clarification; no automatic waiver |
+
+Use CPSE.7 only where agreed and sufficient for risk and lender; do not routinely request both base forms. Select RQ, STER, SCR separately. A lender may specify a different form set; record precise instruction and acceptance. In a residential-only matter CPSEs are not automatic merely because property is tenanted; consider residential protocol, lender and parties' requirements.
+
+Intake evidence: register/plan, filed deeds, contract/special conditions, actual seller replies and annexes, searches, sale memorandum/HOTs, property/unit/occupancy matrix, leases/tenancy agreements and amendments, rent roll and financial records, certificates, notices and consents, management info, VAT/option documents, lender instructions, client instructions. Record provenance, version, document date and scope. Review same-title versus related-title differences instead of treating them as a conflict. For each unit record acquired/charged estate, actual occupier, tenant type, dates, rent/deposit, evidence and missing documents.
+
+## Evidence-based field preparation and review
+
+| Theme | Examples of evidence or checks (not question text) |
+|---|---|
+| Common particulars | Party names/capacity and solicitor names from sale memorandum, instructions and contract; exact address/title/demise from register/plan and contract; transaction type and date from documents; development if relevant |
+| CPSE.1 general property | Boundaries, access/services, easements, covenants, occupiers/overriding rights, works/planning/building control, environmental/asbestos/safety, insurance, disputes/notices, rates, VAT/option and capital allowances. Compare answers with filed deeds, searches, plans, certificates and disclosure correspondence. Physical condition may require survey, not a legal conclusion. |
+| CPSE.2 commercial tenants | Tenancy schedule for each unit; leases and side letters, payment/concessions/arrears, reviews, breaks, deposits/guarantors, repair/alterations, landlord obligations, insurance/service charge accounts, insolvency, 1954 Act status, notices/possession and disputes. Reconcile rent roll against leases, bank/agent evidence and contract apportionment. |
+| CPSE.3 new grant | Proposed demise and plan, rights/access/common parts, management and service charge budgets/accounts/caps, insurance obligations, works/repair/reinstatement, restrictions/consents, services, landlord obligations, proposed lease terms and 1954 Act notice/declaration chronology where applicable. Match actual draft/HOTs and superior-title consents. |
+| CPSE.4 assignment | Existing lease/variations, licence/consent and conditions, AGA/guarantees/deposit, notices, breach/arrears, title and remaining term, outstanding rent review, assignment liabilities and registration. |
+| CPSE.5 surrender | Existing lease, surrender terms and consent/authority, actual occupation and underleases, termination timing, dilapidations/repair, liabilities/releases, arrears/deposits, VAT and registration. No assumption surrender occurs merely because tenant stopped occupying. |
+| CPSE.6 residential tenants | Unit-by-unit occupation and tenancy regime, original/current agreements and variations, rent/arrears, deposits and prescribed information, notices/service evidence, licensing/HMO/selective licensing, EPC, gas, electrical, alarms/safety, repairs, disputes, rent restrictions/possession and transfer of landlord obligations. In England check operative Renters' Rights Act 2025 commencement/transitional regime (major reforms from 1 May 2026), including phased provisions, information requirements and applicable exceptions. In Wales verify Renting Homes (Wales) Act regime and contract type, occupation-contract documentation and applicable licensing/safety duties; do not apply England-specific right-to-rent or assured tenancy rules automatically. For both, verify legal source at point of use. |
+| CPSE.7 | Assess omissions relative to general full scope and lender instruction; add tailored separate enquiries where necessary. |
+
+For each actual question/subquestion record question reference + page, scope/unit, response, reply type (documented fact / attributed instruction / opinion / incomplete / inconsistent / not applicable with reason), evidence locator, risk and issue ID, separate enquiry, attachments, owner and deadline, client confirmation and reviewer. A blank field remains outstanding. A vague or evasive reply is not sufficient merely because text exists; do not interpret 'not known' as 'none'. Evidence and independent corroboration are distinct. No universal expiry period: check date, material changes, contract and specific lender instructions. Consider updated replies at exchange/completion without inventing a contractual entitlement.
+
+## DOCX method
+
+Use only authorised originals, not website reconstruction. Preserve untouched source/hash and case-private copies. Inspect all paragraphs/tables/content controls and visible pages; identify the exact editable reply locations and original question headings manually from that version. Insert replies using native fields or a controlled answer-only edit; preserve labels/questions and all structural material. Use the optional standalone `cpse_fill` helper only on DOCX documents with unambiguous empty ordinary paragraphs in the main document body or tables. It does not handle macros, rich content controls, protected forms, fields, tracked changes, signatures, headers/footers or inserting text into a question paragraph. If target is not supported, use careful human-supervised Word editing or an external schedule; do not bypass safeguards. The helper enumerates main-body paragraph text and stable index from that exact file, requires original SHA-256 and explicit evidenced answers, only writes new text into empty ordinary paragraphs and verifies original non-empty paragraph text and unrelated package parts remain unchanged. A locator index is NOT an enquiry number. Map it to the actual question in the change log. A human must identify and confirm each intended blank reply area; not all blank paragraphs are reply fields. Render/inspect every page and confirm source wording and all required responses; if rendering or review not available disclose. Do not auto-populate from speculative information.
+
+Local commands (approved matter workspace only; never write case outputs to repository):
+
+```
+python -m conveyancing_skill.cpse_fill inspect /private/original.docx
+python -m conveyancing_skill.cpse_fill fill /private/original.docx /private/answers.json /private/draft.docx
+```
+
+Answer JSON: `{"source_sha256":"<hash from inspect>","edits":[{"paragraph_index":12,"question_ref":"<actual source form question or particulars label>","answer":"<evidenced reply>","evidence":"D-01 p.2 / client confirmation date","confirmed_reply_target":true}]}`. Index is zero-based. The helper never writes to the original, never issues the form, and does not certify law, factual truth, licence compliance, font/layout, completeness or whether a blank belongs to an answer field. Review `inspect` output locally because it may contain private content. The helper bounds input package and decompressed member sizes and works from the same byte snapshot it hashes. It publishes only a complete, validated new draft, outside Git, in an existing user-owned private directory on a POSIX filesystem that supports atomic hard links. Use the firm’s approved private matter directory, not a working tree or shared folder. The safe publication route is not implemented on Windows: use supervised Word editing there. If required canonical instructions are unavailable, provide only a blank worksheet; if no Python or file access, explain the fallback. No automatic submission to opposing solicitors or lender.
+
+## Buyer and lender workflow
+
+1. Compare replies with every original source and supplement; identify gaps by actual CPSE edition and question number, not invented numbering. Form an evidence-linked issue register and targeted neutral follow-ups; do not duplicate adequate answers. Distinguish answer/attachment requested, received, reviewed, accepted by solicitor and written lender clearance/waiver. Request missing document copies. If material risk exists, review and report to supervising solicitor and lender in accordance with actual instructions, including uncertainty and conditions for release.
+2. Draft separate correspondence, for example: Dear Sirs, We refer to the replies to CPSE.[number] dated [date]. In relation to enquiry [actual reference], please confirm [specific issue] and provide [document]. Avoid the illustrative bracketed placeholders in final correspondence; fill only evidenced details. No invented attachments or statements that condition has been met.
+3. At exchange/completion check material changes, updated replies, required evidence/consents, lender approvals and contractual status. An already-exchanged auction remains governed by its contract; escalate conflict between funding and completion deadlines without assuming withdrawal rights. Preserve the earlier issued replies and date amendments. No external dispatch, signature, lender certification, exchange or completion on automated output.

@@ -1,0 +1,90 @@
+{
+  "stages": [
+    "intake",
+    "route-assessment",
+    "pre-action",
+    "issue",
+    "service",
+    "statements-of-case",
+    "case-management",
+    "disclosure-and-evidence",
+    "applications",
+    "hearing",
+    "judgment",
+    "enforcement",
+    "appeal",
+    "closure"
+  ],
+  "profiles": {
+    "part8": {
+      "references": [
+        "practice/PART8.md",
+        "practice/SERVICE.md",
+        "practice/DEADLINES.md"
+      ],
+      "specialist_checks": [
+        "route and court",
+        "evidence and directions",
+        "service and response",
+        "orders and human review"
+      ]
+    },
+    "company-restoration": {
+      "references": [
+        "practice/COMPANIES.md",
+        "practice/ROUTES.md",
+        "practice/SERVICE.md"
+      ],
+      "specialist_checks": [
+        "applicant and route",
+        "appropriate authorities and recipients",
+        "company status and evidence",
+        "court and human review"
+      ]
+    },
+    "company-charge": {
+      "references": [
+        "practice/COMPANIES.md",
+        "practice/ROUTES.md",
+        "practice/DEADLINES.md"
+      ],
+      "specialist_checks": [
+        "charge and filing evidence",
+        "route and statutory alternatives",
+        "affected parties and orders",
+        "court and human review"
+      ]
+    }
+  },
+  "task_requirements": {
+    "intake": [
+      "intake"
+    ],
+    "route": [
+      "intake",
+      "route-assessment"
+    ],
+    "service": [
+      "intake",
+      "route-assessment",
+      "service"
+    ],
+    "full": [
+      "intake",
+      "route-assessment",
+      "pre-action",
+      "issue",
+      "service",
+      "statements-of-case",
+      "case-management",
+      "disclosure-and-evidence",
+      "applications",
+      "hearing",
+      "judgment",
+      "enforcement",
+      "appeal",
+      "closure"
+    ]
+  },
+  "allowed_exclusions": {}
+}

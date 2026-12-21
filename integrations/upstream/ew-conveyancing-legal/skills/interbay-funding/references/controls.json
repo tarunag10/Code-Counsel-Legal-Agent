@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "lender": "InterBay Funding Ltd",
+  "source": {
+    "id": "IB-PRACTITIONER-01",
+    "title": "InterBay practitioner funding review",
+    "status": "case_verification_required",
+    "private_source_bundled": false,
+    "locators": "Use actual matter document and page/paragraph; private correspondence is not included."
+  },
+  "statuses": [
+    "outstanding",
+    "evidence_received_unverified",
+    "verified_evidence",
+    "exception_pending",
+    "written_acceptance",
+    "not_applicable_with_reason"
+  ],
+  "controls": [
+    {
+      "id": "IB01",
+      "source_locator": "Confirm actual case instruction for IB01",
+      "applicability": "all",
+      "requirement": "Colour title and lease plans",
+      "evidence": "Verify applicability in current case instructions. All relevant plans in colour, legible, matched to title/lease",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB02",
+      "source_locator": "Confirm actual case instruction for IB02",
+      "applicability": "tenanted",
+      "requirement": "Certified tenancy evidence",
+      "evidence": "Verify applicability in current case instructions. Current initial letter, certified copies as requested; underwriting copies alone insufficient",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB03",
+      "source_locator": "Confirm actual case instruction for IB03",
+      "applicability": "all",
+      "requirement": "Search dispatch and responsibility",
+      "evidence": "Verify applicability in current case instructions. Written specific request before sending bankruptcy/priority searches; own evidence and reporting retained",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB04",
+      "source_locator": "Confirm actual case instruction for IB04",
+      "applicability": "where_letter_required",
+      "requirement": "Advice confirmation sequence",
+      "evidence": "Verify applicability in current case instructions. Legal charge receipt verified before return of Signatory Identification and Advice Confirmation Letter",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB05",
+      "source_locator": "Confirm actual case instruction for IB05",
+      "applicability": "identification_required",
+      "requirement": "ID quality",
+      "evidence": "Verify applicability in current case instructions. Complete legible current identity evidence, proper certification where requested",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB06",
+      "source_locator": "Confirm actual case instruction for IB06",
+      "applicability": "limited_company_loan",
+      "requirement": "Company certificate and minutes",
+      "evidence": "Verify applicability in current case instructions. Complete dated director certificate and board minutes, actual authority",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB07",
+      "source_locator": "Confirm actual case instruction for IB07",
+      "applicability": "all",
+      "requirement": "Original security receipt",
+      "evidence": "Verify applicability in current case instructions. Original signed charge and ancillary/security docs actually held by lender solicitor by completion, or case-specific written acceptance",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB08",
+      "source_locator": "Confirm actual case instruction for IB08",
+      "applicability": "tenanted",
+      "requirement": "Tenancy classification and evidence exception",
+      "evidence": "Verify applicability in current case instructions. Actual regime/unit evidence; written acceptance of current confirmation/copy requirement; no false AST confirmation",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB09",
+      "source_locator": "Confirm actual case instruction for IB09",
+      "applicability": "purchase",
+      "requirement": "Routine search dispatch",
+      "evidence": "Verify applicability in current case instructions. Do not send unrequested routine searches/docs; record own diligence and adverse reporting",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB10",
+      "source_locator": "Confirm actual case instruction for IB10",
+      "applicability": "purchase",
+      "requirement": "Contract escrow and price breakdown",
+      "evidence": "Verify applicability in current case instructions. Actual signed-in-escrow buyer contract with price/deposit/chattels explicit nil/balance or written case-specific directions after exchange",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB11",
+      "source_locator": "Confirm actual case instruction for IB11",
+      "applicability": "purchase_multiple_transferees",
+      "requirement": "Declaration of trust",
+      "evidence": "Verify applicability in current case instructions. Applicable transfer panel 10 completed based on actual instructions",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB12",
+      "source_locator": "Confirm actual case instruction for IB12",
+      "applicability": "all",
+      "requirement": "CoT and conditional funding sequence; exchange only where applicable",
+      "evidence": "Confirm the appointed solicitor’s certificate and actual sequence for purchase or refinance. Track condition clearance, certificate handling and conditional authorisation separately. Do not infer authority to exchange on a purchase or assume exchange applies to a refinance.",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB13",
+      "source_locator": "Confirm actual case instruction for IB13",
+      "applicability": "all",
+      "requirement": "Two clear working days",
+      "evidence": "Verify applicability in current case instructions. Actual all-condition satisfaction, confirmed calendar/cut-off, two full working days excluding endpoints",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB14",
+      "source_locator": "Confirm actual case instruction for IB14",
+      "applicability": "all",
+      "requirement": "No guaranteed funds time",
+      "evidence": "Verify applicability in current case instructions. Actual cleared funds timestamp; no invented arrival time",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB15",
+      "source_locator": "Confirm actual case instruction for IB15",
+      "applicability": "early_or_delayed_drawdown",
+      "requirement": "Interest exposure",
+      "evidence": "Verify applicability in current case instructions. Actual drawdown date, facility rate and convention, borrower warning",
+      "default_status": "outstanding"
+    },
+    {
+      "id": "IB16",
+      "source_locator": "Confirm actual case instruction for IB16",
+      "applicability": "return_required",
+      "requirement": "Return funds fraud controls",
+      "evidence": "Verify applicability in current case instructions. Current authenticated case instructions, independently verified telephone callback, firm approval and receipt; no reusable bank coordinates",
+      "default_status": "outstanding"
+    }
+  ],
+  "notice": {
+    "clear_working_days": 2,
+    "start": "actual satisfaction of all lender and lender-solicitor conditions",
+    "exclude_endpoints": true,
+    "cutoff": "confirm case-specific",
+    "funding_time_guaranteed": false
+  },
+  "readiness": "No automatic authority; actual case instructions and qualified human approval required."
+}

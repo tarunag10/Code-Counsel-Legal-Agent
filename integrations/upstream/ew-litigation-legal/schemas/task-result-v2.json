@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Version 2 task check result",
+  "description": "Structural and task status only; no human decision is recorded.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "valid", "status", "errors", "blockers", "human_review_required", "decision"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "valid": {"type": "boolean"},
+    "status": {"enum": ["blocked", "provisional_human_review_required"]},
+    "errors": {"type": "array", "items": {"type": "string"}},
+    "blockers": {"type": "array", "items": {"type": "string"}},
+    "human_review_required": {"const": true},
+    "decision": {"type": "null"}
+  },
+  "allOf": [
+    {"if": {"properties": {"valid": {"const": false}}}, "then": {"properties": {"status": {"const": "blocked"}}}},
+    {"if": {"properties": {"status": {"const": "provisional_human_review_required"}}}, "then": {"properties": {"valid": {"const": true}, "errors": {"maxItems": 0}, "blockers": {"maxItems": 0}}}}
+  ]
+}

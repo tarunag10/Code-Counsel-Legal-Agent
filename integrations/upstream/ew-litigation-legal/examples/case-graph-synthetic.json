@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "matter": {
+    "matter_id": "SYN-001",
+    "jurisdiction": "england-and-wales",
+    "court": "fictional court",
+    "route": "part8",
+    "stage": "intake",
+    "as_of": "2026-12-12",
+    "documents": [
+      {
+        "id": "D01",
+        "version": "1",
+        "status": "available",
+        "text": "Fictional order: hearing listed for 15 January 2027 at 10:00.",
+        "matter_id": "SYN-001",
+        "superseded": false,
+        "text_sha256": "1a072cbf114230db8f6f7551453117777a6ddc4ee0cbabc83b507b90d1c0243e",
+        "locations_complete": true,
+        "locations": [
+          {
+            "locator": "paragraph 1",
+            "text": "Fictional order: hearing listed for 15 January 2027 at 10:00.",
+            "coverage": "complete"
+          }
+        ],
+        "source_format": "text",
+        "source_base64": "RmljdGlvbmFsIG9yZGVyOiBoZWFyaW5nIGxpc3RlZCBmb3IgMTUgSmFudWFyeSAyMDI3IGF0IDEwOjAwLg==",
+        "source_sha256": "1a072cbf114230db8f6f7551453117777a6ddc4ee0cbabc83b507b90d1c0243e"
+      }
+    ],
+    "authorities": [],
+    "findings": [
+      {
+        "key": "hearing.listed",
+        "kind": "fact",
+        "status": "evidenced",
+        "value": "The fictional order lists a hearing.",
+        "severity": "routine",
+        "urgency": "normal",
+        "evidence": [
+          {
+            "document_id": "D01",
+            "locator": "paragraph 1",
+            "quote": "hearing listed for 15 January",
+            "document_version": "1",
+            "start": 17,
+            "end": 46
+          }
+        ],
+        "authority_ids": []
+      }
+    ]
+  },
+  "parties": [
+    {
+      "id": "P1",
+      "role": "claimant"
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "kind": "hearing",
+      "date": "2027-01-15",
+      "status": "evidenced",
+      "evidence": [
+        {
+          "document_id": "D01",
+          "locator": "paragraph 1",
+          "quote": "hearing listed for 15 January 2027 at 10:00",
+          "document_version": "1",
+          "start": 17,
+          "end": 60
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "actions": [
+    {
+      "id": "A1",
+      "description": "Review the fictional order",
+      "owner": "supervisor",
+      "status": "human_reviewed",
+      "reviewer": "reviewer",
+      "basis": "synthetic example",
+      "finding_keys": [
+        "hearing.listed"
+      ]
+    }
+  ]
+}

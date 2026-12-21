@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "rule_id": "cpr.6.14",
+      "version_id": "cpr.6.14@undated",
+      "source_id": "CPR6",
+      "pinpoint": "6.14",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+      "summary": "A claim form served within the UK under Part 6 is deemed served on the second business day after the relevant rule 7.5(1) step.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "claim form",
+        "service within UK",
+        "service in accordance with Part 6"
+      ],
+      "exceptions": [
+        "Alternative service order may specify a different deemed date under rule 6.15(4)."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "cpr.7.5",
+      "version_id": "cpr.7.5@undated",
+      "source_id": "CPR7",
+      "pinpoint": "7.5",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part07",
+      "summary": "Prescribes the steps and time for serving a claim form, distinguishing service within and outside the jurisdiction.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "claim form",
+        "service route and destination established"
+      ],
+      "exceptions": [
+        "Other rules, practice directions and court extensions may apply."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "cpr.8.1.5",
+      "version_id": "cpr.8.1.5@undated",
+      "source_id": "CPR8",
+      "pinpoint": "8.1(5)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part08",
+      "summary": "Part 12 does not apply to a claim proceeding under Part 8.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "Part 8 procedure applies"
+      ],
+      "exceptions": [
+        "Specialist modifications and subsequent orders require separate examination."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "cpr.8.3",
+      "version_id": "cpr.8.3@undated",
+      "source_id": "CPR8",
+      "pinpoint": "8.3",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part08",
+      "summary": "Prescribes the acknowledgment of service and its timing for Part 8 claims.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "Part 8 procedure applies"
+      ],
+      "exceptions": [
+        "Specialist provisions, orders and permitted extensions must be considered."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "cpr.8.4",
+      "version_id": "cpr.8.4@undated",
+      "source_id": "CPR8",
+      "pinpoint": "8.4",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part08",
+      "summary": "Addresses consequences of failing to file an acknowledgment of service in Part 8 proceedings.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "Part 8 procedure applies"
+      ],
+      "exceptions": [
+        "Court permission and orders require consideration."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "cpr.8.5",
+      "version_id": "cpr.8.5@undated",
+      "source_id": "CPR8",
+      "pinpoint": "8.5",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part08",
+      "summary": "Prescribes filing and service of written evidence in Part 8 proceedings.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "Part 8 procedure applies"
+      ],
+      "exceptions": [
+        "Jurisdiction challenges, written extensions, court orders and specialist provisions require consideration."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "cpr.8.6",
+      "version_id": "cpr.8.6@undated",
+      "source_id": "CPR8",
+      "pinpoint": "8.6",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part08",
+      "summary": "Addresses reliance on written evidence at the hearing of a Part 8 claim.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "Part 8 procedure applies"
+      ],
+      "exceptions": [
+        "Court permission and orders require consideration."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "pd6a.4.1",
+      "version_id": "pd6a.4.1@undated",
+      "source_id": "PD6A",
+      "pinpoint": "4.1",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06/pd_part06a",
+      "summary": "Addresses the written indication and details required for service by electronic means.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "electronic service",
+        "UK service"
+      ],
+      "exceptions": [
+        "Check paragraphs 4.1\u20134.2 and applicable orders and exceptions."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "ca2006.1029",
+      "version_id": "ca2006.1029@undated",
+      "source_id": "CA-RESTORE",
+      "pinpoint": "s 1029",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/1029",
+      "summary": "Identifies persons who may apply to court for restoration to the register.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "company restoration",
+        "applicant entitlement"
+      ],
+      "exceptions": [
+        "Check the statutory categories, amendments, extent and specialist procedure."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "ca2006.1031",
+      "version_id": "ca2006.1031@undated",
+      "source_id": "CA-RESTORE",
+      "pinpoint": "s 1031",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/1031",
+      "summary": "Sets out circumstances in which the court may order restoration.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "court restoration application"
+      ],
+      "exceptions": [
+        "Check each statutory condition, time limit, extent and procedural provisions."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "ca2006.859a",
+      "version_id": "ca2006.859a@undated",
+      "source_id": "CA-CHARGE",
+      "pinpoint": "s 859A",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859A",
+      "summary": "Provides for delivery of particulars of charges created by a company.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "registrable charge",
+        "company and charge within statutory scope"
+      ],
+      "exceptions": [
+        "Check exceptions, 859B and other relevant provisions and transitional rules."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    },
+    {
+      "rule_id": "ca2006.859f",
+      "version_id": "ca2006.859f@undated",
+      "source_id": "CA-CHARGE",
+      "pinpoint": "s 859F",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/859F",
+      "summary": "Permits the court, on an application by the company or an interested person, to extend the delivery period on terms.",
+      "jurisdiction": "england-and-wales",
+      "court": "unknown",
+      "effective_from": null,
+      "effective_to": null,
+      "commencement": "unknown",
+      "transitional_provisions": "unknown",
+      "conditions": [
+        "eligible charge",
+        "application by company or interested person"
+      ],
+      "exceptions": [
+        "Statutory conditions in subsections (1) and (2) must be satisfied; relief is discretionary."
+      ],
+      "amendments": "unknown",
+      "publication_date": null,
+      "retrieved_on": "2026-12-14",
+      "source_verification": "text_consulted_not_version_verified",
+      "practitioner_approval": "unapproved",
+      "formal_verification": "not_verified"
+    }
+  ]
+}

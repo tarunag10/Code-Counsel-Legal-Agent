@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Litigation source metadata",
+  "type": "object",
+  "required": ["id", "title", "url", "status", "checked_on", "jurisdiction", "limitations", "authority_type", "pinpoint", "effective_from", "commencement", "transitional_notes", "reviewed_by", "point_of_use_status"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "format": "uri"},
+    "status": {"enum": ["reviewed_text", "partially_verified", "historical", "unverified"]},
+    "checked_on": {"type": "string", "format": "date"},
+    "jurisdiction": {"type": "string", "minLength": 1},
+    "limitations": {"type": "string", "minLength": 1},
+    "authority_type": {"enum": ["unverified", "statute", "rule", "practice_direction", "judgment", "guidance", "official_form"]},
+    "pinpoint": {"type": ["string", "null"]},
+    "effective_from": {"type": ["string", "null"], "format": "date"},
+    "commencement": {"type": ["string", "null"]},
+    "transitional_notes": {"type": ["string", "null"]},
+    "reviewed_by": {"type": ["string", "null"]},
+    "point_of_use_status": {"const": "unverified"}
+  }
+}

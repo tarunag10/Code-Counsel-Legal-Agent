@@ -1,0 +1,527 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/conveyancing-legal/legal-pack-review-0.5.4.schema.json",
+  "title": "Conveyancing legal pack evidence record (structural aid; Python validator is authoritative for cross-references)",
+  "type": "object",
+  "required": [
+    "review_type",
+    "supervisor_email_requested",
+    "validation_execution",
+    "documents",
+    "findings",
+    "report_sections",
+    "limitations"
+  ],
+  "properties": {
+    "review_type": {
+      "enum": [
+        "auction",
+        "purchase",
+        "other_pack"
+      ]
+    },
+    "supervisor_email_requested": {
+      "type": "boolean"
+    },
+    "validation_execution": {
+      "enum": [
+        "local_python",
+        "host_python"
+      ]
+    },
+    "possible_trigger_dates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "date"
+      }
+    },
+    "documents": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "reviewed",
+              "partial",
+              "unreadable",
+              "missing",
+              "duplicate",
+              "superseded",
+              "unassessed"
+            ]
+          },
+          "source_locator": {
+            "type": "string"
+          },
+          "total_pages": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "reviewed_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "visual_pages_required": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "visual_pages_reviewed": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "duplicate_of": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "duplicate_sha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "source_path": {
+            "type": "string"
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "document_id",
+          "locator",
+          "fact",
+          "risk",
+          "report_section",
+          "action",
+          "evidence_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "document_id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "fact": {
+            "type": "string"
+          },
+          "risk": {
+            "enum": [
+              "R0",
+              "R1",
+              "R2",
+              "R3",
+              "R4"
+            ]
+          },
+          "material": {
+            "type": "boolean"
+          },
+          "is_deadline_or_payment": {
+            "type": "boolean"
+          },
+          "report_section": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "enquiry_or_resolution": {
+            "type": "string"
+          },
+          "email_location": {
+            "type": "string"
+          },
+          "attachment_location": {
+            "type": "string"
+          },
+          "evidence_status": {
+            "enum": [
+              "documented",
+              "corroborated",
+              "unverified",
+              "disputed"
+            ]
+          },
+          "limitation": {
+            "type": "string"
+          },
+          "artifact_excerpt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "report_sections": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "contract_terms": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "enum": [
+              "evidenced",
+              "not_applicable",
+              "unverified"
+            ]
+          },
+          "value": {
+            "type": "string"
+          },
+          "document_id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "action": {
+            "type": "string"
+          },
+          "email_location": {
+            "type": "string"
+          },
+          "attachment_location": {
+            "type": "string"
+          },
+          "artifact_excerpt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "deadline_calculations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "trigger_date",
+          "business_days",
+          "calculated_date",
+          "counting_convention",
+          "excluded_bank_holidays",
+          "contract_locator"
+        ],
+        "properties": {
+          "trigger_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "business_days": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "calculated_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "counting_convention": {
+            "const": "exclusive_start"
+          },
+          "excluded_bank_holidays": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "verified_holiday_source": {
+            "type": "string"
+          },
+          "contract_locator": {
+            "type": "string"
+          },
+          "confirmed": {
+            "type": "boolean"
+          },
+          "trigger_confirmed": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "financial_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "amounts",
+          "expected_total",
+          "source_locator"
+        ],
+        "properties": {
+          "amounts": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "expected_total": {
+            "type": "string"
+          },
+          "source_locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "multi_unit_site": {
+      "type": "boolean"
+    },
+    "multi_unit_explanation": {
+      "type": "string"
+    },
+    "unit_register": {
+      "type": "object",
+      "properties": {
+        "expected_units": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "unit": {
+                "type": "string"
+              },
+              "epc": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "evidenced",
+                      "not_applicable",
+                      "missing",
+                      "unverified"
+                    ]
+                  },
+                  "document_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              },
+              "occupation": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "evidenced",
+                      "not_applicable",
+                      "missing",
+                      "unverified"
+                    ]
+                  },
+                  "document_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              },
+              "title_or_lease": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "evidenced",
+                      "not_applicable",
+                      "missing",
+                      "unverified"
+                    ]
+                  },
+                  "document_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              },
+              "planning": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "evidenced",
+                      "not_applicable",
+                      "missing",
+                      "unverified"
+                    ]
+                  },
+                  "document_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              },
+              "drainage": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "evidenced",
+                      "not_applicable",
+                      "missing",
+                      "unverified"
+                    ]
+                  },
+                  "document_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "time_sensitive_documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string"
+          },
+          "document_id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "expires_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "resolution": {
+            "enum": [
+              "unresolved",
+              "verified_resolved"
+            ]
+          },
+          "resolution_evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "report_artifacts": {
+      "type": "object",
+      "properties": {
+        "email_text": {
+          "type": "string"
+        },
+        "schedule_title": {
+          "type": "string"
+        },
+        "schedule_text": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review_type": {
+            "const": "auction"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "contract_terms",
+          "deadline_calculations",
+          "possible_trigger_dates"
+        ]
+      }
+    }
+  ]
+}

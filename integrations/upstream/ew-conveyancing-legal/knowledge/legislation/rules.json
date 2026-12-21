@@ -99,7 +99,7 @@
     "jurisdiction": "England and Wales",
     "effective_date": null,
     "applicability": "applicable_guidance",
-    "transitional_or_scope_note": "For equitable charge endorsed receipt may be sufficient in circumstances; cannot generalise",
+    "transitional_or_scope_note": "See PG31 2.7 for building-society DS1/DS3 methods, including board-authorised receipt methods accepted as evidence of satisfaction; electronic discharges follow their own route. Equitable charge endorsed receipt may be sufficient in particular circumstances.",
     "last_verified_date": "2026-10-27",
     "verification_status": "checked_at_reference_date",
     "legal_reviewer_approved": false
@@ -114,7 +114,7 @@
     "jurisdiction": "England and Wales",
     "effective_date": null,
     "applicability": "applicable_guidance",
-    "transitional_or_scope_note": "Individuals, companies, attorneys and overseas entities differ",
+    "transitional_or_scope_note": "Individuals, companies, attorneys and overseas entities differ. For building societies see r-building-society-deeds; execution date governs the new routes, not application date.",
     "last_verified_date": "2026-10-27",
     "verification_status": "checked_at_reference_date",
     "legal_reviewer_approved": false
@@ -642,6 +642,21 @@
     "transitional_or_scope_note": "Practice change, not statute; historic signing or transition uncertainty requires practitioner review. Not a deed execution or universal ID-form signing route.",
     "last_verified_date": "2026-12-15",
     "verification_status": "official_source_checked; solicitor_review_pending",
+    "legal_reviewer_approved": false
+  },
+  {
+    "id": "r-building-society-deeds",
+    "proposition": "From 1 January 2027 a building society deed may be executed without a seal by two authorised signatories (directors or secretary) or one director witnessed and attested; execution and delivery are both required.",
+    "source_id": "building-societies-order-2026",
+    "authority_url": "https://www.legislation.gov.uk/uksi/2026/1115/article/2/made",
+    "reference": "Article 2(5), inserting Schedule 2 paragraphs 19B–19D; PG8 5.3 and PG31 2.7",
+    "authority_type": "legislation",
+    "jurisdiction": "England and Wales",
+    "effective_date": "2027-01-01",
+    "applicability": "future_legislation",
+    "transitional_or_scope_note": "Applies to execution on or after commencement, not merely applications lodged then. Other existing routes remain subject to their own requirements; DS1/DS3 receipt methods are evidence of satisfaction. A deed must be delivered; presumption displaced by contrary intention. Unknown dates and authority require human review.",
+    "last_verified_date": "2026-12-21",
+    "verification_status": "checked_at_reference_date",
     "legal_reviewer_approved": false
   }
 ]

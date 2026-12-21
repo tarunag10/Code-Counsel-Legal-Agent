@@ -1,6 +1,6 @@
 # EW Conveyancing Legal
 
-The 9 November 2026 review and limitations are recorded in `docs/REVIEW_2026-11-09.md`. The package includes 100 form entries, 83 source records, 66 rule records, 39 workflow profiles (including additive building safety supplements) and 15 stages. Counts describe inventory, not live legal verification. Source-check dates have not been refreshed wholesale.
+The 9 November 2026 review and limitations are recorded in `docs/REVIEW_2026-11-09.md`. The package includes 100 form entries, 84 source records, 67 rule records, 39 workflow profiles (including additive building safety supplements) and 15 stages. Counts describe inventory, not live legal verification. Source-check dates have not been refreshed wholesale.
 
 Use `PYTHONPATH=src python -m unittest discover -s tests -v` from the source root. Python wheels also include the reference bundle. GitHub has verification and scheduled source-watch workflows; the installed plugin does not itself run those workflows. Host adapters are provided for convenience; their presence does not prove host integration testing. See `docs/PRACTITIONER_HANDOFF.md` for matter records, source review and host acceptance.
 
@@ -22,7 +22,7 @@ See the [capability and validation matrix](docs/CAPABILITIES.md) for implementat
 - 15 stages for intake, CDD/AML, title, searches, enquiries, finance, reporting, exchange, completion, tax, registration and closing. Each workflow output includes stage-specific deliverables and fillable evidence, findings, actions, client/lender decisions and human-review records. **39 transaction profiles**, including commercial, auction, unregistered, bridging, corporate, transfers, shared ownership and development.
 - Specialist practice modules and a registered/unregistered title risk-review protocol. An explicit risk scheme R0–R4 and evidence trace requirements.
 - **100 indexed forms**, their official provider page or directory, verification status, general execution/filing considerations and specific first-priority panel guides. Most binary versions and numerous individual form paragraphs remain **unverified**; the current TR1 Word and PDF attachments were inspected on 28 November. No form facsimiles are included.
-- **83 authoritative source records** and **66 indexed legal rules** with a general 27 October 2026 research baseline and separately dated source checks. The source directory is **not** an assurance that all legislation is current at the later point of use.
+- **84 authoritative source records** and **67 indexed legal rules** with a general 27 October 2026 research baseline and separately dated source checks. The source directory is **not** an assurance that all legislation is current at the later point of use.
 - UK Finance Handbook checks, lender condition extractor workflow, conveyancing pre-completion/auction workflow and case-specific lender-reporting flags. Bank confirmations, actual Handbook Part 2 requirements and certificate sign-off cannot be automatically inferred.
 - Python standard-library completion statement, deadline and restricted tax calculation functions; optional PDF/DOCX extraction and evidence-controlled DOCX changes with exact logs.
 - GitHub Actions unit tests and a scheduled read-only source watch. A detected source change is a review item, not an automatic legal update.

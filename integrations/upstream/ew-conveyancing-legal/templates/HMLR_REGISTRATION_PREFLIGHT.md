@@ -21,3 +21,5 @@ Matter / title(s) / reviewer / actual review date:
 - [ ] Final official copies independently checked for registration of proprietor, estate, charge and priority
 
 **Status:** checklist only; approval pending unless an actual lawyer signs off and source evidence is recorded. Not an AP1/FR1 form.
+
+- [ ] Building society: actual execution date and capacity; applicable route and evidence, attestation where required, execution and delivery, DS1/DS3 discharge route, lender instructions and qualified practitioner decision recorded separately from application date.

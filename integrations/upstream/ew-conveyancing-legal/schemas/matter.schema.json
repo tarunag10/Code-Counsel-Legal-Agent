@@ -4,21 +4,433 @@
   "title": "Unverified structured conveyancing matter observations",
   "description": "Schema only validates shapes. Any statement of discharge, satisfaction or highway adoption needs documentary source and independent solicitor assessment.",
   "type": "object",
-  "required": ["matter_id", "jurisdiction", "documents"],
+  "required": [
+    "matter_id",
+    "jurisdiction",
+    "documents"
+  ],
   "properties": {
-    "matter_id": {"type": "string", "minLength": 1, "description": "Use a pseudonymous matter reference, not a client name or other direct identifier."},
-    "jurisdiction": {"enum": ["England", "Wales"]},
-    "transaction_type": {"type": "string"},
-    "acting_roles": {"type": "array", "items": {"type": "string"}},
-    "documents": {"type": "array", "items": {"type": "object", "required": ["document_id"], "properties": {"document_id": {"type": "string", "minLength": 1},"document_type": {"type": "string"},"title_number": {"type": "string"}, "property_address": {"type": "string"},"source": {"type": "string", "description": "Private workspace reference only; do not use a public URL for confidential material."},"received_date": {"type": "string", "format": "date"},"reviewed_by": {"type": "string"}}}},
-    "multiple_titles_explained": {"type": "boolean"},
-    "charges": {"type": "array", "items": {"type": "object", "required": ["id", "status"],"properties": {"id": {"type": "string"},"status": {"enum": ["vacated", "discharged", "released", "redeemed", "outstanding", "unknown"]}, "evidence_type": {"type": "string"},"evidence_ref": {"type": "string"},"evidence_document_id": {"type": "string"},"evidence_locator": {"type": "string"}}}},
-    "identity_verifications": {"type": "array", "items": {"type": "object", "properties": {"role": {"type": "string"}, "form": {"type": "string"}, "professional_evidence_ref": {"type": "string"}, "identity_evidence_ref": {"type": "string"}, "id5_evidence_ref": {"type": "string"}, "video_screenshot_ref": {"type": "string"}, "professional_status_checked": {"type": "boolean"}, "personal_conveyancing_authority_confirmed": {"type": "boolean"}, "currently_practising": {"type": "boolean"}, "independent_of_subject_and_transaction": {"type": "boolean"}, "id3_route_conditions_checked": {"type": "boolean"}, "resident_overseas": {"type": "boolean"}, "uk_conveyancer_not_possible": {"type": "boolean"}, "local_practice_authority_confirmed": {"type": "boolean"}, "authority_evidence_language_checked": {"type": "boolean"}, "both_serving_together_overseas": {"type": "boolean"}, "verifier_passport_number_recorded": {"type": "boolean"}, "video_call_used": {"type": "boolean"}}}},
-    "restrictions": {"type": "array", "items": {"type": "object","properties": {"kind": {"type": "string"}, "compliance_route": {"type": "string"}, "alternative_route_evidence_ref": {"type": "string"}, "alternative_route_reviewed_by_practitioner": {"type": "boolean"}, "counter_fraud_certificate": {"type": "object", "properties": {"role": {"type": "string"}, "professional_designation": {"type": "string"}, "signer_name": {"type": "string"}, "professional_evidence_ref": {"type": "string"}, "certificate_evidence_ref": {"type": "string"}, "signed_date": {"type": "string"}, "signature_method": {"type": "string"}, "personal_conveyancing_authority_confirmed": {"type": "boolean"}, "professional_status_checked": {"type": "boolean"}, "personally_signed": {"type": "boolean"}, "signed_in_own_name": {"type": "boolean"}, "first_person_certificate": {"type": "boolean"}, "restriction_wording_matched": {"type": "boolean"}, "authenticity_checked": {"type": "boolean"}, "historical_practice_reviewed": {"type": "boolean"}, "company_officer_requirements_reviewed": {"type": "boolean"}, "intent_to_authenticate_confirmed": {"type": "boolean"}, "pg82_section7_checked": {"type": "boolean"}}}, "required": {"type": "boolean"}, "wording": {"type": "string"},"status": {"type": "string"},"evidence_ref": {"type": "string"},"evidence_document_id": {"type": "string"},"evidence_locator": {"type": "string"},"checked_by_human": {"type": "boolean"}}}},
-    "access": {"type": "object", "properties": {"public_highway_claimed": {"type": "boolean"},"official_highways_confirmation": {"type": "boolean"},"critical_to_lender": {"type": "boolean"},"evidence_ref": {"type": "string"},"evidence_document_id": {"type": "string"},"evidence_locator": {"type": "string"},"checked_by_human": {"type": "boolean"}}},
-    "lender_requirements": {"type": "array", "items": {"type": "object","required": ["id", "status"],"properties": {"id": {"type": "string"},"text": {"type": "string"},"source_ref": {"type": "string", "description": "Reference to the actual current offer or lender instruction."},"evidence_ref": {"type": "string"},"evidence_document_id": {"type": "string"},"evidence_locator": {"type": "string"},"status": {"enum": ["outstanding", "pending", "awaiting", "evidence_received", "verified", "waived_by_lender", "not_applicable", "rejected", "disputed"]},"checked_by_human": {"type": "boolean"},"blocking": {"type": "boolean"}}}},
-    "building_safety": {"type": "object", "properties": {"potentially_applicable": {"type": "boolean"},"documented_assessment": {"type": "boolean"}}},
-    "missing_documents": {"type": "array", "items": {"type": "string"}}
+    "matter_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Use a pseudonymous matter reference, not a client name or other direct identifier."
+    },
+    "jurisdiction": {
+      "enum": [
+        "England",
+        "Wales"
+      ]
+    },
+    "transaction_type": {
+      "type": "string"
+    },
+    "acting_roles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "document_id"
+        ],
+        "properties": {
+          "document_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "title_number": {
+            "type": "string"
+          },
+          "property_address": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string",
+            "description": "Private workspace reference only; do not use a public URL for confidential material."
+          },
+          "received_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "reviewed_by": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "multiple_titles_explained": {
+      "type": "boolean"
+    },
+    "charges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "vacated",
+              "discharged",
+              "released",
+              "redeemed",
+              "outstanding",
+              "unknown"
+            ]
+          },
+          "evidence_type": {
+            "type": "string"
+          },
+          "evidence_ref": {
+            "type": "string"
+          },
+          "evidence_document_id": {
+            "type": "string"
+          },
+          "evidence_locator": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "identity_verifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string"
+          },
+          "form": {
+            "type": "string"
+          },
+          "professional_evidence_ref": {
+            "type": "string"
+          },
+          "identity_evidence_ref": {
+            "type": "string"
+          },
+          "id5_evidence_ref": {
+            "type": "string"
+          },
+          "video_screenshot_ref": {
+            "type": "string"
+          },
+          "professional_status_checked": {
+            "type": "boolean"
+          },
+          "personal_conveyancing_authority_confirmed": {
+            "type": "boolean"
+          },
+          "currently_practising": {
+            "type": "boolean"
+          },
+          "independent_of_subject_and_transaction": {
+            "type": "boolean"
+          },
+          "id3_route_conditions_checked": {
+            "type": "boolean"
+          },
+          "resident_overseas": {
+            "type": "boolean"
+          },
+          "uk_conveyancer_not_possible": {
+            "type": "boolean"
+          },
+          "local_practice_authority_confirmed": {
+            "type": "boolean"
+          },
+          "authority_evidence_language_checked": {
+            "type": "boolean"
+          },
+          "both_serving_together_overseas": {
+            "type": "boolean"
+          },
+          "verifier_passport_number_recorded": {
+            "type": "boolean"
+          },
+          "video_call_used": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "restrictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "compliance_route": {
+            "type": "string"
+          },
+          "alternative_route_evidence_ref": {
+            "type": "string"
+          },
+          "alternative_route_reviewed_by_practitioner": {
+            "type": "boolean"
+          },
+          "counter_fraud_certificate": {
+            "type": "object",
+            "properties": {
+              "role": {
+                "type": "string"
+              },
+              "professional_designation": {
+                "type": "string"
+              },
+              "signer_name": {
+                "type": "string"
+              },
+              "professional_evidence_ref": {
+                "type": "string"
+              },
+              "certificate_evidence_ref": {
+                "type": "string"
+              },
+              "signed_date": {
+                "type": "string"
+              },
+              "signature_method": {
+                "type": "string"
+              },
+              "personal_conveyancing_authority_confirmed": {
+                "type": "boolean"
+              },
+              "professional_status_checked": {
+                "type": "boolean"
+              },
+              "personally_signed": {
+                "type": "boolean"
+              },
+              "signed_in_own_name": {
+                "type": "boolean"
+              },
+              "first_person_certificate": {
+                "type": "boolean"
+              },
+              "restriction_wording_matched": {
+                "type": "boolean"
+              },
+              "authenticity_checked": {
+                "type": "boolean"
+              },
+              "historical_practice_reviewed": {
+                "type": "boolean"
+              },
+              "company_officer_requirements_reviewed": {
+                "type": "boolean"
+              },
+              "intent_to_authenticate_confirmed": {
+                "type": "boolean"
+              },
+              "pg82_section7_checked": {
+                "type": "boolean"
+              }
+            }
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "wording": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "evidence_ref": {
+            "type": "string"
+          },
+          "evidence_document_id": {
+            "type": "string"
+          },
+          "evidence_locator": {
+            "type": "string"
+          },
+          "checked_by_human": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "access": {
+      "type": "object",
+      "properties": {
+        "public_highway_claimed": {
+          "type": "boolean"
+        },
+        "official_highways_confirmation": {
+          "type": "boolean"
+        },
+        "critical_to_lender": {
+          "type": "boolean"
+        },
+        "evidence_ref": {
+          "type": "string"
+        },
+        "evidence_document_id": {
+          "type": "string"
+        },
+        "evidence_locator": {
+          "type": "string"
+        },
+        "checked_by_human": {
+          "type": "boolean"
+        }
+      }
+    },
+    "lender_requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "string",
+            "description": "Reference to the actual current offer or lender instruction."
+          },
+          "evidence_ref": {
+            "type": "string"
+          },
+          "evidence_document_id": {
+            "type": "string"
+          },
+          "evidence_locator": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "outstanding",
+              "pending",
+              "awaiting",
+              "evidence_received",
+              "verified",
+              "waived_by_lender",
+              "not_applicable",
+              "rejected",
+              "disputed"
+            ]
+          },
+          "checked_by_human": {
+            "type": "boolean"
+          },
+          "blocking": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "building_safety": {
+      "type": "object",
+      "properties": {
+        "potentially_applicable": {
+          "type": "boolean"
+        },
+        "documented_assessment": {
+          "type": "boolean"
+        }
+      }
+    },
+    "missing_documents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "building_society_executions": {
+      "type": "array",
+      "description": "Observed execution or discharge records; all remain subject to practitioner review.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "execution_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "application_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "two_officers",
+              "witnessed_director",
+              "board_receipt",
+              "seal",
+              "constitution",
+              "attorney",
+              "unknown"
+            ]
+          },
+          "signatories": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "director",
+                "secretary",
+                "other"
+              ]
+            }
+          },
+          "witnessed": {
+            "type": "boolean"
+          },
+          "attested": {
+            "type": "boolean"
+          },
+          "expressed": {
+            "type": "boolean"
+          },
+          "delivery": {
+            "type": "string",
+            "enum": [
+              "delivered",
+              "presumption",
+              "contrary_intention",
+              "not_delivered",
+              "unknown"
+            ]
+          },
+          "form": {
+            "type": "string"
+          },
+          "evidence_ref": {
+            "type": "string"
+          },
+          "evidence_document_id": {
+            "type": "string"
+          },
+          "evidence_locator": {
+            "type": "string"
+          }
+        }
+      }
+    }
   },
   "additionalProperties": true
 }

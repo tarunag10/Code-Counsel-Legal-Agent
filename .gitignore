@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.sqlite*
+*.db*
+private/
+runtime/
+.coverage
+build/
+dist/
+*.egg-info/

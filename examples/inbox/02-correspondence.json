@@ -1,0 +1,1 @@
+{"kind":"document.received","matter_id":"EXAMPLE-1","event_id":"example-message-1","payload":{"doc_id":"EMAIL1","version":"v1","title":"Fictional incoming email","document_type":"correspondence","received_on":"2027-01-04","text":"Please confirm urgently by 2027-01-05 whether the fictional documentation has been received."}}

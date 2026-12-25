@@ -1,7 +1,6 @@
 """Opt-in source monitor. Byte changes are observations, not legal conclusions."""
 import hashlib
 import difflib
-import re
 from html.parser import HTMLParser
 import json
 import urllib.request
@@ -10,7 +9,6 @@ from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from .events import identifier,tags,day
-from .store import dump,digest
 from .model import NoRedirect
 
 HOSTS={"www.gov.uk","www.legislation.gov.uk","legislation.gov.uk","www.justice.gov.uk","www.sra.org.uk","www.handbook.fca.org.uk","www.fca.org.uk"}

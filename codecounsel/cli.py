@@ -28,7 +28,7 @@ def parser():
     watch=sub.add_parser("watch"); watch.add_argument("manifest"); watch.add_argument("--as-of")
     retry=sub.add_parser("retry-failed"); retry.add_argument("job",type=int); retry.add_argument("--reason",required=True)
     sub.add_parser("audit-verify")
-    demo=sub.add_parser("demo")
+    sub.add_parser("demo")
     return p
 
 def main(argv=None):
@@ -71,7 +71,7 @@ def main(argv=None):
         if cmd=="watch" and any(x["status"]=="error" for x in out): return 1
         if cmd=="run" and any(x["state"]=="failed" for x in out): return 1
         return 0
-    except (ValueError,KeyError,TypeError) as ex:
+    except (ValueError,KeyError,TypeError,OSError) as ex:
         # The CLI is a trusted local operator surface. Avoid printing document content.
         print(json.dumps({"error":type(ex).__name__,"message":str(ex)})); return 1
     except KeyboardInterrupt: return 130

@@ -9,7 +9,7 @@ from codecounsel.engine import Engine
 from codecounsel.model import CompatibleModel
 from codecounsel.store import Store
 from codecounsel.watch import observe,poll,fetch_source
-from codecounsel.worker import ingest_inbox,cycle
+from codecounsel.worker import ingest_inbox
 
 class RuntimeTests(unittest.TestCase):
     def setUp(self):

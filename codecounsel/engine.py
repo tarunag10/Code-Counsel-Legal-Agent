@@ -1,6 +1,6 @@
 """Persistent deterministic event router, bounded worker and approval gate."""
 import json
-from datetime import date, datetime
+from datetime import datetime
 from zoneinfo import ZoneInfo
 from .store import dump, digest, now
 from .events import identifier, validate, INTERNAL

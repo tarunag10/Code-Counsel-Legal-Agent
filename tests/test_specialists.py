@@ -1,15 +1,12 @@
-import copy
 import importlib.util
-import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
 from codecounsel.store import Store
-from codecounsel.specialists.knowledge import Knowledge
-from codecounsel.specialists.agents import options,plan,screen
-from codecounsel.specialists.adapters import reconcile,validate_envelope
-from codecounsel.specialists.runtime import Runtime,cycle
+from codecounsel.specialists.agents import options,plan
+from codecounsel.specialists.adapters import reconcile
+from codecounsel.specialists.runtime import Runtime
 from codecounsel.specialists.demo import demo
 
 SCHEMA=importlib.util.find_spec("jsonschema") is not None

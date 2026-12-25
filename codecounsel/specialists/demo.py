@@ -1,5 +1,4 @@
 """Synthetic exercise of all three practice agents and three upstream handoff formats."""
-from ..store import dump,digest
 from .agents import NAMES
 
 def demo(rt):

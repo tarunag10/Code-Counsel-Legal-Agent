@@ -1,7 +1,5 @@
 """Practice-specific executable handlers using the pinned public knowledge corpus."""
-import re
 from ..agents import sightings
-from ..store import dump,digest
 
 DOMAINS=("conveyancing","litigation","contract")
 PRACTICE_MAP={"conveyancing":"conveyancing","litigation":"litigation","corporate":"contract","commercial":"contract"}

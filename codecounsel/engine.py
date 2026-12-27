@@ -82,13 +82,40 @@ class Engine:
             self.store.audit("job.requeued",{"job":job_id,"reason":reason})
 
     def drain(self,limit=1000):
-        if not 1<=limit<=100000: raise ValueError("worker limit out of range")
+        if type(limit) is not int or not 1<=limit<=100000: raise ValueError("worker limit out of range")
         results=[]
         for _ in range(limit):
             result=self.run_one()
             if result is None: break
             results.append(result)
         return results
+
+    def pending(self,matter=None):
+        """List approval-gate items: draft artifacts, their QA state and required attestations.
+
+        Read-only. Lets an operator see what is waiting for human review without dumping
+        every record in the matter.
+        """
+        where=" AND a.matter_id=?" if matter else ""
+        args=(matter,) if matter else ()
+        rows=self.store.query("SELECT a.id,a.matter_id,a.kind,a.agent,a.requires_evidence,a.created FROM artifacts a WHERE a.status='draft'"+where+" ORDER BY a.matter_id,a.created,a.id",args)
+        items=[]
+        for r in rows:
+            a=self.store.artifact(r["id"])
+            qa=self.store.one("SELECT data FROM records WHERE matter_id=? AND kind='qa' AND key=?",(r["matter_id"],r["id"]))
+            issues=None
+            if qa:
+                issues=json.loads(qa["data"]).get("issues",[])
+            stale=check_artifact(self.store,a)
+            required=[]
+            if a["kind"]=="matter-opening": required.append("conflict_reviewed")
+            if a["kind"]=="precedent-review": required.append("precedent_reviewed")
+            items.append({"artifact_id":r["id"],"matter_id":r["matter_id"],"kind":r["kind"],"agent":r["agent"],
+                          "requires_evidence":bool(r["requires_evidence"]),"qa_issues":issues,
+                          "qa_pending":qa is None,"stale":sorted(stale),"required_attestations":required,
+                          "approvable":qa is not None and not issues and not stale})
+        return {"pending":items,"count":len(items),
+                "limitations":"Structural checks only. QA does not verify legal truth; approval never sends, files or bills."}
 
     def tick(self,as_of=None,timezone="Europe/London"):
         as_of=as_of or datetime.now(ZoneInfo(timezone)).date().isoformat()
@@ -126,7 +153,8 @@ class Engine:
                         {"title":a["data"]["title"],"evidence":a["evidence"],"reviewer":reviewer},a["event_id"])
                 if a["kind"]=="condition-review":
                     key=a["data"]["key"]
-                    row=next(r for r in self.store.records(a["matter_id"],"condition") if r["key"]==key)
+                    row=next((r for r in self.store.records(a["matter_id"],"condition") if r["key"]==key),None)
+                    if row is None: raise ValueError("linked condition record is missing")
                     self.store.record(a["matter_id"],"condition",key,{**row["data"],"verified":True,"reviewer":reviewer},a["event_id"])
                 # Approval marks a draft reviewed; it does not send, execute, file, invoice or change legal status.
             status="approved" if decision=="approve" else "rejected"

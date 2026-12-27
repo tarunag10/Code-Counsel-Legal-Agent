@@ -1,0 +1,23 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      python-dev-tools:
+        patterns: ["ruff", "mypy", "coverage", "jsonschema"]
+  - package-ecosystem: "pip"
+    directory: "/integrations"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    groups:
+      integration-deps:
+        patterns: ["jsonschema"]
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5

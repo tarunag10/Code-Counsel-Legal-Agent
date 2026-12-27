@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "suite": "core-runtime",
+  "description": "Deterministic, offline evals for the twelve-agent runtime contract. No network, no model calls.",
+  "cases": [
+    {
+      "id": "demo-completes-all-agents",
+      "scenario": "demo_contract",
+      "description": "The fictional demo dispatches all twelve agents, produces the expected draft count and a valid audit chain.",
+      "expect": {
+        "all_agents_done": true,
+        "agents_seen": 12,
+        "drafts": 26,
+        "audit_valid": true,
+        "completion_authorised": false
+      }
+    },
+    {
+      "id": "demo-is-deterministic",
+      "scenario": "demo_determinism",
+      "description": "Two independent in-memory demo runs produce the same artifact kinds and identical draft/evidence digests.",
+      "expect": {
+        "identical": true
+      }
+    },
+    {
+      "id": "approval-gate-requires-attestation",
+      "scenario": "approval_gate",
+      "description": "A matter-opening draft cannot be approved without QA and an explicit conflict-review attestation.",
+      "expect": {
+        "approve_without_qa_fails": true,
+        "approve_without_attestation_fails": true,
+        "approve_with_attestation_succeeds": true,
+        "status_after_approval": "open"
+      }
+    },
+    {
+      "id": "citation-integrity",
+      "scenario": "citation_integrity",
+      "description": "Citations must match stored text and the current version; tampering and superseded versions are rejected.",
+      "expect": {
+        "valid_citation": true,
+        "tampered_quote_rejected": true,
+        "superseded_rejected": true,
+        "cross_matter_rejected": true
+      }
+    },
+    {
+      "id": "redaction-audit-masks-values",
+      "scenario": "redaction_audit",
+      "description": "The sensitive-data audit reports categories with masked values only and never returns raw source text.",
+      "expect": {
+        "categories_include": ["email", "uk-phone"],
+        "raw_values_absent": true,
+        "required_fields": ["findings", "counts", "limitations"]
+      }
+    },
+    {
+      "id": "approvals-report-gates",
+      "scenario": "approvals_report",
+      "description": "The approvals report lists pending drafts with QA state, required attestations and approvability.",
+      "expect": {
+        "count": 1,
+        "kind": "matter-opening",
+        "required_attestations": ["conflict_reviewed"],
+        "approvable": true
+      }
+    }
+  ]
+}

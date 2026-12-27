@@ -8,6 +8,8 @@
 6. Backup using SQLite's backup API or while the worker is stopped. The audit log is hash chained, tamper-evident for ordinary modifications, not protected against a privileged actor rewriting the chain. It includes review notes and must remain private.
 7. Use one trusted inbox producer, owner-only directory and single worker. Jobs are transactionally committed, with rollback on failure. No distributed leases, high availability, authenticated reviewer identity, or multi-user permission system yet.
 8. For deadline and legal review, validate actual source, order, effective service, calendar, facts and applicable jurisdiction manually. Do not rely on a candidate escalation to control a live deadline.
+9. Run `approvals --matter MATTER-1` before a review session to see which drafts are waiting, whether QA passed and which attestations are required. Run `audit-sensitive --matter MATTER-1` to review advisory sensitive-data findings (masked values only) before sharing or exporting any text; it never modifies records and is not a clearance.
+10. Run `python evals/run_evals.py` after upgrading or before a release to confirm the offline contract still holds (no network or model required).
 
 ## Optional inference
 

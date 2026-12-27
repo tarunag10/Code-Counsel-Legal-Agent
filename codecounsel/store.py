@@ -50,18 +50,48 @@ CREATE INDEX IF NOT EXISTS artifact_by_matter ON artifacts(matter_id,kind);
 """
 
 class Store:
-    def __init__(self, path):
+    def __init__(self, path, create=True):
+        try:
+            self._open(path, create)
+        except (sqlite3.Error,OSError) as exc:
+            self._close_quietly()
+            # Actionable operator error instead of a traceback or a partial database.
+            if isinstance(exc,IsADirectoryError) or getattr(exc,"errno",None)==21:
+                raise ValueError("database path is a directory, not a file") from None
+            if isinstance(exc,sqlite3.DatabaseError):
+                raise ValueError("database file is unreadable or not a SQLite database") from None
+            raise ValueError("cannot open database: "+type(exc).__name__) from None
+
+    def _open(self, path, create=True):
+        self.db = None
         if path != ":memory:":
             path = Path(path)
-            path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
-            # Restrict newly-created files; existing directories remain the operator's responsibility.
-            fd = os.open(path, os.O_CREAT | os.O_RDWR, 0o600)
-            os.close(fd)
-            os.chmod(path, 0o600)
+            if not create and not path.exists():
+                # Read-only commands never create a database file; report an empty state instead.
+                path = ":memory:"
+            else:
+                path.parent.mkdir(parents=True, exist_ok=True, mode=0o700)
+                # Refuse to treat a directory as a database file.
+                if path.is_dir():
+                    raise IsADirectoryError(str(path))
+                if create:
+                    # Restrict newly-created files; existing directories remain the operator's responsibility.
+                    fd = os.open(path, os.O_CREAT | os.O_RDWR, 0o600)
+                    os.close(fd)
+                    os.chmod(path, 0o600)
         self.db = sqlite3.connect(str(path), isolation_level=None, timeout=30)
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA busy_timeout=30000")
         self.db.executescript(SCHEMA)
+
+    def _close_quietly(self):
+        db = getattr(self,"db",None)
+        if db is not None:
+            try:
+                db.close()
+            except sqlite3.Error:
+                pass
+        self.db = None
 
     def close(self):
         self.db.close()

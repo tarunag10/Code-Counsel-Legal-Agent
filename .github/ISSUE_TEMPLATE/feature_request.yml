@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest an improvement that fits the supervised, offline-first safety model.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a research prototype where every agent is draft-only: no automatic sending,
+        filing, billing or legal conclusions. Feature ideas that add external actions or
+        weaken the approval gate will not be accepted.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: What workflow or safety gap would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should change, and what should explicitly stay out of scope?
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and privacy impact
+      description: Does it touch evidence, approval, audit, network access or personal data?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: Confirmations
+      options:
+        - label: This request does not require real client data to demonstrate.
+          required: true
+        - label: This request keeps the runtime offline by default and draft-only.
+          required: true

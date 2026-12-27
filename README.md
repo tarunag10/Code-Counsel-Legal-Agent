@@ -82,10 +82,37 @@ See [operations](docs/OPERATIONS.md), [event contracts](docs/EVENTS.md) and [int
 
 ```bash
 python -m codecounsel --db private/matters.sqlite show MATTER-1
+python -m codecounsel --db private/matters.sqlite approvals --matter MATTER-1
 python -m codecounsel --db private/matters.sqlite review ARTIFACT_ID approve --reviewer "Authorised reviewer" --note "Verified sources and scope"
 ```
 
-Replace the placeholder IDs with real private IDs. Matter opening also requires `--conflict-reviewed`; approval of a precedent also requires `--precedent-reviewed`. These flags record the trusted operator's attestation, not independent verification of their identity or work. QA passes structural/provenance checks only, and approval never sends, files, bills or completes external actions.
+`approvals` lists drafts awaiting human decision with their QA state, required
+attestations and whether they are currently approvable. `review` records the
+decision; it never sends, files, bills or completes anything. Replace the
+placeholder IDs with real private IDs. Matter opening also requires
+`--conflict-reviewed`; approval of a precedent also requires `--precedent-reviewed`.
+These flags record the trusted operator's attestation, not independent verification
+of their identity or work. QA passes structural/provenance checks only.
+
+## Offline checks and sensitive-data audit
+
+```bash
+python -m codecounsel --version
+python -m codecounsel validate-event examples/inbox/01-intake.json
+python -m codecounsel --db private/matters.sqlite audit-sensitive --matter MATTER-1
+python evals/run_evals.py
+```
+
+- `validate-event` validates an event envelope offline and does not touch a database.
+- `audit-sensitive` is a read-only, advisory pattern scan of stored matters,
+  documents, records and drafts. It reports categories and masked previews only and
+  never returns raw source text or modifies a record; a clean result is not a
+  clearance and privilege is not determined.
+- `evals/run_evals.py` runs the deterministic offline eval suite (no network, no
+  model) covering demo completion, determinism, approval gates, citation integrity
+  and the audit/approval reports.
+- Read-only commands (`agents`, `status`, `show`, `citation`, `audit-verify`,
+  `approvals`, `audit-sensitive`) never create a database file.
 
 ## Scope and verification
 
@@ -94,5 +121,12 @@ Replace the placeholder IDs with real private IDs. Matter opening also requires 
 - Deadline dates are candidates or supplied assertions; there is no general procedural time-computation or holiday service. Regulatory changes are detected page observations, not verified changes in law.
 - Source/drafting adapters are optional; synthetic source and mock model tests are provided, but no live model or official-page network test has been conducted.
 - Retain confidential matter records only in an authorised private environment. SQLite is not encrypted by this application; OS/VPS controls, backups, access security, privacy and professional review are required.
+- The sensitive-data audit is a bounded, conservative pattern scan for triage. It is advisory, does not determine privilege, may miss values and must not be treated as a redaction or clearance tool.
+- No private client data, credentials, or proprietary material from other Code Counsel repositories is included.
 
-No private client data, credentials, or proprietary material from other Code Counsel repositories is included.
+## Contributing and security
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for dev setup, test/lint/eval commands and
+change rules, and [SECURITY.md](SECURITY.md) for private vulnerability reporting and
+the security model. The project is research-only, all rights reserved — see
+[LICENSE](LICENSE).

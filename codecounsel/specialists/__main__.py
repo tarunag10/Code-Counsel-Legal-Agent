@@ -12,7 +12,9 @@ def read(path):
     return json.loads(path.read_text())
 
 def main(argv=None):
-    p=argparse.ArgumentParser(prog="python -m codecounsel.specialists")
+    p=argparse.ArgumentParser(prog="python -m codecounsel.specialists",description="Specialist legal agents over the pinned reference corpus (research prototype).")
+    from . import __version__
+    p.add_argument("--version",action="version",version="codecounsel.specialists "+__version__)
     p.add_argument("--db",default="private/matters.sqlite")
     p.add_argument("--model",action="store_true",help="Enable configured model only for existing core handlers")
     sub=p.add_subparsers(dest="cmd",required=True)

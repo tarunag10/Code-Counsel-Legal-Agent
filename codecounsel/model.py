@@ -29,9 +29,30 @@ class CompatibleModel:
 
     def candidates(self,task,text,labels):
         raw=self.draft(task+" Return only a JSON array of objects with label and quote. Choose labels from the supplied list. Each quote must be copied verbatim from the source, include meaningful context, and not exceed 500 characters. Do not claim legal conclusions.", {"labels":labels,"source":text})
-        data=json.loads(raw)
+        try:
+            data=json.loads(raw)
+        except (json.JSONDecodeError,TypeError):
+            raise ValueError("model returned invalid candidate JSON") from None
         if not isinstance(data,list) or len(data)>30: raise ValueError("invalid candidate list")
         return data
+
+    def _content(self,raw):
+        """Extract one bounded message string; malformed provider envelopes are a clean error."""
+        try:
+            body=json.loads(raw)
+        except (json.JSONDecodeError,UnicodeDecodeError):
+            raise ValueError("model returned invalid JSON") from None
+        if not isinstance(body,dict):
+            raise ValueError("model response is not an object")
+        choices=body.get("choices")
+        if not isinstance(choices,list) or not choices or not isinstance(choices[0],dict):
+            raise ValueError("model response has no choices")
+        message=choices[0].get("message")
+        if not isinstance(message,dict): raise ValueError("model response has no message")
+        value=message.get("content")
+        if not isinstance(value,str) or not value.strip() or len(value)>12000:
+            raise ValueError("invalid draft response")
+        return value
 
     def draft(self,instruction,context):
         request={"model":self.model,"messages":[{"role":"system","content":instruction+
@@ -39,10 +60,10 @@ class CompatibleModel:
             {"role":"user","content":json.dumps(context,ensure_ascii=False)}],"temperature":0.2,"max_tokens":700}
         headers={"Content-Type":"application/json"}
         if self.key: headers["Authorization"]="Bearer "+self.key
-        with self.opener.open(urllib.request.Request(self.url,data=json.dumps(request).encode(),headers=headers),timeout=25) as response:
-            raw=response.read(250001)
+        try:
+            with self.opener.open(urllib.request.Request(self.url,data=json.dumps(request).encode(),headers=headers),timeout=25) as response:
+                raw=response.read(250001)
+        except OSError:
+            raise ValueError("model endpoint unreachable") from None
         if len(raw)>250000: raise ValueError("model response too large")
-        value=json.loads(raw)["choices"][0]["message"]["content"]
-        if not isinstance(value,str) or not value.strip() or len(value)>12000:
-            raise ValueError("invalid draft response")
-        return value
+        return self._content(raw)

@@ -48,8 +48,10 @@ class Runtime:
         if domain not in DOMAINS or profile not in options(self.k,domain): raise ValueError("unsupported specialist profile")
         if not self.store.matter(matter): raise ValueError("matter not found")
         with self.store.transaction():
-            self.store.db.execute("""INSERT INTO specialist_profiles VALUES(?,?,?,1) ON CONFLICT(matter_id,domain) DO UPDATE SET profile=excluded.profile,revision=specialist_profiles.revision+1 WHERE specialist_profiles.profile!=excluded.profile""",(matter,domain,profile))
-            self.store.audit("specialist.profile-selected",{"matter":matter,"domain":domain,"profile":profile})
+            current=self.store.one("SELECT profile FROM specialist_profiles WHERE matter_id=? AND domain=?",(matter,domain))
+            if not current or current["profile"]!=profile:
+                self.store.db.execute("""INSERT INTO specialist_profiles VALUES(?,?,?,1) ON CONFLICT(matter_id,domain) DO UPDATE SET profile=excluded.profile,revision=specialist_profiles.revision+1 WHERE specialist_profiles.profile!=excluded.profile""",(matter,domain,profile))
+                self.store.audit("specialist.profile-selected",{"matter":matter,"domain":domain,"profile":profile})
             return self.enqueue(matter,domain,"plan",self.selection(matter,domain))
 
     def discover(self):
@@ -192,14 +194,18 @@ def cycle(rt,*,inbox=None,handoffs=None,as_of=None,timezone="Europe/London",sour
     return {"core":core,"imports":imports,**rt.drain()}
 
 def serve(rt,*,inbox=None,handoffs=None,interval=30,timezone="Europe/London",source_manifest=None):
-    if not 1<=interval<=3600: raise ValueError("interval out of range")
+    if type(interval) is not int or not 1<=interval<=3600: raise ValueError("interval out of range")
     watched=None
     while True:
         today=datetime.now(ZoneInfo(timezone)).date().isoformat()
-        r=cycle(rt,inbox=inbox,handoffs=handoffs,timezone=timezone,source_manifest=source_manifest if today!=watched else None)
-        watched=today
-        # No private data in routine logs.
-        print(json.dumps({"date":today,"specialist_jobs":len(r["specialist_jobs"]),
-             "failed_specialist_jobs":sum(x["state"]=="failed" for x in r["specialist_jobs"]),
-             "accepted_imports":sum(x["state"]=="processed" for x in r["imports"]),"rejected_imports":sum(x["state"]=="rejected" for x in r["imports"])}),flush=True)
+        try:
+            r=cycle(rt,inbox=inbox,handoffs=handoffs,timezone=timezone,source_manifest=source_manifest if today!=watched else None)
+        except Exception as exc:
+            print(json.dumps({"date":today,"error":type(exc).__name__}),flush=True)
+        else:
+            watched=today
+            # No private data in routine logs.
+            print(json.dumps({"date":today,"specialist_jobs":len(r["specialist_jobs"]),
+                 "failed_specialist_jobs":sum(x["state"]=="failed" for x in r["specialist_jobs"]),
+                 "accepted_imports":sum(x["state"]=="processed" for x in r["imports"]),"rejected_imports":sum(x["state"]=="rejected" for x in r["imports"])}),flush=True)
         time.sleep(interval)

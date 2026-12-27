@@ -32,7 +32,11 @@ def strfield(x, limit=5000):
     return x
 
 def day(x):
-    if not isinstance(x,str) or len(x)!=10 or date.fromisoformat(x).isoformat()!=x:
+    if not isinstance(x,str) or len(x)!=10:
+        raise ValueError("date must be YYYY-MM-DD")
+    try: parsed=date.fromisoformat(x)
+    except ValueError: raise ValueError("date must be YYYY-MM-DD") from None
+    if parsed.isoformat()!=x:
         raise ValueError("date must be YYYY-MM-DD")
     return x
 
@@ -41,12 +45,38 @@ def tags(x):
         raise ValueError("tags must be a list of up to 50 terms")
     return [strfield(t,100) for t in x]
 
+ENVELOPE_FIELDS={"kind","matter_id","payload","event_id"}
+
+def parse_envelope(data):
+    """Validate an inbox/API envelope without touching storage.
+
+    Returns (kind, matter_id, payload, event_id). Shared by the CLI, the file inbox
+    and the dry-run validator so every entry point rejects the same inputs.
+    """
+    if not isinstance(data,dict):
+        raise ValueError("event envelope must be an object")
+    extra=sorted(set(data)-ENVELOPE_FIELDS)
+    if extra:
+        raise ValueError("unknown envelope fields: "+",".join(extra))
+    missing=sorted({"kind","matter_id","payload"}-set(data))
+    if missing:
+        raise ValueError("missing envelope fields: "+",".join(missing))
+    kind,matter,payload=data["kind"],identifier(data["matter_id"]),data["payload"]
+    if kind in INTERNAL:
+        raise ValueError("internal event cannot be directly submitted")
+    validate(kind,payload)
+    event_id=data.get("event_id")
+    if event_id is not None: identifier(event_id)
+    return kind,matter,payload,event_id
+
 def validate(kind,payload):
     if kind not in SCHEMAS or not isinstance(payload,dict):
         raise ValueError("unknown event kind or payload type")
     required,optional=SCHEMAS[kind]
-    if not required<=payload.keys() or payload.keys()-required-optional:
-        raise ValueError(f"invalid fields for {kind}: missing={required-payload.keys()}, extra={payload.keys()-required-optional}")
+    missing=sorted(required-payload.keys())
+    extra=sorted(payload.keys()-required-optional)
+    if missing or extra:
+        raise ValueError(f"invalid fields for {kind}: missing={missing} extra={extra}")
     if len(dump(payload))>2_200_000:
         raise ValueError("payload too large")
     for k,v in payload.items():

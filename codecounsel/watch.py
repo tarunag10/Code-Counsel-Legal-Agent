@@ -14,10 +14,14 @@ from .model import NoRedirect
 HOSTS={"www.gov.uk","www.legislation.gov.uk","legislation.gov.uk","www.justice.gov.uk","www.sra.org.uk","www.handbook.fca.org.uk","www.fca.org.uk"}
 MAX_BYTES=5_000_000
 
-def fetch_source(url):
+def assert_source_url(url):
     u=urlsplit(url)
     if u.scheme!="https" or u.hostname not in HOSTS or u.username or u.password or u.port not in (None,443) or u.fragment or u.query:
         raise ValueError("source URL is not on the official HTTPS host allowlist")
+    return url
+
+def fetch_source(url):
+    assert_source_url(url)
     opener=urllib.request.build_opener(urllib.request.ProxyHandler({}),NoRedirect())
     req=urllib.request.Request(url,headers={"User-Agent":"CodeCounselResearch/0.1"})
     with opener.open(req,timeout=20) as response:
@@ -46,6 +50,8 @@ def observe(engine,source,raw,as_of):
     """Store a baseline/hash, fan out changes to currently active tagged matters."""
     if set(source)!={"source_id","url","tags"}: raise ValueError("invalid source config")
     identifier(source["source_id"]); tags(source["tags"]); day(as_of)
+    # The allowlist is enforced on every observation, not only when fetching over the network.
+    assert_source_url(source["url"])
     if not isinstance(raw,bytes) or not raw or len(raw)>MAX_BYTES: raise ValueError("invalid source bytes")
     sha=hashlib.sha256(raw).hexdigest()
     store=engine.store

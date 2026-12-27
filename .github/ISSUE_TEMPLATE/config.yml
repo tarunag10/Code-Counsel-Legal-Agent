@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/tarunag10/Code-Counsel-Legal-Agent/security/advisories/new
+    about: Report a vulnerability privately. Never include real client data or credentials.
+  - name: Licensing and permission
+    url: https://github.com/tarunag10/Code-Counsel-Legal-Agent/blob/main/LICENSE
+    about: This repository is research-only, all rights reserved. Contact the rights holder before reuse.

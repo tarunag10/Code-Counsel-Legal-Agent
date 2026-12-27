@@ -15,6 +15,16 @@ Envelope: `{"kind":"matter.intake","matter_id":"MATTER-1","event_id":"unique-eve
 
 Internal events tick, artifact.created, regulation.observed cannot be submitted by inbox/API callers. The watcher emits regulation.observed internally. See `codecounsel/events.py` for input validation.
 
+Validate an envelope offline without opening a database:
+
+```bash
+python -m codecounsel validate-event examples/inbox/01-intake.json
+```
+
+It prints `{"valid": true, "kind": ..., "matter_id": ..., "event_id": ...}` or a
+structured error with exit code 1. It rejects unknown/missing envelope fields,
+invalid identifiers and internal event kinds, exactly as `submit` and the inbox do.
+
 Dates use ISO YYYY-MM-DD. A date mentioned in text is not automatically a legal deadline. Condition status is one of outstanding, satisfied_claimed, waived_claimed, not_applicable_claimed; a review attests the status, not completion authority. Document types: correspondence, contract, evidence, transaction, precedent, other. A new version must use a new ID and is treated as superseding the previous version.
 
 Evidence: `{"doc_id":"D1","version":"v1","sha":"<SHA256>","start":0,"end":12,"quote":"exact text"}`. Offsets are Unicode character indices, zero-based, end exclusive. Generate a citation using:

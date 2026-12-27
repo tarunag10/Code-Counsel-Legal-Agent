@@ -1,0 +1,53 @@
+name: Bug report
+description: Report a reproducible bug in the runtime, CLI, watcher or specialist integration.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include real client data, privileged material, credentials or database dumps.**
+        Use fictional matters and synthetic documents. Security issues: follow SECURITY.md, not this form.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you run and what did you observe?
+      placeholder: e.g. `python -m codecounsel --db private/matters.sqlite status` returned ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproduction
+      description: Fictional inputs only. Commands and synthetic JSON event envelopes.
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      description: Output of `python -m codecounsel --version` and the commit hash.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, whether a model or source watch was enabled.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Paste only non-sensitive output. Remove any matter text.
+      render: text
+    validations:
+      required: false
